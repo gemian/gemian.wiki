@@ -9,12 +9,14 @@ Both the Psion 5 and the new Gemini sport a touch screen. But when typing on a c
 Important Keys
 For navigation the following keys are important
 
-* * The left / right arrow keys
-* * The up / down arrow keys
-* * Enter:
-* * Escape: 
-* * 
+* The left / right arrow keys
+* The up / down arrow keys
+* Enter:  -> open selected
+* Escape: -> close dialog
+* 
 
 This project consists of
 * a framework for developing keyboard oriented apps
 *  
+
+
