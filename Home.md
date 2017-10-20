@@ -6,6 +6,8 @@ Both the Psion 3 and 5 series had a clam shell form factor, not unlike kind of m
 
 Both the Psion 5 and the new Gemini sport a touch screen. But when typing on a clam shell device, touching the screen is impractical as the whole device tends to move or turn backwards. That's why it's better to have an operation that can be completely navigated with the keyboard.
 
+
+![](https://drive.google.com/open?id=0B6htDjR7kKlJMHZvbkVLSjdMMzQ)
 Important Keys
 For navigation the following keys are important
 
