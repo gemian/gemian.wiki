@@ -79,4 +79,18 @@ Left Right keys close the current menu and open the next / previous one.
 
 The menu of KeyCommander offers the following structure
 
+* Archive
+* SD Card
+* Apps
+  * Install
+  * Install Standard
+  * Remove
+  * Assign Key
+    ------
+  * Stop App
+  * Stop All Apps
+  * Force Quit App
+* Info
+* Settings
+* Special
 
