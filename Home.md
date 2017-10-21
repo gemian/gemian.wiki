@@ -20,10 +20,10 @@ For navigation the following keys are important
 
 This project consists of
 * a framework for developing keyboard oriented apps
-* shell with recent files list
+* [KeyCommander](https://github.com/adamboardman/gemini-keyboard-apps/wiki/KeyCommander) - shell with recent files list
 * calendar
 * messaging
-* data app that allows configuration and editing of card style customisable fields of data (ie recipes, contacts etc)
+* [Data](Data) - app that allows configuration and editing of card style customisable fields of data (ie recipes, contacts etc)
 * contacts - using above data app with a fixed list of fields?
 * migration - wiki pages/instructions on how to move data from/to other devices from the contacts/messages back ends of other devices
 * sheet
@@ -50,47 +50,11 @@ We don't exactly know what Planet Computers are ultimately going to provide, nor
 A custom apt repository that would contain various packages, primarily the user would add our apt repository then install one application 'gemini-keyboard-apps' which would depend upon the whole suite of applications to pull them all in.
 
 
-
-# KeyCommander
-
-KeyCommander is the shell / finder / explorer. 
-
- ![](images/keycommander.png)
-
-
-* Apps are placed in a horizontal row
-* Below each app, the most recent used files by that app are listed
-  * Under the mail app, the accounts are listed
-  * Under the Calendar apps, the different calendars are listed
-
-
-## Navigation
-Upon startup, the top listed file of the first (left) app is selected. With the arrows up/down the list can be traversed. With the right/left arrows, the slected file form another app is selected. The selected file tries to stay at the same height. But if the next list is shorter, the botton file of that list is selected. But the vertical position is remembered, so when the navigation enters a list with more length, the file on the same height will get selected.
-In the example screenshot , if "Resume A" is slected and the right arrow key is tapped a few times, the selection goes to "Budget 2018" , "@Yahoo", "Marketing" , "CD's". "Family" and so on.
-
-## Menu
+## Menu - for all apps
 
 The Planet key shows the menu bar
 Tapping the Planet key again, moves the open menu 1 to the right; The right arrow key does the same.
 Escape key hides the menu
 Left Right keys close the current menu and open the next / previous one.
 
-
-
-The menu of KeyCommander offers the following structure
-
-* Archive
-* SD Card
-* Apps
-  * Install
-  * Install Standard
-  * Remove
-  * Assign Key
-    ------
-  * Stop App
-  * Stop All Apps
-  * Force Quit App
-* Info
-* Settings
-* Special
 
