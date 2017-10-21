@@ -32,9 +32,9 @@ This project consists of
 * browser
 * terminal
 
-An app is only considered a valid keyboard app if every and all functions can be activated with the keyboard. At no time it should be necessary to touch the screen to perform a function.
+An app is only considered a valid keyboard app if (A) **every and all functions can be activated with the keyboard**. At no time it should be necessary to touch the screen to perform a function.
 Touch functions may be offered as an alternative, for example selecting a cell in a spreadsheet.  But always, it should also be possible to perform that function with the keys.
-
+AND (B) the app is **full screen** all the time. Keyboard Apps do not use overlapping windows. The always operate in 'full screen' mode.
 
 
 We don't exactly know what Planet Computers are ultimately going to provide, nor the licenses it will be released under as they like to keep their cards close to their chest. But it looks like under Android they will be providing a fuller experience, and under Linux (Debian 9.0) they will be just offering the drivers to access the features of the device. Given this its most likely that this project will focus on the basic user level applications for use on the Linux side, who wants to switch OS's and have half their SMS's stored in a different place based upon which OS was booted at the time of reception.
@@ -65,5 +65,16 @@ KeyCommander is the shell / finder / explorer.
 ## Navigation
 Upon startup, the top listed file of the first (left) app is selected. With the arrows up/down the list can be traversed. With the right/left arrows, the slected file form another app is selected. The selected file tries to stay at the same height. But if the next list is shorter, the botton file of that list is selected. But the vertical position is remembered, so when the navigation enters a list with more length, the file on the same height will get selected.
 In the example screenshot , if "Resume A" is slected and the right arrow key is tapped a few times, the selection goes to "Budget 2018" , "@Yahoo", "Marketing" , "CD's". "Family" and so on.
+
+## Menu
+
+The Planet key shows the menu bar
+Tapping the Planet key again, moves the open menu 1 to the right; The right arrow key does the same.
+Escape key hides the menu
+Left Right keys close the current menu and open the next / previous one.
+
+
+
+The menu of KeyCommander offers the following structure
 
 
