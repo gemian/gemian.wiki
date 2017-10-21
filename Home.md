@@ -60,8 +60,8 @@ KeyCommander is the shell / finder / explorer.
 
 * Apps are placed in a horizontal row
 * Below each app, the most recent used files by that app are listed
-** Under the mail app, the accounts are listed
-** Under the Calendar apps, the different calendars are listed
+* * Under the mail app, the accounts are listed
+* * Under the Calendar apps, the different calendars are listed
 
 
 ## Navigation
