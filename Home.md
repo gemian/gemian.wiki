@@ -32,9 +32,12 @@ This project consists of
 
 We don't exactly know what Planet Computers are ultimately going to provide, nor the licenses it will be released under as they like to keep their cards close to their chest. But it looks like under Android they will be providing a fuller experience, and under Linux (Debian 9.0) they will be just offering the drivers to access the features of the device. Given this its most likely that this project will focus on the basic user level applications for use on the Linux side, who wants to switch OS's and have half their SMS's stored in a different place based upon which OS was booted at the time of reception.
 
-Timeline
+## Timeline
 * Currently - build up a list of desired applications, one wiki page each, with desired functionality and a list of current open source applications from other platforms that are available for porting, with pro/con's of each.
 * Release of Gemini - Nov/Dec 2017 - we can then evaluate what is provided and hope to get a hint of what Planet computers will be working on next, so we don't duplicate work.
 
-Funding
+## Funding
 * Possibility of using something like https://www.patreon.com/ to raise regular small donations to fund any hosting of apt repository's or to build up a bank of cash to then pay for dev time. Note: need a democratic way of directing cash in the most needed direction.
+
+## Implementation
+A custom apt repository that would contain various packages, primarily the user would add our apt repository then install one application 'gemini-keyboard-apps' which would depend upon the whole suite of applications to pull them all in.
