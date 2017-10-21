@@ -47,7 +47,7 @@ A custom apt repository that would contain various packages, primarily the user 
 
 KeyCommander is the shell / finder / explorer. 
 
- ![](images/images/keycommander.png)
+ ![](images/keycommander.png)
 
 
 
