@@ -52,9 +52,9 @@ A custom apt repository that would contain various packages, primarily the user 
 
 ## Menu - for all apps
 
-The Planet key shows the menu bar
-Tapping the Planet key again, moves the open menu 1 to the right; The right arrow key does the same.
-Escape key hides the menu
+The Planet key shows the menu bar  
+Tapping the Planet key again, moves the open menu 1 to the right; The right arrow key does the same.  
+Escape key hides the menu  
 Left Right keys close the current menu and open the next / previous one.
 
 
