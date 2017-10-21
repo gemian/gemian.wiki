@@ -28,6 +28,14 @@ This project consists of
 * migration - wiki pages/instructions on how to move data from/to other devices from the contacts/messages back ends of other devices
 * sheet
 * word
+* email
+* browser
+* terminal
+
+An app is only considered a valid keyboard app if every and all functions can be activated with the keyboard. At no time it should be necessary to touch the screen to perform a function.
+Touch functions may be offered as an alternative, for example selecting a cell in a spreadsheet.  But always, it should also be possible to perform that function with the keys.
+
+
 
 We don't exactly know what Planet Computers are ultimately going to provide, nor the licenses it will be released under as they like to keep their cards close to their chest. But it looks like under Android they will be providing a fuller experience, and under Linux (Debian 9.0) they will be just offering the drivers to access the features of the device. Given this its most likely that this project will focus on the basic user level applications for use on the Linux side, who wants to switch OS's and have half their SMS's stored in a different place based upon which OS was booted at the time of reception.
 
@@ -48,6 +56,10 @@ A custom apt repository that would contain various packages, primarily the user 
 KeyCommander is the shell / finder / explorer. 
 
  ![](images/keycommander.png)
+
+
+* Apps are placed in a horizontal row
+* Below each app, the most recent used files by that app are listed
 
 
 
