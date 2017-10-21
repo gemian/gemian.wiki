@@ -40,3 +40,14 @@ We don't exactly know what Planet Computers are ultimately going to provide, nor
 
 ## Implementation
 A custom apt repository that would contain various packages, primarily the user would add our apt repository then install one application 'gemini-keyboard-apps' which would depend upon the whole suite of applications to pull them all in.
+
+
+
+# KeyCommander
+
+KeyCommander is the shell / finder / explorer. 
+
+ ![](images/images/keycommander.png)
+
+
+
