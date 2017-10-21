@@ -16,20 +16,25 @@ Upon startup, the top listed file of the first (left) app is selected. With the 
 In the example screenshot , if "Resume A" is slected and the right arrow key is tapped a few times, the selection goes to "Budget 2018" , "@Yahoo", "Marketing" , "CD's". "Family" and so on.
 
 
+
 The menu of KeyCommander offers the following structure
 
 * Archive
 * SD Card
+  * File Explorer
+  * Create Directory
+  * Remove Directory
+  * Format SD Card
+  * Wipe SD Card
+  * Rename SD Card
 * Apps
   * Install
   * Install Standard
   * Remove
   * Assign Key
-    ------
   * Stop App
   * Stop All Apps
   * Force Quit App
 * Info
 * Settings
 * Special
-
