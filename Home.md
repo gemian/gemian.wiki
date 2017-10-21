@@ -12,7 +12,7 @@ Both the Psion 5 and the new Gemini sport a touch screen. But when typing on a c
 ![](https://drive.google.com/file/d/0B6htDjR7kKlJMHZvbkVLSjdMMzQ/view?usp=sharing)
 
 
-![](/images/gemini-keyboard-uk.png)
+![](images/gemini-keyboard-uk.png)
 
 Important Keys
 For navigation the following keys are important
