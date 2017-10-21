@@ -36,7 +36,7 @@ An app is only considered a valid keyboard app if (A) **every and all functions 
 Touch functions may be offered as an alternative, for example selecting a cell in a spreadsheet.  But always, it should also be possible to perform that function with the keys.
 AND (B) the app is **full screen** all the time. Keyboard Apps do not use overlapping windows. The always operate in 'full screen' mode.
 
-These restrictions should only apply when the app is running on the internal screen, when plugged into an external monitor with a mouse also attached they should revert to overlapping window mode. I can also see the utility of being able to run two applications in split screen mode where the use of alt-tab to switch focus between the apps comes into play.
+These restrictions should only apply when the app is running on the internal screen, when plugged into an external monitor with a mouse also attached they should revert to overlapping window mode. I can also see the utility of being able to run two applications in split screen mode where the use of Planet+Tab to switch focus between the apps comes into play.
 
 We don't exactly know what Planet Computers are ultimately going to provide, nor the licenses it will be released under as they like to keep their cards close to their chest. But it looks like under Android they will be providing a fuller experience, and under Linux (Debian 9.0) they will be just offering the drivers to access the features of the device. Given this its most likely that this project will focus on the basic user level applications for use on the Linux side, who wants to switch OS's and have half their SMS's stored in a different place based upon which OS was booted at the time of reception.
 
@@ -58,4 +58,4 @@ Tapping the Planet key again, moves the open menu 1 to the right; The right arro
 Escape key hides the menu  
 Left Right keys close the current menu and open the next / previous one.
 
-Menu+space to launch a quick run search box that will launch specified app.
+Planet+space to launch a quick run search box that will launch specified app.
