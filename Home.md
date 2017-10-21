@@ -26,6 +26,8 @@ This project consists of
 * data app that allows configuration and editing of card style customisable fields of data (ie recipes, contacts etc)
 * contacts - using above data app with a fixed list of fields?
 * migration - wiki pages/instructions on how to move data from/to other devices from the contacts/messages back ends of other devices
+* sheet
+* word
 
 We don't exactly know what Planet Computers are ultimately going to provide, nor the licenses it will be released under as they like to keep their cards close to their chest. But it looks like under Android they will be providing a fuller experience, and under Linux (Debian 9.0) they will be just offering the drivers to access the features of the device. Given this its most likely that this project will focus on the basic user level applications for use on the Linux side, who wants to switch OS's and have half their SMS's stored in a different place based upon which OS was booted at the time of reception.
 
