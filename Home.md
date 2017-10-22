@@ -34,10 +34,9 @@ This project consists of
 
 We could port applications from a variety of sources (see [Resources](Resources))
 
-An app is only considered a valid app for inclusion if:-
+An app is only considered a valid app for inclusion if all the following criteria are met:-
 1. **every and all functions can be activated with the keyboard**. At no time it should be necessary to touch the screen to perform a function.  
 Touch functions may be offered as an alternative, for example selecting a cell in a spreadsheet.  But always, it should also be possible to perform that function with the keys.  
-AND  
 1. the app is **full screen** all the time. Keyboard Apps do not use overlapping windows. The always operate in 'full screen' mode.
 1. the app makes use of the DPI of the screen to scale text to readable without putting your nose next to the screen.
 
