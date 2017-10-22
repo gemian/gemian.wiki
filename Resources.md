@@ -1,4 +1,14 @@
-Sailfish OS  [.org](https://sailfishos.org)
+## Tizen/EFL
+
+The enlightenment window manager is available in Debian repository's, apps from Tizen are likely to be using EFL so it could be a useful source for portable projects.
+
+## Ubuntu Touch
+
+Based upon QT and QTQuick, all applications source code available could be a useful source of portable projects.
+
+## [SailfishOS.org](https://sailfishos.org)
+
+Based upon QT and QTQuick, apparently apps may not be so easy to port:
 
  [Sailfish OS article 2015](http://www.pocket-lint.com/news/131808-5-reasons-why-sailfish-os-2-0-should-worry-apple-google-and-microsoft)
 
