@@ -31,6 +31,7 @@ This project consists of
 * email
 * browser
 * terminal
+* maps
 
 We could port applications from a variety of sources (see [Resources](Resources))
 
