@@ -6,6 +6,8 @@ The enlightenment window manager is available in Debian repository's, apps from 
 
 Based upon QT and QTQuick, all applications source code available could be a useful source of portable projects.
 
+The project is discontinued by Canonical, so any ported projects would avoid the overhead of having to port others changes, but no one else would be likely to fix bugs either.
+
 ## [SailfishOS.org](https://sailfishos.org)
 
 Based upon QT and QTQuick, apparently apps may not be so easy to port:
