@@ -59,14 +59,14 @@ A custom apt repository that would contain various packages, primarily the user 
 
 Options:-
 
-Follow the more Linux centric pattern:
-Planet+space to show menu and give it focus for navigation with arrow keys/enter/escape
-Planet+tab to switch applications
-Ctrl+tab to move keyboard focus within application
+Follow the more Linux centric pattern:  
+Planet+space to show menu and give it focus for navigation with arrow keys/enter/escape  
+Planet+tab to switch applications  
+Ctrl+tab to move keyboard focus within application  
 
-Or make something specific to Gemini:
+Or make something specific to Gemini:  
 The Planet key shows the menu bar  
 Tapping the Planet key again, moves the open menu 1 to the right; The right arrow key does the same.  
 Escape key hides the menu  
-Left Right keys close the current menu and open the next / previous one.
-Planet+space to launch a quick run search box that will launch specified app.
+Left Right keys close the current menu and open the next / previous one.  
+Planet+space to launch a quick run search box that will launch specified app.  
