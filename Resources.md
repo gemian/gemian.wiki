@@ -20,3 +20,9 @@ _They want to license their sw, & the only way they feel they can do that most e
 _N.B._
 _They've contributed to a completely open uppermost layer called "Nemo", a small am't of their own closed UX was released to it, & others have contributed separately to it too. But the hope is that one day they'll release the entire shebang to Nemo, or Nemo will remain sep. & they'll just open all of Sailfish's UX in a sep. sister project._
 _*in some ways more-so than UT & Tizen_
+
+
+## List Of UI Toolkits
+
+[List - wikipedia](https://en.wikipedia.org/wiki/List_of_widget_toolkits#Cross-platform)
+
