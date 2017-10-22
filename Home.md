@@ -19,7 +19,7 @@ For navigation the following keys are important
 * 
 
 This project consists of
-* a framework for developing keyboard oriented apps
+* a set of design guidelines for developing keyboard oriented apps
 * [KeyCommander](https://github.com/adamboardman/gemini-keyboard-apps/wiki/KeyCommander) - shell with recent files list
 * calendar
 * messaging
@@ -32,9 +32,14 @@ This project consists of
 * browser
 * terminal
 
-An app is only considered a valid keyboard app if (A) **every and all functions can be activated with the keyboard**. At no time it should be necessary to touch the screen to perform a function.
-Touch functions may be offered as an alternative, for example selecting a cell in a spreadsheet.  But always, it should also be possible to perform that function with the keys.
-AND (B) the app is **full screen** all the time. Keyboard Apps do not use overlapping windows. The always operate in 'full screen' mode.
+We could port applications from a variety of sources (see [Resources](Resources))
+
+An app is only considered a valid app for inclusion if:-
+1 **every and all functions can be activated with the keyboard**. At no time it should be necessary to touch the screen to perform a function.  
+Touch functions may be offered as an alternative, for example selecting a cell in a spreadsheet.  But always, it should also be possible to perform that function with the keys.  
+AND  
+1 the app is **full screen** all the time. Keyboard Apps do not use overlapping windows. The always operate in 'full screen' mode.
+1 the app makes use of the DPI of the screen to scale text to readable without putting your nose next to the screen.
 
 These restrictions should only apply when the app is running on the internal screen, when plugged into an external monitor with a mouse also attached they should revert to overlapping window mode. I can also see the utility of being able to run two applications in split screen mode where the use of Planet+Tab to switch focus between the apps comes into play.
 
