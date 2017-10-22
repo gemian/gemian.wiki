@@ -55,11 +55,18 @@ We don't exactly know what Planet Computers are ultimately going to provide, nor
 A custom apt repository that would contain various packages, primarily the user would add our apt repository then install one application 'gemini-keyboard-apps' which would depend upon the whole suite of applications to pull them all in.
 
 
-## Menu - for all apps
+## Standard keyboard shortcuts
 
+Options:-
+
+Follow the more Linux centric pattern:
+Planet+space to show menu and give it focus for navigation with arrow keys/enter/escape
+Planet+tab to switch applications
+Ctrl+tab to move keyboard focus within application
+
+Or make something specific to Gemini:
 The Planet key shows the menu bar  
 Tapping the Planet key again, moves the open menu 1 to the right; The right arrow key does the same.  
 Escape key hides the menu  
 Left Right keys close the current menu and open the next / previous one.
-
 Planet+space to launch a quick run search box that will launch specified app.
