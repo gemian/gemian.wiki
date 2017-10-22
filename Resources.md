@@ -1,4 +1,6 @@
-Sailfish OS  [Sailfish OS article 2015](http://www.pocket-lint.com/news/131808-5-reasons-why-sailfish-os-2-0-should-worry-apple-google-and-microsoft)
+Sailfish OS  [.org](https://sailfishos.org)
+
+ [Sailfish OS article 2015](http://www.pocket-lint.com/news/131808-5-reasons-why-sailfish-os-2-0-should-worry-apple-google-and-microsoft)
 
 _"Also, the SailfishOS isn't open source, yet"_
 _It is, just much of the uppermost (UX) layer isn't. The middle & base layers (MeR) are pretty-much completely open*, all the important plumbing etc, there's some good explanatory diagrams somewhere on the Sailfish site IIRC._
