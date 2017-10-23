@@ -1,3 +1,7 @@
+## Linux apps
+
+Perhaps Debian already comes with Gnome/KDE apps that cover the use cases we need. Probably worth investigating.
+
 ## Tizen/EFL
 
 The enlightenment window manager is available in Debian repository's, apps from Tizen are likely to be using EFL so it could be a useful source for portable projects.
