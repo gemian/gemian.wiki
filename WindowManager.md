@@ -40,4 +40,4 @@ RAM: 460-480M
 
 Heavy weight, discounted.
 
-
+RAM: 490-510M
