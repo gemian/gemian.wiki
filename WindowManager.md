@@ -9,3 +9,20 @@ External screen DPI:nnn
 Projectors would need a DPI that includes a factor of the distance the audience is from the screen, so perhaps DPI is not the right thing to use? You really need a Pixels per degree of eyeball vision at expected eyeball distance.
 
 From reading the comments from supporters on the indiegogo page, some folk may actually want to have text readable with their nose to the screen and others whilst sitting it on a desk at arms length, so perhaps the screen settings should start with a sane default but let the user pick their own value.
+
+## Possible window managers
+
+### LXDE
+
+Looks to be the default shipping on Gemini Debian.
+
+### Enlightenment
+
+Available in Debian, looks to have a good bling to cpu/ram usage ratio.
+
+
+
+### Gnome/KDE
+
+Heavy weight, discounted.
+
