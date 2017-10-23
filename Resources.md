@@ -12,9 +12,9 @@ The project is discontinued by Canonical, so any ported projects would avoid the
 
 Core applications source available on [launchpad](https://launchpad.net/ubuntu-phone-coreapps)
 
-## [SailfishOS.org](https://sailfishos.org)
+## Sailfish OS
 
-Based upon QT and QTQuick:
+Based upon QT and QTQuick.
 
  [Sailfish OS article 2015](http://www.pocket-lint.com/news/131808-5-reasons-why-sailfish-os-2-0-should-worry-apple-google-and-microsoft)
 
@@ -25,6 +25,7 @@ _N.B._
 _They've contributed to a completely open uppermost layer called "Nemo", a small am't of their own closed UX was released to it, & others have contributed separately to it too. But the hope is that one day they'll release the entire shebang to Nemo, or Nemo will remain sep. & they'll just open all of Sailfish's UX in a sep. sister project._
 _*in some ways more-so than UT & Tizen_
 
+Some application sources are available in a couple of places in github: [sailfishos](https://github.com/sailfishos) and [nemomobile](https://github.com/nemomobile). The apps generally have names like qmlcalc/qmlcontacts etc.
 
 ## List Of UI Toolkits
 
