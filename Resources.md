@@ -10,6 +10,8 @@ Based upon QT and QTQuick, all applications source code available could be a use
 
 The project is discontinued by Canonical, so any ported projects would avoid the overhead of having to port others changes, but no one else would be likely to fix bugs either.
 
+Core applications source available on [launchpad](https://launchpad.net/ubuntu-phone-coreapps)
+
 ## [SailfishOS.org](https://sailfishos.org)
 
 Based upon QT and QTQuick:
