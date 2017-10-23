@@ -16,7 +16,7 @@ Looks to be the default shipping on Gemini Debian.
 
 ### LXQt
 
-A rewrite of LXDE using much more of the QT libs so would also be a good fit for porting apps from UT or Sailfish origin.
+A rewrite of LXDE using much the QT libs so would also be a good fit for porting apps from UT or Sailfish origin.
 
 ### Enlightenment
 
