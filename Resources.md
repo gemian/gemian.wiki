@@ -2,6 +2,8 @@
 
 The enlightenment window manager is available in Debian repository's, apps from Tizen are likely to be using EFL so it could be a useful source for portable projects.
 
+List of [applications](https://wiki.tizen.org/Tizen_3.0_Porting_Guide#Application). With source available at [source.tizen.org](https://review.tizen.org/git/).
+
 ## Ubuntu Touch
 
 Based upon QT and QTQuick, all applications source code available could be a useful source of portable projects.
@@ -10,7 +12,7 @@ The project is discontinued by Canonical, so any ported projects would avoid the
 
 ## [SailfishOS.org](https://sailfishos.org)
 
-Based upon QT and QTQuick, apparently apps may not be so easy to port:
+Based upon QT and QTQuick:
 
  [Sailfish OS article 2015](http://www.pocket-lint.com/news/131808-5-reasons-why-sailfish-os-2-0-should-worry-apple-google-and-microsoft)
 
