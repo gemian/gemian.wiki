@@ -19,7 +19,7 @@ For navigation the following keys are important
 * 
 
 This project consists of
-* [WindowManager](https://github.com/adamboardman/gemini-keyboard-apps/wiki/WindowManager) with per screen DPI's so that text can auto-scale to sensible sizes between internal and external screens.
+* [WindowManager](https://github.com/adamboardman/gemini-keyboard-apps/wiki/WindowManager) with per screen scale factor so that text can auto-scale to sensible sizes between internal and external screens.
 * a set of design guidelines for developing keyboard oriented apps
 * [KeyCommander](https://github.com/adamboardman/gemini-keyboard-apps/wiki/KeyCommander) - shell with recent files list
 * calendar
