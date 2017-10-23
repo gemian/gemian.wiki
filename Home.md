@@ -71,4 +71,8 @@ The Planet key shows the menu bar
 Tapping the Planet key again, moves the open menu 1 to the right; The right arrow key does the same.  
 Escape key hides the menu  
 Left Right keys close the current menu and open the next / previous one.  
-Planet+space to launch a quick run search box that will launch specified app.  
+Planet+space to launch a quick run search box that will launch specified app. 
+
+## Power management
+
+Likely to be a hot issue, will need to find and use monitoring tools to identify badly behaved apps/drivers and raise upstream bugs etc. Hopefully the supplied drivers will all be modern ones using interrupts rather than polling etc.
