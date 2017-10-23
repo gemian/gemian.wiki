@@ -1,5 +1,3 @@
-# Window Manager
-
 We need an efficient window manager that is preferably available on Debian and supports a per screen scale factor.
 
 ## DPI or Pixels per Degree at Distance (PDD)
