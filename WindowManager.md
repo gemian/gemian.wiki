@@ -12,7 +12,7 @@ From reading the comments from supporters on the indiegogo page, some folk may a
 
 ### LXDE
 
-Looks to be the default shipping on Gemini Debian. Uses some QT libs so would be a good fit for porting apps from UT or Sailfish origin.
+Looks to be the default shipping on Gemini Debian.
 
 ### LXQt
 
