@@ -23,6 +23,7 @@ This project consists of
 * a set of design guidelines for developing keyboard oriented apps
 * [KeyCommander](https://github.com/adamboardman/gemini-keyboard-apps/wiki/KeyCommander) - shell with recent files list
 * calendar
+* phone - being able to make calls is some what essential
 * messaging
 * [Data](Data) - app that allows configuration and editing of card style customisable fields of data (ie recipes, contacts etc)
 * contacts - using above data app with a fixed list of fields?
