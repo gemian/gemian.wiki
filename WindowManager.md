@@ -16,15 +16,28 @@ From reading the comments from supporters on the indiegogo page, some folk may a
 
 Looks to be the default shipping on Gemini Debian.
 
+RAM: 360-380M
+
 ### LXQt
 
 A rewrite of LXDE using much the QT libs so would also be a good fit for porting apps from UT or Sailfish origin.
+
+RAM: 390-410M
 
 ### Enlightenment
 
 Available in Debian, looks to have a good bling to cpu/ram usage ratio. Would be a good fit for porting apps from Tizen origin.
 
-### Gnome/KDE
+RAM: 190-210M
+
+### Gnome
 
 Heavy weight, discounted.
+
+RAM: 460-480M
+
+### KDE
+
+Heavy weight, discounted.
+
 
