@@ -14,13 +14,11 @@ From reading the comments from supporters on the indiegogo page, some folk may a
 
 ### LXDE
 
-Looks to be the default shipping on Gemini Debian.
+Looks to be the default shipping on Gemini Debian. Based upon QT so would be a good fit for porting apps from UT or Sailfish origin.
 
 ### Enlightenment
 
-Available in Debian, looks to have a good bling to cpu/ram usage ratio.
-
-
+Available in Debian, looks to have a good bling to cpu/ram usage ratio. Would be a good fit for porting apps from Tizen origin.
 
 ### Gnome/KDE
 
