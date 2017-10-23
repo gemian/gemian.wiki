@@ -1,5 +1,7 @@
 We need an efficient window manager that is preferably available on Debian and supports a per screen scale factor.
 
+[Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_X_Window_System_desktop_environments)
+
 ## DPI or Pixels per Degree at Distance (PDD)
 
 Internal screen DPI:nnn  
