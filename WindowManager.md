@@ -30,6 +30,8 @@ Available in Debian, looks to have a good bling to cpu/ram usage ratio. Would be
 
 RAM: 190-210M
 
+It has a mobile mode supported by the Illume module - This is a module to make Enlightenment tuned for embedded touchscreen displays such as on phones and web-pads with windows always being fullscreen and having a simplified application launcher and manager.
+
 ### Gnome
 
 Heavy weight, discounted.
