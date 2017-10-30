@@ -16,6 +16,12 @@ The project is discontinued by Canonical, so any ported projects would avoid the
 
 Core applications source available on [launchpad](https://launchpad.net/ubuntu-phone-coreapps)
 
+## KDE
+
+KDE/Blue Systems has a mobile operating systems in the form of both Debian and Ubuntu base, Ubuntu using Project Halium which is the community continuation of Ubuntu Touch. Packages are built on a CI system https://build.neon.kde.org/ Plasma Mobile is the frontend https://plasma-mobile.org/
+
+It's a real Linux system so you know what's going on and can vet most of the code.  It's why Purism have chosen it for the Librem5 security focused phone https://puri.sm/shop/librem-5/
+
 ## Sailfish OS
 
 Based upon QT and QTQuick.
