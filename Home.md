@@ -29,7 +29,7 @@ This project consists of
 * contacts - using above data app with a fixed list of fields?
 * migration - wiki pages/instructions on how to move data from/to other devices from the contacts/messages back ends of other devices
 * sheet
-* word
+* [Word](Word)
 * email
 * browser
 * terminal
