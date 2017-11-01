@@ -19,15 +19,15 @@ For navigation the following keys are important
 * 
 
 This project consists of
-* [WindowManager](https://github.com/adamboardman/gemini-keyboard-apps/wiki/WindowManager) with per screen scale factor so that text can auto-scale to sensible sizes between internal and external screens.
+* [WindowManager](WindowManager) with per screen scale factor so that text can auto-scale to sensible sizes between internal and external screens.
 * a set of design guidelines for developing keyboard oriented apps
-* [KeyCommander](https://github.com/adamboardman/gemini-keyboard-apps/wiki/KeyCommander) - shell with recent files list
+* [KeyCommander](KeyCommander) - shell with recent files list
 * calendar
 * phone - being able to make calls is some what essential
 * messaging
 * [Data](Data) - app that allows configuration and editing of card style customisable fields of data (ie recipes, contacts etc)
 * contacts - using above data app with a fixed list of fields?
-* migration - wiki pages/instructions on how to move data from/to other devices from the contacts/messages back ends of other devices
+* [Migration](Migration) - wiki pages/instructions on how to move data from/to other devices from the contacts/messages back ends of other devices
 * sheet
 * [Word](Word)
 * email
