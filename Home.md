@@ -13,20 +13,22 @@ The project will be delivered via an additional apt repository that contains ini
 ## Discussions on components
 
 * [WindowManager](WindowManager) with per screen scale factor so that text can auto-scale to sensible sizes between internal and external screens.
-* a set of design guidelines for developing keyboard oriented apps
+* ability to turn on/off WiFi, Bluetooth, Cellular Data
 * [KeyCommander](KeyCommander) - shell with recent files list
 * [Calendar](Calendar)
 * [Contacts](Contacts)
 * [Phone](Phone) - being able to make calls is some what essential
 * messaging
 * [Data](Data) - app that allows configuration and editing of card style customisable fields of data (ie recipes etc)
-* [Migration](Migration) - wiki pages/instructions on how to move data from/to other devices from the contacts/messages back ends of other devices
 * sheet
 * [Word](Word)
 * email
 * browser - firefox-esr - keyboard navigation looks OK
 * terminal
 * maps
+
+* [Migration](Migration) - wiki pages/instructions on how to move data from/to other devices from the contacts/messages back ends of other devices
+* a set of design guidelines for developing keyboard oriented apps
 
 We could port applications from a variety of sources (see [Resources](Resources))
 
