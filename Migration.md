@@ -15,4 +15,4 @@ NOTE: Assumption that we will use evolution-data-server as the contacts/calendar
 
 # Text Messages
 
-Need to decide upon backend for this. UT uses its own sqlite file, what do other Sailfish/Tizen use?
+Need to decide upon backend for this. UT uses its own sqlite database, what do other Sailfish/Tizen use?
