@@ -26,7 +26,6 @@ The project will be delivered via an additional apt repository that contains ini
 * browser - firefox-esr - keyboard navigation looks OK
 * terminal
 * maps
-
 * [Migration](Migration) - wiki pages/instructions on how to move data from/to other devices from the contacts/messages back ends of other devices
 * a set of design guidelines for developing keyboard oriented apps
 
