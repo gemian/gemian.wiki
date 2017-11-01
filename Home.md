@@ -24,7 +24,7 @@ The project will be delivered via an additional apt repository that contains ini
 * sheet
 * [Word](Word)
 * email
-* browser
+* browser - firefox-esr - keyboard navigation looks OK
 * terminal
 * maps
 
