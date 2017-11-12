@@ -10,7 +10,7 @@ Both the Psion 5 and the new Gemini sport a touch screen. But when typing on a c
 
 The project will be delivered via an additional apt repository that contains initially a 'gemini-keyboard-apps' meta package that depends on all the requisites within Debian. Then as we branch, customise and extend components it will contain these and the meta package will then pull in these modified versions.
 
-* [DebianPPA](DebianPPA) - to pull in packages of regular debian to use
+* [DebianRepository](DebianRepository) - to pull in packages of regular debian to use
 * [SnapPackages](SnapPackages) - to pull in newly created snaps (may not be useful see discussion)
 
 ## Discussions on components
