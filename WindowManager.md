@@ -26,7 +26,7 @@ RAM: 390-410M
 
 ### Enlightenment
 
-Available in Debian, looks to have a good bling to cpu/ram usage ratio. Would be a good fit for porting apps from Tizen origin.
+Would probably need a more recent version packaging for Debian only E17 available D9, looks to have a good bling to cpu/ram usage ratio. Would be a good fit for porting apps from Tizen origin.
 
 RAM: 190-210M
 
