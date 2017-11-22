@@ -38,7 +38,7 @@ Heavy weight, discounted.
 
 RAM: 460-480M
 
-### KDE (presumably Plasma 4 or very old Plasma 5, specifics unknown)
+### KDE (as part of Debian 9)
 
 Heavy weight, discounted.
 
