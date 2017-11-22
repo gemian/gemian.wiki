@@ -44,8 +44,12 @@ Heavy weight, discounted.
 
 RAM: 490-510M
 
-### Plasma 5 (i.e. Plasma Mobile)
+### Plasma 5
 
-Designed for touch use, based on the Plasma tech by KDE.
+Designed for touch use, based on the Plasma tech by KDE.  Uses Qt.
 
-RAM: around 330M (see: http://i.imgur.com/EuOZTL3.png )
+Same codebase has different profiles for e.g. Mobile, Netbook or Desktop, would allow for changing form on monitor plugin.
+
+Example users: due to be default on Pinebook https://www.pine64.org/?product=pinebook and https://puri.sm/shop/librem-5/
+
+RAM: around 330M (see: http://embra.edinburghlinux.co.uk/~jr/EuOZTL3.png )
