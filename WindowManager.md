@@ -32,6 +32,16 @@ RAM: 190-210M
 
 It has a mobile mode supported by the Illume module - This is a module to make Enlightenment tuned for embedded touchscreen displays such as on phones and web-pads with windows always being fullscreen and having a simplified application launcher and manager.
 
+### Plasma 5
+
+Designed for touch use, based on the Plasma tech by KDE.  Uses Qt.
+
+Same codebase has different profiles for e.g. Mobile, Netbook or Desktop, would allow for changing form on monitor plugin.
+
+Example users: due to be default on Pinebook https://www.pine64.org/?product=pinebook and https://puri.sm/shop/librem-5/
+
+RAM: around 330M (see: http://embra.edinburghlinux.co.uk/~jr/EuOZTL3.png )
+
 ### Gnome
 
 Heavy weight, discounted.
@@ -44,12 +54,3 @@ Heavy weight, discounted.
 
 RAM: 490-510M
 
-### Plasma 5
-
-Designed for touch use, based on the Plasma tech by KDE.  Uses Qt.
-
-Same codebase has different profiles for e.g. Mobile, Netbook or Desktop, would allow for changing form on monitor plugin.
-
-Example users: due to be default on Pinebook https://www.pine64.org/?product=pinebook and https://puri.sm/shop/librem-5/
-
-RAM: around 330M (see: http://embra.edinburghlinux.co.uk/~jr/EuOZTL3.png )
