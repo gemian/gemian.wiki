@@ -38,8 +38,14 @@ Heavy weight, discounted.
 
 RAM: 460-480M
 
-### KDE
+### KDE (presumably Plasma 4 or very old Plasma 5, specifics unknown)
 
 Heavy weight, discounted.
 
 RAM: 490-510M
+
+### Plasma 5 (i.e. Plasma Mobile)
+
+Designed for touch use, based on the Plasma tech by KDE.
+
+RAM: around 330M (see: http://i.imgur.com/EuOZTL3.png )
