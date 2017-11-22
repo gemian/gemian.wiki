@@ -12,7 +12,7 @@ List of [applications](https://wiki.tizen.org/Tizen_3.0_Porting_Guide#Applicatio
 
 Based upon QT and QTQuick, all applications source code available could be a useful source of portable projects.
 
-The project is discontinued by Canonical, so any ported projects would avoid the overhead of having to port others changes, but no one else would be likely to fix bugs either.
+The project is discontinued by Canonical, but others have picked it up: [ubports](https://ubports.com/)
 
 Core applications source available on [launchpad](https://launchpad.net/ubuntu-phone-coreapps)
 
