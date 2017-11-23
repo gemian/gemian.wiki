@@ -50,9 +50,11 @@ We don't exactly know what Planet Computers are ultimately going to provide, nor
 
 We should aim to get all branched applications changes pushed upstream so that with the next release of Debian there are less packages that need to be branched.
 
+Initial investigations of versions of Window Managers contained in the Debian 9 release indicate that we are likely to want more up to date ones. The light touch approach may not be the best.
+
 ## Timeline
 * Currently - build up a list of desired applications, one wiki page each, with desired functionality and a list of current open source applications from other platforms that are available for porting, with pro/con's of each.
-* Release of Gemini - Nov/Dec 2017 - we can then evaluate what is provided and hope to get a hint of what Planet computers will be working on next, so we don't duplicate work.
+* Release of Gemini - Jan 2017 - we can then evaluate what is provided and hope to get a hint of what Planet computers will be working on next, so we don't duplicate work.
 
 ## Funding
 * Possibility of using something like https://www.patreon.com/ or https://www.bountysource.com/ to raise regular small donations to fund any hosting of apt repository's or to build up a bank of cash to then pay for dev time. Note: need a democratic way of directing cash in the most needed direction.
