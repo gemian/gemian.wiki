@@ -91,9 +91,6 @@ Update:
 > apt-get update  
 > apt-get install docker-engine
 
-Install image (takes about 2.5GB)
-> sudo docker pull kdeneon/plasma
-
 Can then run full kdeneon within a window, or a single app.
 
 ### Full KDENeon
@@ -104,4 +101,4 @@ Run Xephyr x in x system (picked half native size for testing on a desktop):
 Run neon in docker talking to the Xephyr x (Takes another +1GB of downloads):
 > sudo docker run -v /tmp/.X11-unix:/tmp/.X11-unix kdeneon/plasma:user
 
-
+(this will actually install the image and container)
