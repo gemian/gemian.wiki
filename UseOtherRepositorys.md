@@ -4,6 +4,8 @@ KDE Neon tracks the latest KDE software and builds upon the latest Ubuntu LTS.
 
 ## linux containers - lxc
 
+Basic ubuntu + a couple of neon apps will use 2.5GB of disk.
+
 Install lxc:
 > sudo apt-get install lxc
 
