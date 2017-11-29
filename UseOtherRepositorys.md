@@ -93,7 +93,7 @@ Update:
 
 Can then run full kdeneon within a window, or a single app.
 
-### Full KDENeon
+### Full KDENeon inside docker
 
 Run Xephyr x in x system (picked half native size for testing on a desktop):
 > Xephyr -screen 1080x540 :1 &
@@ -102,3 +102,12 @@ Run neon in docker talking to the Xephyr x (Takes another +1GB of downloads):
 > sudo docker run -v /tmp/.X11-unix:/tmp/.X11-unix kdeneon/plasma:user
 
 (this will actually install the image and container)
+
+You can then login to the neon and use it as if you'd installed neon natively.
+
+### Run single application from KDENeon inside docker
+
+Run konsole from inside docker:
+> docker run -v /tmp/.X11-unix:/tmp/.X11-unix -e DISPLAY=:0 kdeneon/plasma:user konsole
+
+This maps the internal and external X11's together and as long as the internal/external userid's are the same you don't need to run xhost + to open up access.
