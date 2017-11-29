@@ -12,6 +12,7 @@ The project will be delivered via an additional apt repository that contains ini
 
 * [DebianRepository](DebianRepository) - to pull in packages of regular debian to use
 * [SnapPackages](SnapPackages) - to pull in newly created snaps (may not be useful see discussion)
+* [UseOtherRepositorys](UseOtherRepositorys) - we can pull packages from other distros with lxc and docker
 
 ## Discussions on components
 
