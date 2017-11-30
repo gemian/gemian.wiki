@@ -26,7 +26,7 @@ The project will be delivered via an additional apt repository that contains ini
 * [Data](Data) - app that allows configuration and editing of card style customisable fields of data (ie recipes etc)
 * sheet
 * [Word](Word)
-* email
+* [Email](Email)
 * browser - firefox-esr - keyboard navigation looks OK
 * terminal
 * maps
