@@ -49,7 +49,9 @@ How to install the latest dev branch of kube/sink on Debian 9.
 
 ### Kube
 > git clone git:://anongit.kde.org/kube.git  
+
 edit CMakeLists.txt to downgrade ECM required from 5.29 to 5.26: find_package(ECM 5.26.0 REQUIRED NO_MODULE)  
+
 > cd kube  
 > mkdir build  
 > cd build  
