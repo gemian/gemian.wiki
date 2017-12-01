@@ -38,3 +38,6 @@ The menu of KeyCommander offers the following structure
 * Info
 * Settings
 * Special
+
+## Implementation
+
