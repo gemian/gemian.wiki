@@ -58,6 +58,8 @@ edit CMakeLists.txt to downgrade ECM required from 5.29 to 5.26: find_package(EC
 > make  
 > sudo make install
 
+### Result
+
 Note: latest git code as of November 2017 builds but fails to run:  
 > QQmlApplicationEngine failed to load component  
 > file:///usr/local/share/kpackage/genericqml/org.kube.components.kube/contents/ui/main.qml:20 module "org.kube.components.kube" is not installed
