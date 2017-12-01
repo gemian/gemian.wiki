@@ -41,3 +41,10 @@ The menu of KeyCommander offers the following structure
 
 ## Implementation
 
+### Enlightenment
+
+In the case of E as a window manager this could be done as a e-module that would configures all the relevant bits of e/efl that already exist to lay them out nicely.
+
+### QT
+
+Not investigated yet.
