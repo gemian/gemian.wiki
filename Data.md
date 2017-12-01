@@ -6,6 +6,9 @@ Simple data application, should allow customisation of data fields. Import/Expor
 
 * Psion Data app
 
-## Application creation in progress
+## First Draft Application created
 
-https://github.com/adamboardman/gka-data-e/
+Adam created a first draft of this app using the EFL from the tip of the development branches in November 2017.  
+Source: https://github.com/adamboardman/gka-data-e/
+
+[Findings whilst Implementing](DataEFLFindings)
