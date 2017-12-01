@@ -8,7 +8,7 @@ Both the Psion 5 and the new Gemini sport a touch screen. But when typing on a c
 
 # Linux
 
-This project is focused on improving the linux side user apps so that we can remain within the linux side all the time. Switching OS's would result in for example broken text message conversations where with messages stored in a different place based upon which OS was booted at the time of message reception.
+This project is focused on improving the linux side user apps so that we can remain within the linux side all the time. Switching OS's would result in for example broken text message conversations with messages stored in a different place based upon which OS was booted at the time of message reception.
 
 # Implementation
 
