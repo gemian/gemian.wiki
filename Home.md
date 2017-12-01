@@ -6,13 +6,19 @@ Both the Psion 3 and 5 series had a clam shell form factor, not unlike kind of m
 
 Both the Psion 5 and the new Gemini sport a touch screen. But when typing on a clam shell device, touching the screen is impractical as the whole device tends to move or turn backwards. That's why it's better to have an operation that can be completely navigated with the keyboard.
 
+# Linux
+
+This project is focused on improving the linux side user apps so that we can remain within the linux side all the time. Switching OS's would result in for example broken text message conversations where with messages stored in a different place based upon which OS was booted at the time of message reception.
+
 # Implementation
 
-The project will be delivered via an additional apt repository that contains initially a 'gemini-keyboard-apps' meta package that depends on all the requisites within Debian. Then as we branch, customise and extend components it will contain these and the meta package will then pull in these modified versions.
+The project is aiming to be delivered via an additional apt repository that contains initially a 'gemini-keyboard-apps' meta package that depends on all the requisites within Debian. Then as we branch, customise and extend components it will contain these and the meta package will then pull in these modified versions.
 
 * [DebianRepository](DebianRepository) - to pull in packages of regular debian to use
 * [SnapPackages](SnapPackages) - to pull in newly created snaps (may not be useful see discussion)
 * [UseOtherRepositorys](UseOtherRepositorys) - we can pull packages from other distros with lxc and docker
+
+Initial investigations of versions of Window Managers contained in the Debian 9 release indicate that we are likely to want more up to date ones. The light touch approach may not be the best. Newer KDE has a much lighter footprint and projects like kube/sink look promising in terms of making it easy to improve the UI in QTQuick. The Enlightenment packages available are very old and even the latest branches don't support keyboard just yet, but it looks likely they will soon.
 
 ## Discussions on components
 
@@ -47,17 +53,17 @@ These restrictions should only apply when the app is running on the internal scr
 
 ## Working with Upstreams
 
-We don't exactly know what Planet Computers are ultimately going to provide, nor the licenses it will be released under as they like to keep their cards close to their chest. But it looks like under Android they will be providing a fuller experience, and under Linux (Debian 9.0) they will be just offering the drivers to access the features of the device. Given this its most likely that this project will focus on the basic user level applications for use on the Linux side. This project is for those of us who don't want to switch OS's and have half of our SMS's stored in a different place based upon which OS was booted at the time of message reception.
+We don't exactly know what Planet Computers are ultimately going to provide, nor the licenses it will be released under as they like to keep their cards close to their chest. But it looks like under Android they will be providing a fuller experience, and under Linux (Debian 9.0) they will be just offering the drivers to access the features of the device.
 
 We should aim to get all branched applications changes pushed upstream so that with the next release of Debian there are less packages that need to be branched.
 
-Initial investigations of versions of Window Managers contained in the Debian 9 release indicate that we are likely to want more up to date ones. The light touch approach may not be the best.
-
 ## Timeline
+
 * Currently - build up a list of desired applications, one wiki page each, with desired functionality and a list of current open source applications from other platforms that are available for porting, with pro/con's of each.
-* Release of Gemini - Jan 2017 - we can then evaluate what is provided and hope to get a hint of what Planet computers will be working on next, so we don't duplicate work.
+* Release of Gemini - Jan 2017 - we can then evaluate what is provided and hope to get a hint of what Planet computers will be working on next, so we don't duplicate work, they may do some work on linux apps too.
 
 ## Funding
+
 * Possibility of using something like https://www.patreon.com/ or https://www.bountysource.com/ to raise regular small donations to fund any hosting of apt repository's or to build up a bank of cash to then pay for dev time. Note: need a democratic way of directing cash in the most needed direction.
 
 ## Keyboard
