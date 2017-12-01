@@ -1,6 +1,6 @@
 # Data using EFL
 
-I had a bash at making a clone of the Psion Series 5's Data application, so far it just supports opening, simple searching and modifying the first table within an sqlite file.
+I had a bash at making an app with similar functionality to that of the Psion Series 5's Data application, so far it just supports opening, simple searching and modifying the first table within an sqlite file.
 
 The main aim of doing this was to experience the application creation process using EFL and the suitability for creation of keyboard friendly applications.
 
