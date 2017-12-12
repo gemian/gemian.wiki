@@ -1,1 +1,1 @@
-The evolution app can be used initially, though a more customised UI might be nicer.
+The evolution app can be used initially, though a more customised UI would be nicer. A port of the Ubuntu Touch app has been started here [gka-calendar-qt](https://github.com/adamboardman/gka-calendar-qt). It uses the evolution data server so all the evolution app can be used for all the one off setup and the simpler keyboard UI for the day to day calendar use.
