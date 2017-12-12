@@ -64,4 +64,21 @@ Note: latest git code as of November 2017 builds but fails to run:
 > QQmlApplicationEngine failed to load component  
 > file:///usr/local/share/kpackage/genericqml/org.kube.components.kube/contents/ui/main.qml:20 module "org.kube.components.kube" is not installed
 
-TODO: figure out and fix...
+The listed [dependencies](http://kube.readthedocs.io/en/latest/requirements/#dependencies) suggests Qt 5.2 is all that is required, turns out this is not the case. Debian 9 comes with Qt 5.7.1, which is lacking a couple of things that Kube makes use of.
+
+We would need roll back to QtQuick.Controls 2.0:
+```
+components/kube/contents/ui/PeopleView.qml (from 2.1)
+framework/qml/SelectableItem.qml (from 2.2)
+framework/qml/TextEditor.qml (from 2.2)
+```
+Find alternatives to the use of Controls2.StackView.onActivated in:
+```
+components/kube/contents/ui/Kube.qml
+components/kube/contents/ui/PeopleView.qml
+```
+Remove api call that is not available keyNavigationEnabled this is by default bound to 'interactive' so that could be used instead:
+```
+framework/qml/GridView.qml
+```
+Note: Some of these API's are reported to be available from Qt 5.7, but clearly the documentation is wrong or debian packagers did something wrong when they built the claimed source. Apt reports - qtbase-opensource-src (5.7.1+dfsg-3)
