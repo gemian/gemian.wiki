@@ -36,6 +36,7 @@ Initial investigations of versions of Window Managers contained in the Debian 9 
 * browser - firefox-esr - keyboard navigation looks OK
 * terminal
 * maps
+* [Firewall](Firewall) - It could be useful to be able to block internet access to some applications based upon the connectivity available, eg when your paying for it.
 * [Migration](Migration) - wiki pages/instructions on how to move data from/to other devices from the contacts/messages back ends of other devices
 * a set of design guidelines for developing keyboard oriented apps
 
