@@ -28,7 +28,7 @@ Initial investigations of versions of Window Managers contained in the Debian 9 
 * [Calendar](Calendar)
 * [Contacts](Contacts)
 * [Phone](Phone) - being able to make calls is some what essential
-* messaging
+* [Messaging](Messaging) - probably telegram with sending sms/mms as a fallback
 * [Data](Data) - app that allows configuration and editing of card style customisable fields of data (ie recipes etc)
 * sheet
 * [Word](Word)
