@@ -34,6 +34,8 @@ It would be much better to have a new API to assign a keyboard short cut to each
 
 The menu doesn't respond to the keyboard at all, at a minimum the arrow keys/enter should let you navigate it, alt to open/close it. It would also be good if it was possible to follow the usual Linux practice of underlining the letter that Alt+[] will cause it to be activated. It could be an option in the theme to make this visible to the user or hidden. Likewise in the case of buttons a Ctrl+[] should be assignable and again the theme should have an option to add this to the display of the menu item for easy user feature discovery.
 
+I've added hopefully temporary hacks to support keyboard menu navigation, Alt opens/closes the menu, and arrow keys let you navigate, Return selects the item. If you open the menu with the mouse and then again with the Alt key then it gets a little confused.
+
 ## Memory leaks
 
 The underlying EFL is still in its feature development part of the cycle so the fact that valgrind reports plenty of leaks is only mildly worrying. Its also possible that the leaks are caused by miss use of the API's, which would make them a documentation bug as I'm fairly certain I'm doing the described level of tiding up.
