@@ -23,6 +23,7 @@ Initial investigations of versions of Window Managers contained in the Debian 9 
 ## Discussions on components
 
 * [WindowManager](WindowManager) with per screen scale factor so that text can auto-scale to sensible sizes between internal and external screens.
+* Lock screen - with emergency contact details available
 * ability to turn on/off WiFi, Bluetooth, Cellular Data
 * [KeyCommander](KeyCommander) - shell with recent files list
 * [Calendar](Calendar)
