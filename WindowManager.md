@@ -20,6 +20,15 @@ From reading the comments from supporters on the indiegogo page, some folk may a
 
 ## Possible window managers
 
+### XMonad (suggested by Simon5mx)
+
+http://xmonad.org/
+
+It is a tiling WM entirely driven by the keyboard. As a quick primer, mod-shift-return will bring up a terminal window; do the same again and you will have two terminal windows side-by-side. A mod-p-firefox will give you a FF on the lhs of screen and the two terminal windows stacked on the rhs. mod-h or l will widen or narrow the FF window. mod+, will put your three windows in three columns side-by-side. shift+mod+2 will move your FF window to workspace_2 & mod+2 will now switch you into workspace 2 (you have 9 in all). See 
+https://wiki.haskell.org/wikiupload/b/b8/Xmbindings.png
+
+Debian xmonad installation on a 4GB Thinkpad uses 108MiB of RAM after boot and when connected to internet wirelessly.
+
 ### LXDE
 
 Looks to be the default shipping on Gemini Debian.
