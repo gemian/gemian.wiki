@@ -6,6 +6,12 @@ Note: Feedback from backers meeting, I asked a friend to ask whether there was l
 
 One option for the mirror only case is to then detect the presence/absence of the external screen and change the scale based upon that. Possibly also dropping the brilliance/backlight on the internal screen and also flipping the touch sensor to a touch-pad mode where any drags just move the mouse pointer on the screen by the drag amount, will be interesting to see if the drivers give us any hint of pressure amount to enable tap detection.
 
+## Meta-Keys
+
+Keyboard driven window managers eg (xmonad and ratpoison) use a meta key, alt (Planet) and ctrl respectively, these are classically used for menu shortcuts and in app shortcuts. We may need to modify apps to avoid useful keys or change the meta combinations to avoid problems. It might be useful to shift them to ctrl+alt+... as no apps would be using that double combination.
+
+GKA-Data-e app already has a clash with Ctrl-t for table properties which makes that combination unavailable in ratpoison.
+
 ## Comparison
 
 [Wikipedia Comparison](https://en.wikipedia.org/wiki/Comparison_of_X_Window_System_desktop_environments)
