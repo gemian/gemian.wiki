@@ -75,4 +75,4 @@ RAM: 490-510M
  
 A tiling window manager which lets the user manage application windows without using a mouse and avoids window decorations as much as possible.
  
-RAM: 2.5 MB [Source](https://www.reddit.com/r/unixporn/comments/4tfdzu/ram_usage_of_small_window_managers_a_comparison/)
+RAM: 2.5 MB (see: https://www.reddit.com/r/unixporn/comments/4tfdzu/ram_usage_of_small_window_managers_a_comparison/ )
