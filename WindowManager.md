@@ -20,15 +20,6 @@ From reading the comments from supporters on the indiegogo page, some folk may a
 
 ## Possible window managers
 
-### XMonad (suggested by Simon5mx)
-
-http://xmonad.org/
-
-It is a tiling WM entirely driven by the keyboard. As a quick primer, mod-shift-return will bring up a terminal window; do the same again and you will have two terminal windows side-by-side. A mod-p-firefox will give you a FF on the lhs of screen and the two terminal windows stacked on the rhs. mod-h or l will widen or narrow the FF window. mod+, will put your three windows in three columns side-by-side. shift+mod+2 will move your FF window to workspace_2 & mod+2 will now switch you into workspace 2 (you have 9 in all). See 
-https://wiki.haskell.org/wikiupload/b/b8/Xmbindings.png
-
-Debian xmonad installation on a 4GB Thinkpad uses 108MiB of RAM after boot and when connected to internet wirelessly.
-
 ### LXDE
 
 Looks to be the default shipping on Gemini Debian.
@@ -47,7 +38,22 @@ Would probably need a more recent version packaging for Debian only E17 availabl
 
 RAM: 190-210M
 
-It has a mobile mode supported by the Illume module - This is a module to make Enlightenment tuned for embedded touchscreen displays such as on phones and web-pads with windows always being fullscreen and having a simplified application launcher and manager.
+It has a mobile mode supported by the Illume module - This is a module to make Enlightenment tuned for embedded touchscreen displays such as on phones and web-pads with windows always being fullscreen and having a simplified application launcher and manager. Still not tried the Illume module.
+
+### ratpoison
+ 
+A tiling window manager which lets the user manage application windows without using a mouse and avoids window decorations as much as possible. Available as debian package, needs addition of a /usr/share/xsessions/ratpoison.desktop file to appear in the list of available desktops. (Exec & TryExec should say ratpoison) to logout you just do a Ctrl-t : quit, appears to use its own menu configuration files so will need some work to make it useful.
+
+RAM: 160M
+
+### XMonad (suggested by Simon5mx)
+
+http://xmonad.org/
+
+It is a tiling WM entirely driven by the keyboard. As a quick primer, mod-shift-return will bring up a terminal window; do the same again and you will have two terminal windows side-by-side. A mod-p-firefox will give you a FF on the lhs of screen and the two terminal windows stacked on the rhs. mod-h or l will widen or narrow the FF window. mod+, will put your three windows in three columns side-by-side. shift+mod+2 will move your FF window to workspace_2 & mod+2 will now switch you into workspace 2 (you have 9 in all). See 
+https://wiki.haskell.org/wikiupload/b/b8/Xmbindings.png
+
+RAM: 182M
 
 ### Plasma 5
 
@@ -71,8 +77,3 @@ Heavy weight, discounted.
 
 RAM: 490-510M
 
-### ratpoison
- 
-A tiling window manager which lets the user manage application windows without using a mouse and avoids window decorations as much as possible. Available as debian package, needs addition of a /usr/share/xsessions/ratpoison.desktop file to appear in the list of available desktops. (Exec & TryExec should say ratpoison) to logout you just do a Ctrl-t : quit
-
-RAM: 160M
