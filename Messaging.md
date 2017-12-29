@@ -1,0 +1,3 @@
+Telegram - Some folk on Android use this as their primary SMS sending application, so it sends an SMS if the user isn't on Telegram, it has a QT based desktop app available so would just need to add support for SMS's if that isn't already handled. https://github.com/telegramdesktop/tdesktop
+
+Matrix - seems to be the new IRC, also has planetgemini:matrix.org as a chatroom so we'll need a native client.
