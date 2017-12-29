@@ -73,6 +73,6 @@ RAM: 490-510M
 
 ### ratpoison
  
-A tiling window manager which lets the user manage application windows without using a mouse and avoids window decorations as much as possible.
- 
-RAM: 2.5 MB (see: https://www.reddit.com/r/unixporn/comments/4tfdzu/ram_usage_of_small_window_managers_a_comparison/ ) - The other RAM figures are used ram after booting freshly into the WM, so this figure is not comparable, someone needs to try this WM on D9 and get a real world figure for comparison.
+A tiling window manager which lets the user manage application windows without using a mouse and avoids window decorations as much as possible. Available as debian package, needs addition of a /usr/share/xsessions/ratpoison.desktop file to appear in the list of available desktops. (Exec & TryExec should say ratpoison) to logout you just do a Ctrl-t : quit
+
+RAM: 160M
