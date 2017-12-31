@@ -16,7 +16,7 @@ GKA-Data-e app already has a clash with Ctrl-t for table properties which makes 
 
 [Wikipedia Comparison - DE's](https://en.wikipedia.org/wiki/Comparison_of_X_Window_System_desktop_environments)
 
-[Reddit Comparison - small WM's] https://www.reddit.com/r/unixporn/comments/4tfdzu/ram_usage_of_small_window_managers_a_comparison/
+[Reddit Comparison - small WM's](https://www.reddit.com/r/unixporn/comments/4tfdzu/ram_usage_of_small_window_managers_a_comparison/)
 
 ## DPI or Pixels per Degree at Distance (PDD)
 
