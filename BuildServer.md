@@ -1,0 +1,89 @@
+# Build Server
+
+Probably Jenkins talking to a couple of build containers, one running qemu so that it can be an arm64 one.
+
+Note: This was performed on a Debian 9 Host, which already had lxc installed and configured hosting other things.
+
+## Jenkins
+
+TODO
+
+## x86 build container
+
+Add a lxc container for amd64:
+```
+lxc-create -n d9x86 -t download
+Distribution: debian
+Release: stretch
+Architecture: amd64
+```
+You should then assign your ip address by editing the config:
+```
+~/.local/share/lxc/d9x86/config
+lxc.network.ipv6 = 2001:.../64
+```
+This can then be started with:
+```
+lxc-start -n d9x86
+```
+Or if you want to see the logs:
+```
+lxc-start -n d9x86 --logpriority DEBUG --logfile /home/[user]/d9x86log
+```
+All being well you can now dive into it:
+```
+lxc-attach -n d9x86
+root@d9x86:/# lscpu
+Architecture:          x86_64
+```
+
+## arm64 build container
+
+Add the magic number support for identifying binaries and mapping to the right architecture:
+```
+sudo apt-get install binfmt-support 
+```
+Add Qemu to emulate other cpu architectures, this will automatically register itself with binfmt:
+```
+sudo apt-get install qemu-user-static
+```
+Add a lxc container for arm64:
+```
+lxc-create -n d9arm -t download
+Distribution: debian
+Release: stretch
+Architecture: arm64
+```
+You should then assign your ip address by editing the config:
+```
+~/.local/share/lxc/d9arm/config
+lxc.network.ipv6 = 2001:.../64
+```
+This will now almost work, only trouble is that the new container cannot get access to qemu, for that you need to copy or hardlink qemu-user-static inside the containers file system.
+```
+sudo cp /usr/bin/qemu-aarch64-static ~/.local/share/lxc/d9arm/rootfs/usr/bin/
+```
+This can then be started with:
+```
+lxc-start -n d9arm
+```
+Or if you want to see the logs:
+```
+lxc-start -n d9arm --logpriority DEBUG --logfile /home/[user]/d9x86log
+```
+All being well you can now dive into it:
+```
+lxc-attach -n d9arm
+root@d9arm:/# lscpu
+Architecture:          aarch64
+```
+## Some useful sources of info
+
+[1] https://wiki.debian.org/LXC
+
+[2] https://nwgat.ninja/cross-compiling-arm-with-lxc/
+
+[3] https://lists.linuxcontainers.org/pipermail/lxc-users/2011-April/001742.html
+
+
+
