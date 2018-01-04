@@ -45,6 +45,10 @@ We could port applications from a variety of sources (see [Resources](Resources)
 
 ## App rules
 
+[BuildServer](BuildServer) - Setup notes on build server.
+
+## App rules
+
 An app is only considered complete if all the following criteria are met:-
 1. **every and all functions can be activated with the keyboard**. At no time should it be necessary to touch the screen to perform a function.  
 Touch functions may be offered as an alternative, for example selecting a cell in a spreadsheet.  But always, it should also be possible to perform that function with the keys.  
