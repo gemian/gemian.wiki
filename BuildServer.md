@@ -103,6 +103,26 @@ lxc-attach -n d9arm
 root@d9arm:/# lscpu
 Architecture:          aarch64
 ```
+
+## General notes on making use of lxc containers
+
+The attach method is a bit of a brute force jump in as root, its generally best to setup user accounts and the like.
+
+```
+configure a path:
+export PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+set the passwd:
+passwd
+add a user account:
+adduser foobar
+allow remote access:
+apt-get install openssh-server
+add sudo:
+apt-get install sudo
+add your user to the group sudo so they can do sudo things:
+adduser foobar sudo
+```
+
 ## Some useful sources of info
 
 [1] https://wiki.debian.org/LXC
