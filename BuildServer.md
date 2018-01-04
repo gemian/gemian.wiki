@@ -2,7 +2,7 @@
 
 Probably Jenkins talking to a couple of build containers, one running qemu so that it can be an arm64 one.
 
-Note: This was performed on a Debian 9 Host, which already had lxc installed and configured hosting other things.
+Note: This was performed on a Debian 9 Host, using ipv6, which already had lxc installed and configured hosting other things.
 
 ## Jenkins
 
@@ -20,7 +20,20 @@ Architecture: amd64
 You should then assign your ip address by editing the config:
 ```
 ~/.local/share/lxc/d9x86/config
+add:
 lxc.network.ipv6 = 2001:.../64
+
+~/.local/share/lxc/d9x86/rootfs/etc/network/interfaces
+change:
+iface eth0 inet dhcp
+to:
+iface eth0 inet6 static
+        address 2001:...
+        network 64
+
+~/.local/share/lxc/d9x86/rootfs/etc/resolv.conf
+swap nameserver to one that exists (ignore warning the resolvconf package isn't installed):
+nameserver 2001:...
 ```
 This can then be started with:
 ```
@@ -57,7 +70,20 @@ Architecture: arm64
 You should then assign your ip address by editing the config:
 ```
 ~/.local/share/lxc/d9arm/config
+add:
 lxc.network.ipv6 = 2001:.../64
+
+~/.local/share/lxc/d9arm/rootfs/etc/network/interfaces
+change:
+iface eth0 inet dhcp
+to:
+iface eth0 inet6 static
+        address 2001:...
+        network 64
+
+~/.local/share/lxc/d9arm/rootfs/etc/resolv.conf
+swap nameserver to one that exists (ignore warning the resolvconf package isn't installed):
+nameserver 2001:...
 ```
 This will now almost work, only trouble is that the new container cannot get access to qemu, for that you need to copy or hardlink qemu-user-static inside the containers file system.
 ```
