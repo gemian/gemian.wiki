@@ -121,7 +121,9 @@ add sudo:
 apt-get install sudo
 add your user to the group sudo so they can do sudo things:
 adduser foobar sudo
+exit
 ```
+Now you can ssh into your container.
 
 ## Some useful sources of info
 
