@@ -95,7 +95,7 @@ lxc-start -n d9arm
 ```
 Or if you want to see the logs:
 ```
-lxc-start -n d9arm --logpriority DEBUG --logfile /home/[user]/d9xarmlog
+lxc-start -n d9arm --logpriority DEBUG --logfile /home/[user]/d9armlog
 ```
 All being well you can now dive into it:
 ```
