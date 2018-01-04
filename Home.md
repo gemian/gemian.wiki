@@ -43,7 +43,7 @@ Initial investigations of versions of Window Managers contained in the Debian 9 
 
 We could port applications from a variety of sources (see [Resources](Resources))
 
-## App rules
+## Build server
 
 [BuildServer](BuildServer) - Setup notes on build server.
 
