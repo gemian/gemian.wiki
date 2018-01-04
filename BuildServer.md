@@ -6,7 +6,9 @@ Note: This was performed on a Debian 9 Host, using ipv6, which already had lxc i
 
 ## Jenkins
 
-TODO
+https://jenkins-debian-glue.org/
+
+However after installing jenkins I then found that there are bugs in the networking in lxc-qemu-arm64-debian, such that you cannot ssh into it :(
 
 ## x86 build container
 
