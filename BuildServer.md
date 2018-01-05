@@ -17,10 +17,10 @@ deb https://pkg.jenkins.io/debian-stable binary/
 ```
 Install stuff
 ```
-apt-get install openjdk-8-jre-headless apt-transport-https jenkins-debian-glue
+apt-get install openjdk-8-jre-headless apt-transport-https jenkins-debian-glue ttf-dejavu
 ```
 
-Copy agent.jar into /home/jenkins/bin on build nodes. Use ssh-copy-id to setup keys on build-nodes. 
+Copy agent.jar into /home/jenkins/bin on build nodes. Use ssh-copy-id to setup keys on build-nodes. Add jenkins to sudoers.d (check jenkins_debian_glue.pp for contents).
 
 However after installing jenkins I then found that there are bugs in the networking in lxc-qemu-arm64-debian, such that you cannot ssh into it :(
 
