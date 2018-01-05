@@ -8,6 +8,8 @@ Note: This was performed on a Debian 9 Host, using ipv6, which already had lxc i
 
 https://jenkins-debian-glue.org/
 
+Copy agent.jar into /home/jenkins/bin on build nodes. Use ssh-copy-id to setup keys on build-nodes. Install java (apt-get install openjdk-8-jre-headless)
+
 However after installing jenkins I then found that there are bugs in the networking in lxc-qemu-arm64-debian, such that you cannot ssh into it :(
 
 ## x86 build container
@@ -133,6 +135,10 @@ apt-get install sudo
 add your user to the group sudo so they can do sudo things:
 ```
 adduser foobar sudo
+```
+install other useful things:
+```
+apt-get install nano iputils-ping
 ```
 leave:
 ```
