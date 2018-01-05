@@ -8,7 +8,19 @@ Note: This was performed on a Debian 9 Host, using ipv6, which already had lxc i
 
 https://jenkins-debian-glue.org/
 
-Copy agent.jar into /home/jenkins/bin on build nodes. Use ssh-copy-id to setup keys on build-nodes. Install java (apt-get install openjdk-8-jre-headless)
+Build Nodes setup
+
+Add to /etc/apt/sources.list
+```
+deb http://jenkins.grml.org/debian jenkins-debian-glue main
+deb https://pkg.jenkins.io/debian-stable binary/
+```
+Install stuff
+```
+apt-get install openjdk-8-jre-headless apt-transport-https jenkins-debian-glue
+```
+
+Copy agent.jar into /home/jenkins/bin on build nodes. Use ssh-copy-id to setup keys on build-nodes. 
 
 However after installing jenkins I then found that there are bugs in the networking in lxc-qemu-arm64-debian, such that you cannot ssh into it :(
 
