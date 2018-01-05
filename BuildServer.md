@@ -138,7 +138,7 @@ adduser foobar sudo
 ```
 install other useful things:
 ```
-apt-get install nano iputils-ping
+apt-get install nano iputils-ping git
 ```
 leave:
 ```
