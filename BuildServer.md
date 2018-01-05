@@ -24,6 +24,10 @@ Copy agent.jar into /home/jenkins/bin on build nodes. Use ssh-copy-id to setup k
 
 However after installing jenkins I then found that there are bugs in the networking in lxc-qemu-arm64-debian, such that you cannot ssh into it :(
 
+Using NAT64 gets access to ipv4 internet.
+
+Using apt-cacher on another server saves bandwidth and network usage (had to modify /usr/bin/build-and-provide-package so that every call to cowbuilder had a --mirror "http://...:3142/ftp.uk.debian.org/debian" added to the command).
+
 ## x86 build container
 
 Add a lxc container for amd64:
