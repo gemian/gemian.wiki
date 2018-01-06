@@ -28,6 +28,12 @@ Using NAT64 gets access to ipv4 internet.
 
 Using apt-cacher on another server saves bandwidth and network usage (had to modify /usr/bin/build-and-provide-package so that every call to cowbuilder had a --mirror "http://...:3142/ftp.uk.debian.org/debian" added to the command).
 
+Arm64 builds within the same build server can be fixed by adding a file /root/.pbuilderrc containing:
+```
+PBUILDERSATISFYDEPENDSCMD=/usr/lib/pbuilder/pbuilder-satisfydepends-apt
+```
+See https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=816097 for more info.
+
 ## x86 build container
 
 Add a lxc container for amd64:
