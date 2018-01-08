@@ -1,55 +1,58 @@
 # Build Server
 
-Probably Jenkins talking to a couple of build containers, one running qemu so that it can be an arm64 one.
+We are using Jenkins with the jenkins-debian-glue configuration that automatically sets up qemu to build for arm64.
 
-Note: This was performed on a Debian 9 Host, using ipv6, which already had lxc installed and configured hosting other things.
+Note: GKA server was setup on a Debian 9 Host, using ipv6, which already had lxc installed and configured hosting other things.
 
 ## Jenkins
 
 https://jenkins-debian-glue.org/
 
-Build Nodes setup
+Using NAT64 gets access to IPv4 internet. GitHub unfortunately is not IPv6 enabled, they have added it to their wall of tasks.
 
-Add to /etc/apt/sources.list
-```
-deb http://jenkins.grml.org/debian jenkins-debian-glue main
-deb https://pkg.jenkins.io/debian-stable binary/
-```
-Install stuff
-```
-apt-get install openjdk-8-jre-headless apt-transport-https jenkins-debian-glue ttf-dejavu
-```
-
-Copy agent.jar into /home/jenkins/bin on build nodes. Use ssh-copy-id to setup keys on build-nodes. Add jenkins to sudoers.d (check jenkins_debian_glue.pp for contents).
-
-However after installing jenkins I then found that there are bugs in the networking in lxc-qemu-arm64-debian, such that you cannot ssh into it :(
-
-Using NAT64 gets access to ipv4 internet.
-
-Using apt-cacher on another server saves bandwidth and network usage (had to modify /usr/bin/build-and-provide-package so that every call to cowbuilder had a --mirror "http://...:3142/ftp.uk.debian.org/debian" added to the command).
-
-Arm64 builds within the same build server can be fixed by adding a file /root/.pbuilderrc containing:
+Unfortunately Arm64 builds fail with the default settings, have to use apt not aptitude, this can be fixed by adding a file /root/.pbuilderrc containing:
 ```
 PBUILDERSATISFYDEPENDSCMD=/usr/lib/pbuilder/pbuilder-satisfydepends-apt
 ```
 See https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=816097 for more info.
 
-## x86 build container
-
-Add a lxc container for amd64:
+For builds that depend upon other builds we need to add the local repository as an input to other builds, create a file /usr/share/jenkins-debian-glue/pbuilder-hookdir/D00localrepo containing:
 ```
-lxc-create -n d9x86 -t download
+echo "deb file:/srv/repository stretch main" > /etc/apt/sources.list.d/dh-virtualenv.list
+```
+
+Your builds in jenkins will also need to set your build execute shell to something like:
+```
+export POST_BUILD_HOOK=/usr/bin/jdg-debc
+export REPOS="stretch"
+export ARCHITECTURES='amd64 arm64 source'
+/usr/bin/generate-reprepro-codename "${REPOS}"
+/usr/bin/build-and-provide-package
+```
+
+And your check execute shell to something like:
+```
+export REPOS="stretch"
+echo "Listing packages inside the ${REPOS} repository:"
+/usr/bin/repository_checker --list-repos "${REPOS}"
+```
+
+## lxc specific info
+
+Add a lxc container for the builds, using your local architecture:
+```
+lxc-create -n jenkins -t download
 Distribution: debian
 Release: stretch
 Architecture: amd64
 ```
 You should then assign your ip address by editing the config:
 ```
-~/.local/share/lxc/d9x86/config
+~/.local/share/lxc/jenkins/config
 add:
 lxc.network.ipv6 = 2001:.../64
 
-~/.local/share/lxc/d9x86/rootfs/etc/network/interfaces
+~/.local/share/lxc/jenkins/rootfs/etc/network/interfaces
 change:
 iface eth0 inet dhcp
 to:
@@ -57,84 +60,26 @@ iface eth0 inet6 static
         address 2001:...
         network 64
 
-~/.local/share/lxc/d9x86/rootfs/etc/resolv.conf
+~/.local/share/lxc/jenkins/rootfs/etc/resolv.conf
 swap nameserver to one that exists (ignore warning the resolvconf package isn't installed):
 nameserver 2001:...
 ```
 This can then be started with:
 ```
-lxc-start -n d9x86
+lxc-start -n jenkins
 ```
 Or if you want to see the logs:
 ```
-lxc-start -n d9x86 --logpriority DEBUG --logfile /home/[user]/d9x86log
+lxc-start -n jenkins --logpriority DEBUG --logfile /home/[user]/jenkinslog
 ```
 All being well you can now dive into it:
 ```
-lxc-attach -n d9x86
-root@d9x86:/# lscpu
-Architecture:          x86_64
+lxc-attach -n jenkins
 ```
-
-## arm64 build container
-
-Add the magic number support for identifying binaries and mapping to the right architecture:
-```
-sudo apt-get install binfmt-support 
-```
-Add Qemu to emulate other cpu architectures, this will automatically register itself with binfmt:
-```
-sudo apt-get install qemu-user-static
-```
-Add a lxc container for arm64:
-```
-lxc-create -n d9arm -t download
-Distribution: debian
-Release: stretch
-Architecture: arm64
-```
-You should then assign your ip address by editing the config:
-```
-~/.local/share/lxc/d9arm/config
-add:
-lxc.network.ipv6 = 2001:.../64
-
-~/.local/share/lxc/d9arm/rootfs/etc/network/interfaces
-change:
-iface eth0 inet dhcp
-to:
-iface eth0 inet6 static
-        address 2001:...
-        network 64
-
-~/.local/share/lxc/d9arm/rootfs/etc/resolv.conf
-swap nameserver to one that exists (ignore warning the resolvconf package isn't installed):
-nameserver 2001:...
-```
-This will now almost work, only trouble is that the new container cannot get access to qemu, for that you need to copy or hardlink qemu-user-static inside the containers file system.
-```
-sudo cp /usr/bin/qemu-aarch64-static ~/.local/share/lxc/d9arm/rootfs/usr/bin/
-```
-This can then be started with:
-```
-lxc-start -n d9arm
-```
-Or if you want to see the logs:
-```
-lxc-start -n d9arm --logpriority DEBUG --logfile /home/[user]/d9armlog
-```
-All being well you can now dive into it:
-```
-lxc-attach -n d9arm
-root@d9arm:/# lscpu
-Architecture:          aarch64
-```
-
-## General notes on making use of lxc containers
 
 The attach method is a bit of a brute force jump in as root, its generally best to setup user accounts and the like.
 
-configure a path:
+Sometimes lxc attach will have lost the path, if so configure a path:
 ```
 export PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 ```
@@ -168,13 +113,10 @@ exit
 ```
 Now you can ssh into your container.
 
+Now follow the http://jenkins-debian-glue.org instructions (automatic).
+
+Then apply the fixes above.
+
 ## Some useful sources of info
 
 [1] https://wiki.debian.org/LXC
-
-[2] https://nwgat.ninja/cross-compiling-arm-with-lxc/
-
-[3] https://lists.linuxcontainers.org/pipermail/lxc-users/2011-April/001742.html
-
-
-
