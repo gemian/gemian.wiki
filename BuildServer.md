@@ -18,7 +18,8 @@ See https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=816097 for more info.
 
 For builds that depend upon other builds we need to add the local repository as an input to other builds, create a file /usr/share/jenkins-debian-glue/pbuilder-hookdir/D00localrepo containing:
 ```
-echo "deb file:/srv/repository stretch main" > /etc/apt/sources.list.d/dh-virtualenv.list
+echo "deb http://gka.thinkglobally.org/apt/ stretch main" > /etc/apt/sources.list.d/dh-virtualenv.list
+wget -O - http://gka.thinkglobally.org/apt/archive-key.asc | apt-key add -
 ```
 
 Your builds in jenkins will also need to set your build execute shell to something like:
