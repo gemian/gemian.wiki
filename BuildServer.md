@@ -40,6 +40,14 @@ echo "Listing packages inside the ${REPOS} repository:"
 /usr/bin/repository_checker --list-repos "${REPOS}"
 ```
 
+Speeding up the builds a little bit by including some of the things that need to be installed for all builds, actually we need at least wget for the key downloading:
+```
+sudo chroot /var/cache/pbuilder/base-stretch-amd64.cow/
+apt-get install wget ca-certificates gnupg debhelper apt-utils
+```
+Repeat for amd64.
+
+
 ## lxc specific info
 
 Add a lxc container for the builds, using your local architecture:
