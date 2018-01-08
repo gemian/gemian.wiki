@@ -29,6 +29,7 @@ Your builds in jenkins will also need to set your build execute shell to somethi
 export POST_BUILD_HOOK=/usr/bin/jdg-debc
 export TRUNK_RELEASE="stretch"
 export ARCHITECTURES='amd64 arm64 source'
+export KEY_ID="AD1CD6D4BA888E60"
 /usr/bin/build-and-provide-package
 ```
 
