@@ -45,7 +45,7 @@ Speeding up the builds a little bit by including some of the things that need to
 sudo chroot /var/cache/pbuilder/base-stretch-amd64.cow/
 apt-get install wget ca-certificates gnupg debhelper apt-utils
 ```
-Repeat for amd64.
+Repeat for arm64.
 
 
 ## lxc specific info
