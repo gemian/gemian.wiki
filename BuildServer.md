@@ -27,9 +27,8 @@ apt-get update
 Your builds in jenkins will also need to set your build execute shell to something like:
 ```
 export POST_BUILD_HOOK=/usr/bin/jdg-debc
-export REPOS="stretch"
+export TRUNK_RELEASE="stretch"
 export ARCHITECTURES='amd64 arm64 source'
-/usr/bin/generate-reprepro-codename "${REPOS}"
 /usr/bin/build-and-provide-package
 ```
 
