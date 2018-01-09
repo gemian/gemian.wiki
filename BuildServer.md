@@ -16,9 +16,9 @@ PBUILDERSATISFYDEPENDSCMD=/usr/lib/pbuilder/pbuilder-satisfydepends-apt
 ```
 See https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=816097 for more info.
 
-For builds that depend upon other builds we need to add the local repository as an input to other builds, create a file /usr/share/jenkins-debian-glue/pbuilder-hookdir/D00localrepo containing:
+For builds that depend upon other builds we need to add the local repository as an input to other builds, create a file /usr/share/jenkins-debian-glue/pbuilder-hookdir/D00localrepo containing (swap paths for your own ones):
 ```
-echo "deb http://gka.thinkglobally.org/apt/ stretch main" > /etc/apt/sources.list.d/dh-virtualenv.list
+echo "deb http://apt.thinkglobally.org/ stretch main" > /etc/apt/sources.list.d/dh-virtualenv.list
 wget -O /tmp/archive-key.asc http://gka.thinkglobally.org/apt/archive-key.asc
 apt-key add /tmp/archjive-key.asc
 apt-get update
