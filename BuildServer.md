@@ -24,7 +24,7 @@ apt-key add /tmp/archjive-key.asc
 apt-get update
 ```
 
-Your builds in jenkins will also need to set your build execute shell to something like:
+Your builds in jenkins will also need to set your build execute shell to something like (swap the key ID for your own one):
 ```
 export POST_BUILD_HOOK=/usr/bin/jdg-debc
 export TRUNK_RELEASE="stretch"
@@ -47,23 +47,33 @@ apt-get install wget ca-certificates gnupg debhelper apt-utils
 ```
 Repeat for arm64.
 
+Builds will need signing, which will fail if you've not recently entered your gpg key password. So you'll need to login to the jenkins user and perform some action that will request the key, I tend to find that export works well as this fixes a previous build that failed at this point:
+```
+reprepro -b /srv/repository -v export
+```
+Extend the timeout so you don't have to keep logging in again all the time, add large ttls to the file: .gnupg/gpg-agent.conf
+```
+default-cache-ttl 34560000
+max-cache-ttl 34560000
+```
+I had to restart the server to get it to recognise the new ttls, logging in/out wasn't sufficent.
 
 ## lxc specific info
 
-Add a lxc container for the builds, using your local architecture:
+Add a lxc container for the builds, for pbuilder/debootstrap to work it needs to be a privileged one:
 ```
-lxc-create -n jenkins -t download
+sudo lxc-create -n jenkins -t download
 Distribution: debian
 Release: stretch
 Architecture: amd64
 ```
 You should then assign your ip address by editing the config:
 ```
-~/.local/share/lxc/jenkins/config
+/var/lib/lxc/jenkins/config
 add:
 lxc.network.ipv6 = 2001:.../64
 
-~/.local/share/lxc/jenkins/rootfs/etc/network/interfaces
+/var/lib/lxc/jenkins/rootfs/etc/network/interfaces
 change:
 iface eth0 inet dhcp
 to:
@@ -71,21 +81,21 @@ iface eth0 inet6 static
         address 2001:...
         network 64
 
-~/.local/share/lxc/jenkins/rootfs/etc/resolv.conf
+/var/lib/lxc/jenkins/rootfs/etc/resolv.conf
 swap nameserver to one that exists (ignore warning the resolvconf package isn't installed):
 nameserver 2001:...
 ```
 This can then be started with:
 ```
-lxc-start -n jenkins
+sudo lxc-start -n jenkins
 ```
 Or if you want to see the logs:
 ```
-lxc-start -n jenkins --logpriority DEBUG --logfile /home/[user]/jenkinslog
+sudo lxc-start -n jenkins --logpriority DEBUG --logfile /home/[user]/jenkinslog
 ```
 All being well you can now dive into it:
 ```
-lxc-attach -n jenkins
+sudo lxc-attach -n jenkins
 ```
 
 The attach method is a bit of a brute force jump in as root, its generally best to setup user accounts and the like.
