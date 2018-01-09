@@ -60,7 +60,7 @@ I had to restart the server to get it to recognise the new ttls, logging in/out 
 
 ## lxc specific info
 
-Add a lxc container for the builds, for pbuilder/debootstrap to work it needs to be a privileged one:
+This is how we setup the lxc container that we then installed jenkins onto. For pbuilder/debootstrap to work it needs to be a privileged one:
 ```
 sudo lxc-create -n jenkins -t download
 Distribution: debian
