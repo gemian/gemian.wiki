@@ -2,7 +2,7 @@
 
 We are using Jenkins with the jenkins-debian-glue configuration that automatically sets up qemu to build for arm64.
 
-Note: GKA server was setup on a Debian 9 Host, using ipv6, which already had lxc installed and configured hosting other things.
+Note: GKA server was setup on a Debian 9 Host, using ipv6, which already had lxc installed and configured hosting other things. LXC info is probably not relevant to most so that is put second, though you would want to start with that if your using containers.
 
 ## Jenkins
 
