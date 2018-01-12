@@ -1,14 +1,10 @@
 Welcome to the Gemini-keyboard-Apps (GKA) wiki
 
-The GKA project is inspired by the old Psion 5 and 3 series PDA's (from the nineties). For young people: PDA's were Smartphones without phone capabilities, handheld devices with mainly organizer apps for taking notes, scheduling calendars and so on.
-
-Both the Psion 3 and 5 series had a clam shell form factor, not unlike kind of miniature laptop.  The 3 Series excelled at typing with two thumbs while holding the device, the  series 5 could be used with touch typing device.
-
-Both the Psion 5 and the new Gemini sport a touch screen. But when typing on a clam shell device, touching the screen is impractical as the whole device tends to move or turn backwards. That's why it's better to have an operation that can be completely navigated with the keyboard.
+The wiki is for those who want to get involved in the project and help out, for people who just want to try out the apps you should visit the main site: [Gemini Keyboard Apps](http://gka.thinkglobally.org/)
 
 # Linux
 
-This project is focused on improving the linux side user apps so that we can remain within the linux side all the time. Switching OS's would result in for example broken text message conversations with messages stored in a different place based upon which OS was booted at the time of message reception.
+This project is focused on improving the linux side user apps so that we can remain within the Linux side all the time. Switching OS's would result in for example broken text message conversations with messages stored in a different place based upon which OS was booted at the time of message reception.
 
 # Implementation
 
