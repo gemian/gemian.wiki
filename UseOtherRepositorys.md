@@ -70,8 +70,9 @@ Restart container:
 > sudo lxc-stop --name neonvm  
 > sudo lxc-start --name neonvm --logfile /home/[USER]/lxc_neonvm.log --logpriority DEBUG
 
-Renter container:
+Re enter container:
 > sudo lxc-attach --name neonvm
+
 Switch to user ubuntu:
 > su ubuntu
 
