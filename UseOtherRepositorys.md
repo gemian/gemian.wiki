@@ -64,7 +64,7 @@ Need to add root:1000:1 to subuid and subgid (on host system):
 
 Update /var/lib/lxc/neon/config to add mount points for X (on host system):
 > lxc.mount.entry =/tmp/.X11-unix/X0 tmp/.X11-unix/X0 none rw,bind,create=file 0 0  
-> lxc.mount.entry =/home/[USER]/.Xauthority home/ubuntu/.Xauthority none rw,bind,create=file 0 0
+> lxc.mount.entry =/home/[USER]/.Xauthority home/[USER]/.Xauthority none rw,bind,create=file 0 0
 
 Restart container:
 > sudo lxc-stop --name neonvm  
