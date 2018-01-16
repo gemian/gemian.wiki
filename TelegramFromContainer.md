@@ -1,3 +1,17 @@
+Interesting thought the below diversion was, debian backports is probably a much more sensible way to get this package.
+
+Add backports to your /etc/apt/sources.list
+```
+deb http://ftp.debian.org/debian stretch-backports main
+```
+
+Then you can just install:
+```
+sudo apt-get install telegram-desktop
+```
+
+***
+
 Create a lxc container (this version assumes prior lxc container network setup as per [UseOtherRepositorys](UseOtherRepositorys)):
 
 ```
