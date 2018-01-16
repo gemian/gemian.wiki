@@ -9,6 +9,16 @@ Then you can just install:
 ```
 sudo apt-get install telegram-desktop
 ```
+# Telegram shortcuts
+
+* Ctrl-q - quit
+* Ctrl-w - close
+* Ctrl-m - minimise
+
+* Ctrl-f - search
+
+* Alt-down/Ctrl-tab - next chat
+* Alt-up/Ctrl-shift-tab - previous chat
 
 ***
 
