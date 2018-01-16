@@ -16,6 +16,7 @@ sudo apt-get install telegram-desktop
 * Ctrl-m - minimise
 
 * Ctrl-f - search
+* Esc - exit search mode
 
 * Alt-down/Ctrl-tab - next chat
 * Alt-up/Ctrl-shift-tab - previous chat
