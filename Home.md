@@ -8,11 +8,11 @@ This project is focused on improving the linux side user apps so that we can rem
 
 # Implementation
 
-The project is aiming to be delivered via an additional apt repository that contains initially a 'gemini-keyboard-apps' meta package that depends on all the requisites within Debian. Then as we branch, customise and extend components it will contain these and the meta package will then pull in these modified versions.
+The project is aiming to be delivered via an additional apt repository that contains initially the branched packages.
 
-* [DebianRepository](DebianRepository) - to pull in packages of regular debian to use
-* [SnapPackages](SnapPackages) - to pull in newly created snaps (may not be useful see discussion)
-* [UseOtherRepositorys](UseOtherRepositorys) - we can pull packages from other distros with lxc and docker
+* [DebianRepository](DebianRepository) - Containing branched packages.
+* [SnapPackages](SnapPackages) - may not be useful see discussion
+* [UseOtherRepositorys](UseOtherRepositorys) - we can pull packages from other distros with lxc or docker
 
 Initial investigations of versions of Window Managers contained in the Debian 9 release indicate that we are likely to want more up to date ones. The light touch approach may not be the best. Newer KDE has a much lighter footprint and projects like kube/sink look promising in terms of making it easy to improve the UI in QTQuick. The Enlightenment packages available are very old and even the latest branches don't support keyboard just yet, but it looks likely they will soon.
 
