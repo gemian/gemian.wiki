@@ -99,3 +99,9 @@ Planet+space to launch a quick run search box that will launch specified app.
 ## Power management
 
 Likely to be a hot issue, will need to find and use monitoring tools to identify badly behaved apps/drivers and raise upstream bugs etc. Hopefully the supplied drivers will all be modern ones using interrupts rather than polling etc.
+
+## Wear levelling
+
+We need to make our flash media last as long as possible: https://en.wikipedia.org/wiki/Wear_leveling
+
+We can also stop linux from doing more writes than we need [ReducingWrites](ReducingWrites).
