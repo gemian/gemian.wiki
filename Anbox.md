@@ -1,10 +1,12 @@
 # Anbox
 
-Anbox uses lxc containers to run android on GNU/Linux, it targets a minimal image based upon the android open source project 7.1.1. It comes packaged as a snap, Debian does support snaps so the simple thing is to just install from there.
+Anbox uses lxc containers to run android on GNU/Linux, it targets a minimal image based upon the android open source project 7.1.1. It comes packaged as a snap, Debian does support snaps so the simple thing is to just install in the recommended fashion: https://anbox.io/
+
+## Gemini has Android available already
 
 However as Gemini already has another partition with a full android install on it. It would therefore be more efficient to tweak Anbox to make use of that and launch it within the container. 
 
-Status: Thought experiment
+**Status:** Thought experiment
 
 Things to experiment with:
  * create a new lxc container called android
