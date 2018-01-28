@@ -1,6 +1,21 @@
 # Anbox
 
-Anbox uses lxc containers to run android on GNU/Linux, it targets a minimal image based upon the android open source project 7.1.1. It comes packaged as a snap, Debian does support snaps so the simple thing is to just install in the recommended fashion: https://anbox.io/
+Anbox uses lxc containers to run android on GNU/Linux, it targets a minimal image based upon the android open source project 7.1.1. It comes packaged as a snap, Debian does support snaps so the simple thing would be to just install in the recommended fashion, except they don't support debian, so a couple of tweaks: 
+
+Install dependencies (requires adding a repository with anbox support eg [DebianRepository](DebianRepository)):
+```
+sudo apt-get install anbox-modules-dkms snapd
+```
+Install anbox snap:
+```
+sudo snap install --edge -devmode anbox
+```
+Now reboot, and you should then have 'anbox' in the menu. Its still early days for this anbox so far it just seems to crash (amd64, might work better with arm64).
+
+Keep your anbox uptodate with changes
+```
+sudo snap refresh --edge anbox
+```
 
 ## Gemini has Android available already
 
