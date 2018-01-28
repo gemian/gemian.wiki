@@ -12,7 +12,7 @@ sudo snap install --edge -devmode anbox
 ```
 Now reboot, and you should then have 'anbox' in the menu. Its still early days for this anbox so far it just seems to crash (amd64, might work better with arm64).
 
-Keep your anbox uptodate with changes
+Keep your anbox uptodate with changes:
 ```
 sudo snap refresh --edge anbox
 ```
