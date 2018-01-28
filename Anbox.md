@@ -1,8 +1,8 @@
 # Anbox
 
-Anbox uses lxc containers to run android on GNU/Linux, it targets a minimal image based upon the android open source project 7.1.1. It comes packaged as a snap, Debian does support snaps so the simple thing would be to just install in the recommended fashion, except they don't support debian, so a couple of tweaks: 
+Anbox uses lxc containers to run android on GNU/Linux, it targets a minimal image based upon the android open source project 7.1.1. It comes packaged as a snap, Debian does support snaps so the simple thing would be to just install in the recommended fashion, except anbox don't support debian just yet, so a couple of tweaks: 
 
-Install dependencies (requires adding a repository with anbox support eg [DebianRepository](DebianRepository)):
+Install dependencies (requires adding a repository with anbox support eg gka's [DebianRepository](DebianRepository)):
 ```
 sudo apt-get install anbox-modules-dkms snapd
 ```
