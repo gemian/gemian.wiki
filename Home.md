@@ -36,6 +36,7 @@ Initial investigations of versions of Window Managers contained in the Debian 9 
 * [Firewall](Firewall) - It could be useful to be able to block internet access to some applications based upon the connectivity available, eg when your paying for it.
 * [Migration](Migration) - wiki pages/instructions on how to move data from/to other devices from the contacts/messages back ends of other devices
 * [Anbox](Anbox) - Android in a box - using lxc containers
+* [Radio](Radio) - Apparently the radio hardware in the device should work, so we need some way to tune in
 * a set of design guidelines for developing keyboard oriented apps
 
 We could port applications from a variety of sources (see [Resources](Resources))
