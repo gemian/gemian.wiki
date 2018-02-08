@@ -73,7 +73,7 @@ Not available as a package on debian 9.
 
 ### i3wm
 
-"A tiling window manager designed for X11, inspired by wmii, and written in C.[4] It supports tiling, stacking, and tabbing layouts, which it handles dynamically."
+"A tiling window manager designed for X11, inspired by wmii, and written in C. It supports tiling, stacking, and tabbing layouts, which it handles dynamically."
 https://i3wm.org/
 
 Available on debian 9.
