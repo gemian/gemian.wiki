@@ -30,7 +30,7 @@ Initial investigations of versions of Window Managers contained in the Debian 9 
 * sheet
 * [Word](Word)
 * [Email](Email)
-* browser - firefox-esr - keyboard navigation looks OK
+* [Browser](Browser)
 * terminal
 * [Maps](Maps)
 * [Firewall](Firewall) - It could be useful to be able to block internet access to some applications based upon the connectivity available, eg when your paying for it.
