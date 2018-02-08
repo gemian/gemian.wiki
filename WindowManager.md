@@ -85,3 +85,13 @@ Heavy weight, discounted.
 
 RAM: 490-510M
 
+### Sway
+
+"A drop-in replacement for the i3 window manager, but for Wayland instead of X11. It works with your existing i3 configuration and supports most of i3's features, and a few extras."
+http://swaywm.org/
+A lot of apps running by both Sway and i3wm users are keyboard-only driven.
+
+### i3wm
+
+"A tiling window manager designed for X11, inspired by wmii, and written in C.[4] It supports tiling, stacking, and tabbing layouts, which it handles dynamically."
+https://i3wm.org/
