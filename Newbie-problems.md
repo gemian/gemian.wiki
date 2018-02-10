@@ -1,7 +1,7 @@
 Sorry to start a wiki page on this, but I'm having problems making headway even trying out the current offerings.
 I'm running Mint Sonya 64-bit, and I've followed the instructions to set up your repository, but I can't seem to load the necessary pieces:
 
-` $ sudo apt-get install gka-calendar-qt
+`$ sudo apt-get install gka-calendar-qt
 Reading package lists... Done
 Building dependency tree       
 Reading state information... Done
@@ -34,6 +34,6 @@ is only available from another source
 E: Package 'qml-module-qtquick-controls2' has no installation candidate
 `
 
-Sorry -- the 'code' doesn't seem to be working... hope it makes sense.
+Sorry -- the 'code' option doesn't seem to be working... hope it makes sense.
 
 So... what am I doing wrong?
