@@ -30,5 +30,5 @@ is only available from another source
 
 E: Package 'qml-module-qtquick-controls2' has no installation candidate
 `
-
+Sorry -- the 'code' doesn't seem to be working... hope it makes sense.
 So... what am I doing wrong?
