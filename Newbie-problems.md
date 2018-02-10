@@ -1,5 +1,6 @@
 Sorry to start a wiki page on this, but I'm having problems making headway even trying out the current offerings.
 I'm running Mint Sonya 64-bit, and I've followed the instructions to set up your repository, but I can't seem to load the necessary pieces:
+
 ` $ sudo apt-get install gka-calendar-qt
 Reading package lists... Done
 Building dependency tree       
@@ -19,7 +20,9 @@ The following packages have unmet dependencies:
                    Depends: qtorganizer5-eds but it is not going to be installed
 E: Unable to correct problems, you have held broken packages.
 `
+
 Looking at the Github page I eventually found an INSTALL.md with some more suggestions, but when I try the first...:
+
 `$ sudo apt-get install qml-module-qtquick-controls2  extra-cmake-modules
 Reading package lists... Done
 Building dependency tree       
@@ -30,5 +33,7 @@ is only available from another source
 
 E: Package 'qml-module-qtquick-controls2' has no installation candidate
 `
+
 Sorry -- the 'code' doesn't seem to be working... hope it makes sense.
+
 So... what am I doing wrong?
