@@ -1,39 +1,18 @@
 Sorry to start a wiki page on this, but I'm having problems making headway even trying out the current offerings.
 I'm running Mint Sonya 64-bit, and I've followed the instructions to set up your repository, but I can't seem to load the necessary pieces:
 
-`$ sudo apt-get install gka-calendar-qt
-Reading package lists... Done
-Building dependency tree       
-Reading state information... Done
-Some packages could not be installed. This may mean that you have
-requested an impossible situation or if you are using the unstable
-distribution that some required packages have not yet been created
-or been moved out of Incoming.
-The following information may help to resolve the situation:
-
-The following packages have unmet dependencies:
- gka-calendar-qt : Depends: qml-module-qtcontacts but it is not going to be installed
-                   Depends: qml-module-qtorganizer but it is not going to be installed
-                   Depends: qml-module-qtquick-controls2 but it is not installable
-                   Depends: qml-module-qtquick-templates2 but it is not installable
-                   Depends: libqt5quickcontrols2-5 but it is not installable
-                   Depends: qtorganizer5-eds but it is not going to be installed
-E: Unable to correct problems, you have held broken packages.
-`
-
-Looking at the Github page I eventually found an INSTALL.md with some more suggestions, but when I try the first...:
-
-`$ sudo apt-get install qml-module-qtquick-controls2  extra-cmake-modules
-Reading package lists... Done
-Building dependency tree       
-Reading state information... Done
-Package qml-module-qtquick-controls2 is not available, but is referred to by another package.
-This may mean that the package is missing, has been obsoleted, or
-is only available from another source
-
-E: Package 'qml-module-qtquick-controls2' has no installation candidate
-`
-
-Sorry -- the 'code' option doesn't seem to be working... hope it makes sense.
+[Snipped various packaging problems]
 
 So... what am I doing wrong?
+
+***
+
+So just to clarify this project is targeted at the Gemini device's assumed default install of Debian 9.
+
+It contains QT components (qtpim) that have to be built against the installed version of QT as they make use of private headers that change from version to version. The gemian branches have all been tuned to 5.7.1 as that is what ships with D9. Its theoretically possible to build the full set of apps for your Mint install, but you'd have to build in the right order: qt -> qtpim -> qt-organizer5-eds -> etc. You'll get hints as to what the next up the tree is from starting with the app you want to work on and the error's it throws. QtQuick errors indicate you need to start even before qtpim with qt itself, but surely that at least will have a package available in your distro? If your not using any other qt stuff on your system then building qt 5.7.1 from source might be the safest as then you'd have something compatible with our branches of the other things.
+
+My recommendation is to either use Oracle Virtual Box to install D9 that way your testing on a known good system. Or if you want to stick with Mint then you can use lxc/lxd containers (or docker) to to install a D9 container, you'll need to do some fiddling to export the display back to your mint desktop so that you can see the apps running (if you have the same userid in and out of the container its just a matter of exporting the display, otherwise you might need a xhost + or some such).
+
+If you pick one of these options then let me know where you get stuck I'll know where to target my help.
+
+***
