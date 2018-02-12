@@ -16,3 +16,5 @@ My recommendation is to either use Oracle Virtual Box to install D9 that way you
 If you pick one of these options then let me know where you get stuck I'll know where to target my help.
 
 ***
+
+An additional reason for having the development side of this tidied away is that it won't pollute your main system with lots of stuff you don't generally need, and any experiments that go wrong wont break your main system either.
