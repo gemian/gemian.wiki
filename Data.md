@@ -1,14 +1,5 @@
-# Data
+We have started a data application [gka-data-e](https://github.com/gemian/gka-data-e/)
 
-Simple data application, should allow customisation of data fields. Import/Export to/from CSV. Probably use sqlite as a back end.
+It is written in EFL and compiles with both 1.17 and the latest available version. It uses sqlite as its data store and so is associated with that file type.
 
-## Existing applications with similar functionality
-
-* Psion Data app
-
-## First Draft Application created
-
-Adam created a first draft of this app using the EFL from the tip of the development branches in November 2017.  
-Source: https://github.com/adamboardman/gka-data-e/
-
-[Findings whilst Implementing](DataEFLFindings)
+EFL turned out to be difficult to work with in terms of keyboard focus handling: [Findings whilst Implementing](DataEFLFindings)
