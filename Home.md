@@ -2,31 +2,41 @@ Welcome to the Gemian (Gemini-Keyboard-Apps) - wiki
 
 The wiki is for those who want to get involved in the project and help out, for people who just want to try out the apps you should visit the main site: [Gemini Keyboard Apps](http://gka.thinkglobally.org/)
 
-# Linux
+# Debian Linux
 
-This project is focused on improving the linux side user apps so that we can remain within the Linux side all the time. Switching OS's would result in for example broken text message conversations with messages stored in a different place based upon which OS was booted at the time of message reception.
+This project is focused on improving the Linux user experience for all the available input methods Keyboard+Touch+Mouse. So that we can remain within the Linux side all the time. Switching OS's would result in for example broken text message conversations with messages stored in a different place based upon which OS was booted at the time of message reception.
+
+The Gemini device is expected to ship with dual-boot Debian 9 installed out of the box, so this is the initial focus. The idea would be to move with the stable releases as they occur.
 
 # Implementation
 
-The project is aiming to be delivered via an additional apt repository that contains initially the branched packages.
+The project is aiming to be delivered via an additional apt repository (Debian's package format) that contains our packages.
 
 * [DebianRepository](DebianRepository) - Containing branched packages.
-* [SnapPackages](SnapPackages) - may not be useful see discussion
-* [UseOtherRepositorys](UseOtherRepositorys) - we can pull packages from other distros with lxc or docker
+* [SnapPackages](SnapPackages) - may not be useful see discussion.
+* [UseOtherRepositorys](UseOtherRepositorys) - we can pull packages from other distros with lxc or docker to keep them contained.
 
-Initial investigations of versions of Window Managers contained in the Debian 9 release indicate that we are likely to want more up to date ones. The light touch approach may not be the best. Newer KDE has a much lighter footprint and projects like kube/sink look promising in terms of making it easy to improve the UI in QTQuick. The Enlightenment packages available are very old and even the latest branches don't support keyboard just yet, but it looks likely they will soon.
+## Discussions on components in progress
 
-## Discussions on components
+We have started work on some applications, you can see screenshots and installation instructions for installing on a Debian 9 install on the [GKA](http://gka.thinkglobally.org/) page. The github organisation 'gemian' contains all our branched components.
+
+The full list of applications in the works:
+
+* [Calendar](Calendar) - Fresh QML app using underlying QtPim API's and talking to EDS.
+* [Contacts](Contacts) - Fresh QML app using underlying QtPim API's and talking to EDS.
+* [Data](Data) - Fresh EFL app using sqlite as the data store.
+* [Phone](Phone) - Port of Ubuntu-Touch dialer-app (QML) (untested due to lack of hardware)
+* [Messaging](Messaging) - Port of Ubuntu-Touch messaging-app (QML) (untested due to lack of hardware)
+
+QML is the basis of the MeeGo/Sailfish/UbuntuTouch projects.  
+EFL is the basis of the Tizen project.
+
+## Discussions on future components
 
 * [WindowManager](WindowManager) with per screen scale factor so that text can auto-scale to sensible sizes between internal and external screens.
 * Lock screen - with emergency contact details available
 * ability to turn on/off WiFi, Bluetooth, Cellular Data
 * [KeyCommander](KeyCommander) - shell with recent files list
-* [Calendar](Calendar)
-* [Contacts](Contacts)
-* [Phone](Phone) - being able to make calls is some what essential
-* [Messaging](Messaging) - probably telegram with sending sms/mms as a fallback
-* [Data](Data) - app that allows configuration and editing of card style customisable fields of data (ie recipes etc)
 * sheet
 * [Word](Word)
 * [Email](Email)
@@ -59,12 +69,12 @@ These restrictions should only apply when the app is running on the internal scr
 
 We don't exactly know what Planet Computers are ultimately going to provide, nor the licenses it will be released under as they like to keep their cards close to their chest. But it looks like under Android they will be providing a fuller experience, and under Linux (Debian 9.0) they will be just offering the drivers to access the features of the device.
 
-We should aim to get all branched applications changes pushed upstream so that with the next release of Debian there are less packages that need to be branched.
+We should aim to get any branched applications changes pushed upstream so that with the next release of Debian there are less packages that need to be branched.
 
 ## Timeline
 
 * Currently - build up a list of desired applications, one wiki page each, with desired functionality and a list of current open source applications from other platforms that are available for porting, with pro/con's of each.
-* Release of Gemini - Jan 2017 - we can then evaluate what is provided and hope to get a hint of what Planet computers will be working on next, so we don't duplicate work, they may do some work on linux apps too.
+* Release of Gemini - January-April 2017 - we can then evaluate what is provided and hope to get a hint of what Planet computers will be working on next, so we don't duplicate work, they may do some work on linux apps too.
 
 ## Funding
 
@@ -74,29 +84,20 @@ We should aim to get all branched applications changes pushed upstream so that w
 
 ![](images/gemini-keyboard-uk.png)
 
-### Important Keys
+### Keyboard mappings
+
 For navigation the following keys are important
 
-* The left / right arrow keys
-* The up / down arrow keys
-* Enter:  -> open selected
-* Escape: -> close dialog
+* The left / right / up / down arrow keys -> usual navigation function
+* Enter -> open selected
+* Escape -> close dialog
+* Ctrl+[letter] -> access a feature directly
+* Alt/Planet+[letter] -> access a menu option directly
+* Alt-Tab -> usual linux application switching
 
-### Standard keyboard shortcuts
+The Gemini has various feature buttons printed on the keyboard Volume/Brightness/Flight mode etc we should aim to support these.
 
-Options:-
-
-Follow the more Linux centric pattern:  
-Planet+space to show menu and give it focus for navigation with arrow keys/enter/escape  
-Planet+tab to switch applications  
-Ctrl+tab to move keyboard focus within application  
-
-Or make something specific to Gemini:  
-The Planet key shows the menu bar  
-Tapping the Planet key again, moves the open menu 1 to the right; The right arrow key does the same.  
-Escape key hides the menu  
-Left Right keys close the current menu and open the next / previous one.  
-Planet+space to launch a quick run search box that will launch specified app. 
+We need a key to launch the app launcher, under Android this will be the Planet key but as this doubles as the Alt key on linux and we wish to support the normal usage of full range of desktop linux applications we cannot borrow that key. Currently thinking Fn+Ctrl will be used to launch the app launcher, then arrow keys then enter to select.
 
 ## Power management
 
