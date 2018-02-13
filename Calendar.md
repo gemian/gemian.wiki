@@ -1,1 +1,3 @@
-The evolution app can be used initially, though a more customised UI would be nicer. A port of the Ubuntu Touch app has been started here [gka-calendar-qt](https://github.com/adamboardman/gka-calendar-qt). It uses the evolution data server so all the evolution app can be used for all the one off setup and the simpler keyboard UI for the day to day calendar use.
+We have started a calendar application: [gka-calendar-qt](https://github.com/gemian/gka-calendar-qt).
+
+It uses the evolution data server so Evolution Groupware and Gnome Calendar can also be used to interact with the same data. Evolution Groupware should be used to setup the advanced features such as Google Calendar Sync and setting up tracking of remote .ical calendars.
