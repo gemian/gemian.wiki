@@ -4,7 +4,7 @@ I had a bash at making an app with similar functionality to that of the Psion Se
 
 The main aim of doing this was to experience the application creation process using EFL and the suitability for creation of keyboard friendly applications.
 
-Source: https://github.com/adamboardman/gka-data-e/
+Source: https://github.com/gemian/gka-data-e/
 
 The following feedback is intended as constructive criticism, I was using the latest development EFL as a base so it is hoped issues found here can be fixed before the next public milestone release.
 
