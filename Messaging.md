@@ -1,5 +1,3 @@
-# Messaging
-
 ## SMS
 
 We have done a quick port of the messaging-app from Ubuntu-Touch, source: [messaging-app](https://github.com/gemian/messaging-app).
