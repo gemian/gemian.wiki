@@ -1,1 +1,3 @@
-The evolution app can be used initially, though a more customised UI might be nicer.
+We have started a contacts application: [gka-contacts-qt](https://github.com/gemian/gka-contacts-qt).
+
+It uses the evolution data server so Evolution Groupware and Gnome Contacts can also be used to interact with the same data. Evolution Groupware should be used to setup the advanced features such as Google Contacts Sync.
