@@ -23,6 +23,8 @@ sudo apt-get install telegram-desktop
 
 ***
 
+# Telegram in a container - pointless see above
+
 Create a lxc container (this version assumes prior lxc container network setup as per [UseOtherRepositorys](UseOtherRepositorys)):
 
 ```
