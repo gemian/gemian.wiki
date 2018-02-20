@@ -25,8 +25,8 @@ The full list of applications in the works:
 * [Calendar](Calendar) - Fresh QML app using underlying QtPim API's and talking to EDS.
 * [Contacts](Contacts) - Fresh QML app using underlying QtPim API's and talking to EDS.
 * [Data](Data) - Fresh EFL app using sqlite as the data store.
-* [Phone](Phone) - Port of Ubuntu-Touch dialer-app (QML) (untested due to lack of hardware)
-* [Messaging](Messaging) - Port of Ubuntu-Touch messaging-app (QML) (untested due to lack of hardware)
+* [Phone](Phone) - Port of Ubuntu-Touch dialer-app (QML) (untested due to lack of hardware - unlikely to work until drivers are ported or Debian-Halium is created)
+* [Messaging](Messaging) - Port of Ubuntu-Touch messaging-app (QML) (untested due to lack of hardware - unlikely to work until drivers are ported or Debian-Halium is created)
 
 QML is the basis of the MeeGo/Sailfish/UbuntuTouch projects.  
 EFL is the basis of the Tizen project.
@@ -73,8 +73,9 @@ We should aim to get any branched applications changes pushed upstream so that w
 
 ## Timeline
 
-* Currently - build up a list of desired applications, one wiki page each, with desired functionality and a list of current open source applications from other platforms that are available for porting, with pro/con's of each.
-* Release of Gemini - January-April 2017 - we can then evaluate what is provided and hope to get a hint of what Planet computers will be working on next, so we don't duplicate work, they may do some work on linux apps too.
+* Currently - continue to discuss list of desired applications, one wiki page each, with desired functionality and a list of current open source applications from other platforms that are available for porting, with pro/con's of each.
+* Development - continue to improve keyboard+letterbox UI's of apps in the works.
+* Release of Gemini - February-April 2017 - first hands on hardware indicate debian driver support is still quite limited, so when we get devices we'll need to start with that as a primary focus.
 
 ## Funding
 
