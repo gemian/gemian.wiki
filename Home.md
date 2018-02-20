@@ -9,7 +9,7 @@ This project is focused on improving the Linux user experience for all the avail
 The Gemini device is shipping without Linux, but with an installer to let us choose:
  * Debian 9 - Proper open source desktop apps available, need to port phone parts.
  * Sailfish - Appears to have good phone feature support, presume cannot run regular Linux desktop apps?
- * Ubuntu 17.04 - Ubuntu discontinued support Jan 2018 so no packages are available until you upgrade, tracking 6 month releases is going to be annoying, would be better to track Long Term Support (LTS) releases eg 16.04, 18.04, the same as the KDE Neon team do.
+ * Ubuntu 17.10 - Would be better to track Long Term Support (LTS) releases eg 18.04 when it's releated, the same as the KDE Neon team do.
  * Postmarket OS - Sounds like its not very complete just yet.
 
 This project is focused on Debian 9 as we like the idea of having full desktop apps available when mouse and screen are available, but also having nice small screen keyboard friendly apps when on the move.
