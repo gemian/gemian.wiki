@@ -88,6 +88,10 @@ Example users: due to be default on Pinebook https://www.pine64.org/?product=pin
 
 RAM: around 330M (see: http://embra.edinburghlinux.co.uk/~jr/EuOZTL3.png )
 
+### Mir
+
+As used by UBPorts, designed to be good for convergence which is a similar concept to the switching between internal/external screens sizing things differently as we would like.
+
 ### Gnome
 
 Heavy weight, discounted.
