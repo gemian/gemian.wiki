@@ -1,6 +1,6 @@
 Welcome to the Gemian (Gemini-Keyboard-Apps) - wiki
 
-The wiki is for those who want to get involved in the project and help out, for people who just want to try out the apps you should visit the main site: [Gemini Keyboard Apps](http://gemian.thinkglobally.org/)
+The wiki is for those who want to get involved in the project and help out, for people who just want to try out the apps you should visit the main site: [Gemian - Gemini Keyboard Apps](http://gemian.thinkglobally.org/)
 
 # Debian Linux
 
