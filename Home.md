@@ -1,6 +1,6 @@
 Welcome to the Gemian (Gemini-Keyboard-Apps) - wiki
 
-The wiki is for those who want to get involved in the project and help out, for people who just want to try out the apps you should visit the main site: [Gemini Keyboard Apps](http://gka.thinkglobally.org/)
+The wiki is for those who want to get involved in the project and help out, for people who just want to try out the apps you should visit the main site: [Gemini Keyboard Apps](http://gemian.thinkglobally.org/)
 
 # Debian Linux
 
@@ -24,7 +24,7 @@ The project is aiming to be delivered via an additional apt repository (Debian's
 
 ## Discussions on components in progress
 
-We have started work on some applications, you can see screenshots and installation instructions for installing on a Debian 9 install on the [GKA](http://gka.thinkglobally.org/) page. The github organisation 'gemian' contains all our branched components.
+We have started work on some applications, you can see screenshots and installation instructions for installing on a Debian 9 install on the [Gemian](http://gemian.thinkglobally.org/) page. The github organisation ['gemian'](https://github.com/gemian/) contains all our branched components.
 
 The full list of applications in the works:
 
