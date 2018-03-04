@@ -14,3 +14,5 @@ We need a key to launch the app launcher, under Android this will be the Planet 
 We also need F1-F12 for some legacy apps, though no Gemian apps will use them. Given that we want the usual functions of Ctrl-Alt-Shift keys, and the Fn+Ctrl is used for the more frequently performed Super/Windows/AppLauncher function, and Fn+Alt has things printed on it (hangup etc) the only remaining combination of modifier keys is Fn+Ctrl+Shift these are all in the same corner so should be 2 or 3 finger mash-able with one hand with the other selecting the 1-0 keys to give us f1-f10, f11/f12 could flow down to P+~?
 
 Possible source for possible key map template: https://gist.github.com/maartenst/bae1d1db61240b80353c655e815c5054
+
+Should also have a long press pop over accent selection, this should apply to all keyboard variants. Even if you don't usually have any need for a specific accented character in your language you might be referring to a friend who's name has an accent. 
