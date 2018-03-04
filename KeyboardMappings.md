@@ -10,3 +10,7 @@ For navigation the following keys are important
 The Gemini has various feature buttons printed on the keyboard Volume/Brightness/Flight mode etc we should aim to support these.
 
 We need a key to launch the app launcher, under Android this will be the Planet key but as this doubles as the Alt key on linux and we wish to support the normal usage of full range of desktop linux applications we cannot borrow that key. Currently thinking Fn+Ctrl will be used to launch the app launcher, then arrow keys then enter to select.
+
+We also need F1-F12 for some legacy apps, though no Gemian apps will use them. Given that we want the usual functions of Ctrl-Alt-Shift keys, and the Fn+Ctrl is used for the more frequently performed Super/Windows/AppLauncher function, and Fn+Alt has things printed on it (hangup etc) the only remaining combination of modifier keys is Fn+Ctrl+Shift these are all in the same corner so should be 2 or 3 finger mash-able with one hand with the other selecting the 1-0 keys to give us f1-f10, f11/f12 could flow down to P+~?
+
+Possible source for possible key map template: https://gist.github.com/maartenst/bae1d1db61240b80353c655e815c5054
