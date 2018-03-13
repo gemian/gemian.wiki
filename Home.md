@@ -14,6 +14,12 @@ The Gemini device is shipping without Linux, but with an installer to let us cho
 
 This project is focused on Debian 9 as we like the idea of having full desktop apps available when mouse and screen are available, but also having nice small screen keyboard friendly apps when on the move.
 
+## Debian Technology Preview
+
+Planet have released the first TP of the Debian image, see [Linux_Support](http://support.planetcom.co.uk/index.php/Linux_Support).
+
+Please add any useful info here: [Debian TP](DebianTP)
+
 # Implementation
 
 The project is aiming to be delivered via an additional apt repository (Debian's package format) that contains our packages.
