@@ -18,10 +18,17 @@ See https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=816097 for more info.
 
 For builds that depend upon other builds we need to add the local repository as an input to other builds, create a file /usr/share/jenkins-debian-glue/pbuilder-hookdir/D00localrepo containing (swap paths for your own ones):
 ```
-echo "deb http://apt.gka.thinkglobally.org/ stretch main" > /etc/apt/sources.list.d/dh-virtualenv.list
-wget -O /tmp/archive-key.asc http://gka.thinkglobally.org/apt/archive-key.asc
-apt-key add /tmp/archjive-key.asc
+apt-get -y install wget gnupg
+if [ -z $DIST ];
+then
+echo "deb http://gemian.thinkglobally.org/stretch stretch main" > /etc/apt/sources.list.d/dh-virtualenv.list
+else
+echo "deb http://gemian.thinkglobally.org/$DIST $DIST main" > /etc/apt/sources.list.d/dh-virtualenv.list
+fi
+wget -O /tmp/archive-key.asc http://gemian.thinkglobally.org/archive-key.asc
+apt-key add /tmp/archive-key.asc
 apt-get update
+cat /etc/apt/sources.list.d/dh-virtualenv.list
 ```
 
 Your builds in jenkins will also need to set your build execute shell to something like (swap the key ID for your own one):
