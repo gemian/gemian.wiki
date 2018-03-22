@@ -10,7 +10,4 @@ The gemini user has no default shell set, sudo nano /etc/passwd and add /bin/bas
 
 Locales are not installed so will require a apt-get install locales before a dpkg-reconfigure locales can be executed.
 
-Gemian now includes a branch of xkb with some initial keyboard maps, these need a newer kernel (3.18.41+ #59), and an additional rule so that the internal keyboard name is picked up: /etc/udev/rules.d/80-keyboard.rules 
-```
-SUBSYSTEM=="input", ATTRS{name}=="Integrated keyboard", ENV{XKBMODEL}="planetgemini"
-```
+Gemian now includes a branch of xkb with some initial keyboard maps, these need a newer kernel (3.18.41+ #59)
