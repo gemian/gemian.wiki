@@ -30,3 +30,8 @@ Gemian now includes a branch of xkb with some initial keyboard maps, these need 
 wget https://gemian.thinkglobally.org/linux-boot-59.img
 sudo dd if=linux-boot-59.img of=/dev/disk/by-partlabel/linux_boot
 ```
+You can check your kernel version with a:
+```
+uname -a
+```
+It should show Linux localhost 3.18.41+ #59 SMP PREEMPT Wed Mar 7 19:41:32 MSK 2018 aarch64 GNU/Linux, after the above update. Probably best to check your version before updating it.
