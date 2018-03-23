@@ -2,6 +2,8 @@
 
 By default, linux tracks the last time a file has been read. This generates a disk write for every file read.
 
+### Note: current linux builds are using relatime which is half decent, but they don't use fstab so these instructions are useless to change it
+
 We probably want to disable that for all SSD/Flash drives:
 
 Edit the config file with:
