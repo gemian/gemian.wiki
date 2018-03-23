@@ -34,4 +34,8 @@ You can check your kernel version with a:
 ```
 uname -a
 ```
-It should show Linux localhost 3.18.41+ #59 SMP PREEMPT Wed Mar 7 19:41:32 MSK 2018 aarch64 GNU/Linux, after the above update. Probably best to check your version before updating it.
+After the update it should show:
+```
+Linux localhost 3.18.41+ #59 SMP PREEMPT Wed Mar 7 19:41:32 MSK 2018 aarch64 GNU/Linux
+```
+Probably best to check your version before updating it.
