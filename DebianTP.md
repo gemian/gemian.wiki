@@ -25,4 +25,8 @@ sudo mkdir /nvdata
 
 Locales are not installed so will require a apt-get install locales before a dpkg-reconfigure locales can be executed.
 
-Gemian now includes a branch of xkb with some initial keyboard maps, these need a newer kernel (3.18.41+ #59)
+Gemian now includes a branch of xkb with some initial keyboard maps, these need a newer kernel (3.18.41+ #59), this can be done on device without going back to the flashing system:
+```
+wget https://gemian.thinkglobally.org/linux-boot-59.img
+sudo dd if=linux-boot-59.img of=/dev/disk/by-partlabel/linux_boot
+```
