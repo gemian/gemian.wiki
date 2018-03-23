@@ -1,4 +1,4 @@
-### Note: This info is related to the first (and secret second) Debian Technology Preview release from Planet, it is hoped most of the niggles mentioned here will be fixed in the second image.
+### Note: This info is related to the first (and secret second) Debian Technology Preview release from Planet, it is hoped most of the niggles mentioned here will be fixed in the next image.
 
 The Dualboot image lets you press the external key to boot Debian. If you downloaded the TP firmware prior to 6th March, download it again there was an important update that was giving me only a red exclamation tiny Android rather than Debian. Attempting to do this whilst attached to the charger seems to be difficult.
 
