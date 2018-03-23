@@ -1,4 +1,6 @@
-The Dualboot image lets you press the external key to boot Debian. If you downloaded the TP firmware prior to 6th March, download it again there was an important update that was giving me only a red exclamation tiny Android rather than Debian.
+### Note: This info is related to the first (and secret second) Debian Technology Preview release from Planet, it is hoped most of the niggles mentioned here will be fixed in the second image.
+
+The Dualboot image lets you press the external key to boot Debian. If you downloaded the TP firmware prior to 6th March, download it again there was an important update that was giving me only a red exclamation tiny Android rather than Debian. Attempting to do this whilst attached to the charger seems to be difficult.
 
 The default user is 'gemini' with the password also 'gemini'.
 
@@ -6,7 +8,20 @@ The keyboard mapping is not yet setup correctly so you may want to connect to yo
 
 I found that it was set to ftp.ru.debian.org in /etc/apt/sources.list.d/multistrap-debian.list so switched to my more local 'uk', it would make sense to pick a local debian mirror.
 
-The gemini user has no default shell set, sudo nano /etc/passwd and add /bin/bash to the end of the line for the gimini user, then close and restart your XTerm to fix that.
+The gemini user has no default shell set, sudo nano /etc/passwd and add /bin/bash to the end of the line for the gimini user, then close and restart your XTerm to fix that. If you want to make new users you should first edit /etc/adduser.conf to set the default's to ranges that avoid ID's used by android, for example:
+```
+FIRST_UID=100000
+LAST_UID=2000000
+
+FIRST_GID=100000
+LAST_GID=2000000
+```
+
+Audio won't work until you create some empty mount points and then reboot:
+```
+sudo mkdir /nvcfg
+sudo mkdir /nvdata
+```
 
 Locales are not installed so will require a apt-get install locales before a dpkg-reconfigure locales can be executed.
 
