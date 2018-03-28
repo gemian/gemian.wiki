@@ -40,4 +40,4 @@ After the update it should show:
 ```
 Linux localhost 3.18.41+ #59 SMP PREEMPT Wed Mar 7 19:41:32 MSK 2018 aarch64 GNU/Linux
 ```
-Probably best to check your version before updating it.
+Probably best to check your version before updating it, the date stamp is the most reliable way of knowing what is newer, the build numbers randomly reset.
