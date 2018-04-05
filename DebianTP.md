@@ -41,3 +41,24 @@ After the update it should show:
 Linux localhost 3.18.41+ #59 SMP PREEMPT Wed Mar 7 19:41:32 MSK 2018 aarch64 GNU/Linux
 ```
 Probably best to check your version before updating it, the date stamp is the most reliable way of knowing what is newer, the build numbers randomly reset.
+
+## More disk space
+It turns out that the scatter file used for the DebianTP release was a 50/50 disk space split, but to make it easier to flash the initial drive image is much smaller. You just need to on-line resize your root file system to make use of the space:
+```
+df -h
+```
+Gives for example:
+```
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/mmcblk0p29  6.3G  5.0G  976M  84% /
+```
+Do the resize:
+```
+$ sudo resize2fs -p /dev/mmcblk0p29
+```
+Then check the free space again:
+```
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/mmcblk0p29   31G  5.1G   24G  18% /
+```
+```
