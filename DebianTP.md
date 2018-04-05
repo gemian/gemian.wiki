@@ -13,10 +13,17 @@ I found that it was set to ftp.ru.debian.org in /etc/apt/sources.list.d/multistr
 The gemini user has no default shell set, sudo nano /etc/passwd and add /bin/bash to the end of the line for the gemini user, then close and restart your XTerm to fix that. If you want to make new users you should first edit /etc/adduser.conf to set the default's to ranges that avoid ID's used by android, for example:
 ```
 FIRST_UID=100000
-LAST_UID=2000000
+LAST_UID=200000
 
 FIRST_GID=100000
-LAST_GID=2000000
+LAST_GID=200000
+```
+Also /etc/login.defs
+```
+UID_MIN                 100000
+UID_MAX                 200000
+GID_MIN                 100000
+GID_MAX                 200000
 ```
 
 Audio won't work until you create some empty mount points and then reboot:
