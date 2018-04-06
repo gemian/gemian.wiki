@@ -36,8 +36,8 @@ Locales are not installed so will require a apt-get install locales before a dpk
 
 Gemian now includes a branch of xkb with some initial keyboard maps, these need a newer kernel (3.18.41+ #59), this can be done on device without going back to the flashing system:
 ```
-wget https://gemian.thinkglobally.org/linux-boot-59.img
-sudo dd if=linux-boot-59.img of=/dev/disk/by-partlabel/linux_boot
+wget https://gemian.thinkglobally.org/linux-boot-2018-03-26-H4.img
+sudo dd if=linux-boot-2018-03-26-H4.img of=/dev/disk/by-partlabel/linux_boot
 ```
 You can check your kernel version with a:
 ```
@@ -45,7 +45,7 @@ uname -a
 ```
 After the update it should show:
 ```
-Linux localhost 3.18.41+ #59 SMP PREEMPT Wed Mar 7 19:41:32 MSK 2018 aarch64 GNU/Linux
+Linux localhost 3.18.41+ #4 SMP PREEMPT Wed Mar 26 22:43:05 MSK 2018 aarch64 GNU/Linux
 ```
 Probably best to check your version before updating it, the date stamp is the most reliable way of knowing what is newer, the build numbers randomly reset.
 
