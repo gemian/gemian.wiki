@@ -9,3 +9,8 @@ Tail the journal:
 ```
 sudo journalctl -f
 ```
+
+Tail just the repowerd logs:
+```
+sudo journalctl -f --unit=repowerd
+```
