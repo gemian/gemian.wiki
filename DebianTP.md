@@ -69,3 +69,6 @@ Filesystem       Size  Used Avail Use% Mounted on
 /dev/mmcblk0p29   31G  5.1G   24G  18% /
 ```
 ```
+
+## Untested possibilities
+/etc/UPower/Upower.conf - CriticalPowerAction=PowerOff
