@@ -1,6 +1,6 @@
 ### Note: This info is related to the first (and secret second) Debian Technology Preview release from Planet, it is hoped most of the niggles mentioned here will be fixed in the next image.
 
-The Dualboot image lets you press the external key to boot Debian. If you downloaded the TP firmware prior to 6th March, download it again there was an important update that was giving me only a red exclamation tiny Android rather than Debian. Attempting to boot into Debian whilst attached to the charger seems to be difficult.
+The Dualboot image lets you press the external key to boot Debian. If you downloaded the TP firmware prior to 6th March, then the keypress combination for Debian and Recover are swapped. If downloaded after then the silver external button launches Debian. Attempting to boot into Debian whilst attached to the charger seems to be difficult.
 
 The default user is 'gemini' with the password also 'gemini'.
 
@@ -68,6 +68,11 @@ Then check the free space again:
 Filesystem       Size  Used Avail Use% Mounted on
 /dev/mmcblk0p29   31G  5.1G   24G  18% /
 ```
+```
+
+## Some basic utilities you might have expected to be installed
+```
+sudo apt-get install iputils-ping systemd-sysv
 ```
 
 ## Untested possibilities
