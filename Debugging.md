@@ -14,3 +14,13 @@ Tail just the repowerd logs:
 ```
 sudo journalctl -f --unit=repowerd
 ```
+
+DBus introspection:
+```
+dbus-send --session --dest=org.freedesktop.DBus --type=method_call --print-reply /org/freedesktop/systemd1 org.freedesktop.DBus.Introspectable.Introspect UpdateActivationEnvironment
+
+busctl tree org.freedesktop.login1
+busctl introspect org.freedesktop.login1 /org/freedesktop/login1/seat/self
+busctl introspect org.freedesktop.login1 /org/freedesktop/login1/session
+busctl introspect org.freedesktop.login1 /org/freedesktop/login1/session/self
+```
