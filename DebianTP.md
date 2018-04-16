@@ -49,6 +49,11 @@ Linux localhost 3.18.41+ #4 SMP PREEMPT Wed Mar 26 22:43:05 MSK 2018 aarch64 GNU
 ```
 Probably best to check your version before updating it, the date stamp is the most reliable way of knowing what is newer, the build numbers randomly reset.
 
+## Set your timezone
+```
+sudo dpkg-reconfigure tzdata
+```
+
 ## More disk space
 It turns out that the scatter file used for the DebianTP release was a 50/50 disk space split, but to make it easier to flash the initial drive image is much smaller. You just need to on-line resize your root file system to make use of the space:
 ```
