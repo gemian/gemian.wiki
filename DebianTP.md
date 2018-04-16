@@ -73,7 +73,7 @@ Then check the free space again:
 Filesystem       Size  Used Avail Use% Mounted on
 /dev/mmcblk0p29   31G  5.1G   24G  18% /
 ```
-```
+
 
 ## Some basic utilities you might have expected to be installed
 ```
