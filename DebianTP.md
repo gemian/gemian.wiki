@@ -32,7 +32,12 @@ sudo mkdir /nvcfg
 sudo mkdir /nvdata
 ```
 
-Locales are not installed so will require a apt-get install locales before a dpkg-reconfigure locales can be executed. You'll want to pick your language choice.UTF8 rather than the other options.
+Locales are not installed so needs installing:
+'''
+sudo apt-get install locales
+dpkg-reconfigure locales
+'''
+You'll want to pick your language choice.UTF8 rather than the other options, eg en_GB.UTF-8.
 
 Gemian now includes a branch of xkb with some initial keyboard maps, these need a newer kernel, this can be done on device without going back to the flashing system:
 ```
@@ -80,5 +85,7 @@ Filesystem       Size  Used Avail Use% Mounted on
 sudo apt-get install iputils-ping systemd-sysv
 ```
 
-## Untested possibilities
-/etc/UPower/Upower.conf - CriticalPowerAction=PowerOff
+## Install repowerd
+```
+sudo apt-get install repowerd
+```
