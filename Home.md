@@ -79,15 +79,11 @@ These restrictions should only apply when the app is running on the internal scr
 
 ## Working with Upstreams
 
-We don't exactly know what Planet Computers are ultimately going to provide, nor the licenses it will be released under as they like to keep their cards close to their chest. But it looks like under Android they will be providing a fuller experience, and under Linux (Debian 9.0) they will be just offering the drivers to access the features of the device.
-
 We should aim to get any branched applications changes pushed upstream so that with the next release of Debian there are less packages that need to be branched.
 
 ## Timeline
 
-* Currently - continue to discuss list of desired applications, one wiki page each, with desired functionality and a list of current open source applications from other platforms that are available for porting, with pro/con's of each.
-* Development - continue to improve keyboard+letterbox UI's of apps in the works.
-* Release of Gemini - February-April 2017 - first hands on hardware indicate debian driver support is still quite limited, so when we get devices we'll need to start with that as a primary focus.
+* Currently - Working on keyboard layouts, device driver integration (hybris). Will get back to the apps later.
 
 ## Funding
 
