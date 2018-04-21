@@ -95,13 +95,13 @@ Filesystem       Size  Used Avail Use% Mounted on
 sudo apt-get install iputils-ping systemd-sysv lximage-qt
 ```
 
-## Get the device to sleep on close and lock
+## Sleep on close
 ```
-sudo apt-get install repowerd xss-lock gemian-lock
+sudo apt-get install repowerd xss-lock gemian-lock saytime
 ```
 Then you need to add to your x-login session (lxqt configuration
 center -> session settings -> autostart -> add):
 ```
 xss-lock gemian-lock
 ```
-So that it will get installed as your session screensaver.
+So that it will get installed as your session screensaver. As a bonus the external silver button now tells you the time without having to open the device first.
