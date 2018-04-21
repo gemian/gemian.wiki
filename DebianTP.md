@@ -10,7 +10,26 @@ The keyboard mapping is not yet setup correctly so you may want to connect to yo
 
 I found that it was set to ftp.ru.debian.org in /etc/apt/sources.list.d/multistrap-debian.list so switched to my more local 'uk', it would make sense to pick a local debian mirror.
 
-The gemini user has no default shell set, sudo nano /etc/passwd and add /bin/bash to the end of the line for the gemini user, then close and restart your XTerm to fix that. If you want to make new users you should first edit /etc/adduser.conf to set the default's to ranges that avoid ID's used by android, for example:
+The gemini user has no default shell set, sudo nano /etc/passwd and add /bin/bash to the end of the line for the gemini user, then close and restart your XTerm to fix that.
+
+Audio won't work until you create some empty mount points and then reboot:
+```
+sudo mkdir /nvcfg
+sudo mkdir /nvdata
+```
+
+Locales are not installed so needs installing:
+```
+sudo apt-get install locales
+dpkg-reconfigure locales
+```
+You'll want to pick your language choice.UTF8 rather than the other options, eg en_GB.UTF-8.
+
+
+## Adding a new user
+
+If you want to make new users you should first edit some config files to set the default's to ranges that avoid ID's used by android.
+/etc/adduser.conf
 ```
 FIRST_UID=100000
 LAST_UID=200000
@@ -26,18 +45,9 @@ GID_MIN                 100000
 GID_MAX                 200000
 ```
 
-Audio won't work until you create some empty mount points and then reboot:
-```
-sudo mkdir /nvcfg
-sudo mkdir /nvdata
-```
+Then before you login you must add your new user to the same groups as the gemini user, its easiest to just edit the groups file and add your user to the end of each of the group names. If you don't add your user to the groups before trying to login through x11 then kwin will not setup correctly and you'll just get a mouse cursor, if that happens just copy the kwin config from the gemini user across.
 
-Locales are not installed so needs installing:
-```
-sudo apt-get install locales
-dpkg-reconfigure locales
-```
-You'll want to pick your language choice.UTF8 rather than the other options, eg en_GB.UTF-8.
+## Update the kernal
 
 Gemian now includes a branch of xkb with some initial keyboard maps, these need a newer kernel, this can be done on device without going back to the flashing system:
 ```
@@ -82,10 +92,16 @@ Filesystem       Size  Used Avail Use% Mounted on
 
 ## Some basic utilities you might have expected to be installed
 ```
-sudo apt-get install iputils-ping systemd-sysv
+sudo apt-get install iputils-ping systemd-sysv lximage-qt
 ```
 
-## Install repowerd
+## Get the device to sleep on close and lock
 ```
-sudo apt-get install repowerd
+sudo apt-get install repowerd xss-lock gemian-lock
 ```
+Then you need to add to your x-login session (lxqt configuration
+center -> session settings -> autostart -> add):
+```
+xss-lock gemian-lock
+```
+So that it will get installed as your session screensaver.
