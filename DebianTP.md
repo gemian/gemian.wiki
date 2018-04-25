@@ -12,6 +12,8 @@ I found that it was set to ftp.ru.debian.org in /etc/apt/sources.list.d/multistr
 
 The gemini user has no default shell set, sudo nano /etc/passwd and add /bin/bash to the end of the line for the gemini user, then close and restart your XTerm to fix that.
 
+## Audio
+
 Audio won't work until you create some empty mount points and then reboot:
 ```
 sudo mkdir /nvcfg
@@ -47,7 +49,7 @@ GID_MAX                 200000
 
 Then before you login you must add your new user to the same groups as the gemini user, its easiest to just edit the groups file and add your user to the end of each of the group names. If you don't add your user to the groups before trying to login through x11 then kwin will not setup correctly and you'll just get a mouse cursor, if that happens just copy the kwin config from the gemini user across.
 
-## Update the kernal
+## Update the kernel
 
 Gemian now includes a branch of xkb with some initial keyboard maps, these need a newer kernel, this can be done on device without going back to the flashing system:
 ```
