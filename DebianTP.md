@@ -20,6 +20,8 @@ sudo mkdir /nvcfg
 sudo mkdir /nvdata
 ```
 
+## Locales
+
 Locales are not installed so needs installing:
 ```
 sudo apt-get install locales
