@@ -23,4 +23,6 @@ busctl tree org.freedesktop.login1
 busctl introspect org.freedesktop.login1 /org/freedesktop/login1/seat/self
 busctl introspect org.freedesktop.login1 /org/freedesktop/login1/session
 busctl introspect org.freedesktop.login1 /org/freedesktop/login1/session/self
+
+sudo dbus-send --system --dest=net.connman --type=method_call --print-reply / net.connman.Manager.GetProperties
 ```
