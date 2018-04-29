@@ -20,6 +20,8 @@ sudo mkdir /nvcfg
 sudo mkdir /nvdata
 ```
 
+To get the volume control to work you need to attach a mouse and right click on the volume control and select 'Configure "Volume Control"'. You need to keep the device as PulseAudio, but set it to 'Droid sink primary' for the output. Then set the External mixer to 'alsamixer'.
+
 ## Locales
 
 Locales are not installed so needs installing:
