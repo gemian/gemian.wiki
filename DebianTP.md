@@ -109,3 +109,11 @@ center -> session settings -> autostart -> add):
 xss-lock gemian-lock
 ```
 So that it will get installed as your session screensaver. As a bonus the external silver button now tells you the time without having to open the device first.
+
+## Chromium speed up
+
+You can tell chromium to use open gl, add --use-gl=gles2 to the desktop file:
+/usr/share/applications/chromium.desktop
+```
+Exec=/usr/bin/chromium --use-gl=gles2 %U
+```
