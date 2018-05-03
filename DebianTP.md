@@ -31,6 +31,11 @@ dpkg-reconfigure locales
 ```
 You'll want to pick your language choice.UTF8 rather than the other options, eg en_GB.UTF-8.
 
+## Key maps and shortcuts
+
+After an apt-get update you'll have the keymaps available. We've mapped most of the fn+[picture] to the nearest appropriate action. This is tested and works under lxqt+kwin, it required the lxqt-globalkeys to be changed so that it can handle named keys (such as 'Print' and 'XF86Tools') on modifier function. There is the upstream assumption that if a key is mapped to these names then that is its sole function, before the fix the shortcut key grabber was taking the entire key rather than the level3 modified version (fn+ as per the key map).
+
+If you want to use a desktop environment other than lxqt you need to fix or disable the shortcuts configured in your choice of desktop. Gemian team are focusing on one slice of usable Debian not supporting every option.
 
 ## Adding a new user
 
