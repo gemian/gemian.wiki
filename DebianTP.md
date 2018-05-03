@@ -129,6 +129,8 @@ Exec=/usr/bin/chromium --use-gl=gles2 %U
 
 This is seriously experimental, these apps need some significant UI work.
 
+Note: this requires having 'Connman System Tray' / cmst running at the time for it to work.
+
 You can:
 ```
 apt-get install dialer-app messaging-app
