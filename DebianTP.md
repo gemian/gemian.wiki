@@ -124,3 +124,27 @@ You can tell chromium to use open gl, add --use-gl=gles2 to the desktop file:
 ```
 Exec=/usr/bin/chromium --use-gl=gles2 %U
 ```
+
+# Mobile
+
+This is seriously experimental, these apps need some significant UI work.
+
+You can:
+```
+apt-get install dialer-app messaging-app
+```
+
+Then enable ofono:
+```
+sudo systemctl enable ofono
+sudo systemctl start ofono
+```
+
+Then setup ofono:
+```
+ofono-setup
+```
+
+You have a reasonable chance of making use of dialer & messaging apps to the degree that they are working. Unless your up for helping to fix them then there is little point trying this, they are known to be incomplete.
+
+TODO: Various UI niggles, monitor for incoming calls, launch the dialer-app, answer on external button, allow reading of SMS messages (currently summary only is visible), allow sending of SMS messages add mobile data options to connman UI.
