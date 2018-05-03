@@ -117,19 +117,11 @@ xss-lock gemian-lock
 ```
 So that it will get installed as your session screensaver. As a bonus the external silver button now tells you the time without having to open the device first.
 
-## Chromium speed up
-
-You can tell chromium to use open gl, add --use-gl=gles2 to the desktop file:
-/usr/share/applications/chromium.desktop
-```
-Exec=/usr/bin/chromium --use-gl=gles2 %U
-```
-
 # Mobile
 
 This is seriously experimental, these apps need some significant UI work.
 
-Note: this requires having 'Connman System Tray' / cmst running at the time for it to work.
+Note: this requires having 'Connman UI Setup' / 'Connman System Tray' / cmst running at the time for it to work.
 
 You can:
 ```
