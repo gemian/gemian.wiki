@@ -117,6 +117,20 @@ xss-lock gemian-lock
 ```
 So that it will get installed as your session screensaver. As a bonus the external silver button now tells you the time without having to open the device first.
 
+## Speed up chromium
+
+Link some libs so chromium will find them:
+```
+ln -s /usr/lib/aarch64-linux-gnu/libhybris-egl/libEGL.so.1.0.0 /usr/lib/chromium/libEGL.so
+ln -s /usr/lib/aarch64-linux-gnu/libhybris-egl/libGLESv2.so.2.0.0 /usr/lib/chromium/libGLESv2.so
+```
+
+You can tell chromium to use open gl, add --use-gl=egl to the desktop file:
+/usr/share/applications/chromium.desktop
+```
+Exec=/usr/bin/chromium --use-gl=egl %U
+```
+
 # Mobile
 
 This is seriously experimental, these apps need some significant UI work.
