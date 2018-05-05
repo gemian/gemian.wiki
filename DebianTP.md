@@ -172,3 +172,27 @@ ofono-setup
 You have a reasonable chance of making use of dialer & messaging apps to the degree that they are working. Unless your up for helping to fix them then there is little point trying this, they are known to be incomplete.
 
 TODO: Various UI niggles, monitor for incoming calls, launch the dialer-app, answer on external button, allow reading of SMS messages (currently summary only is visible), allow sending of SMS messages add mobile data options to connman UI.
+
+## GPRS
+
+After doing the above to get ofono active, you can install ofono-scripts then:
+```
+cd /usr/share/ofono/scripts
+./enable-modem
+./online-modem
+# A bit fiddly to get the device to register to its network
+./scan-for-operators
+./get-operators
+./list-modems
+./scan-for-operators
+# Set up APN settings
+./create-internet-context APN username password
+# for giffgaff: ./create-internet context giffgaff.com giffgaff password
+# there are bugs still to be squashed for gsm so pick lte
+./set-tech-preference /ril_0 lte
+./activate-context
+# setup networking
+./process-context-settings
+```
+
+It is also possible to use connmanctl for some of the above, and ultimately the cmst UI.
