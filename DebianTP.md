@@ -75,6 +75,14 @@ Linux localhost 3.18.41+ #4 SMP PREEMPT Wed Mar 26 22:43:05 MSK 2018 aarch64 GNU
 ```
 Probably best to check your version before updating it, the date stamp is the most reliable way of knowing what is newer, the build numbers randomly reset.
 
+### Updating to an experimental kernel
+
+If you want to just try a one off version of a new kernel and you don't know if its going to work or not its best to pop it over the recovery partition, then boot holding the escape key (or whatever your boot loader normally gives you a dead android for)
+
+```
+sudo dd if=my-custom-linux-boot.img of=/dev/disk/by-partlabel/recovery
+```
+
 ## Set your timezone
 ```
 sudo dpkg-reconfigure tzdata
