@@ -83,6 +83,8 @@ If you want to just try a one off version of a new kernel and you don't know if 
 sudo dd if=my-custom-linux-boot.img of=/dev/disk/by-partlabel/recovery
 ```
 
+Note: This is only useful for 'smoke' testing a new kernel, the lk bootloader doesn't init the modem for recovery. Ideally we'd have another boot partition available as per [Bootloader](Bootloader) for experimenting or another OS. If it fails then you want to boot back to (~ recovery ~|~ a known good kernel ~) and check /proc/last_kmsg for any useful info.
+
 ## Set your timezone
 ```
 sudo dpkg-reconfigure tzdata
