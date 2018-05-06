@@ -131,6 +131,14 @@ You can tell chromium to use open gl, add --use-gl=egl to the desktop file:
 Exec=/usr/bin/chromium --use-gl=egl %U
 ```
 
+## Being able to build things that link to GLESv2
+
+Re-link the moved lib
+```
+sudo rm /usr/lib/aarch64-linux-gnu/libGLESv2.so
+sudo ln -s /usr/lib/aarch64-linux-gnu/libhybris-egl/libGLESv2.so.2.0.0 /usr/lib/aarch64-linux-gnu/libGLESv2.so
+```
+
 # Mobile
 
 This is seriously experimental, these apps need some significant UI work.
