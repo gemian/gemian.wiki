@@ -166,7 +166,7 @@ sudo systemctl start ofono
 
 Sometimes it takes a restart:
 ```
-sudo systemctl start ofono
+sudo systemctl restart ofono
 ```
 
 Then setup ofono:
