@@ -12,10 +12,12 @@ sudo systemctl start NetworkManager
 ```
 
 * nm2cm:
+```
 sudo systemctl stop NetworkManager
 sudo systemctl disable NetworkManager
 sudo systemctl enable connman
 sudo systemctl start connman
+```
 
 Both work for wifi out of the box. Both need work for cellular (ofono).
 
