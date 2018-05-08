@@ -14,7 +14,9 @@ With two buttons there are four combinations available (This is true for the Deb
 1. [1][1] - boot Recovery (duplicate)
 ```
 
-So we have a fourth state available which could be re-purposed for another OS? eg Sailfish/UBports/experimental kernel, as selected by the user. The current SF/UB images circulating just piggy back on the linux partition in a hidden folder, they only need a different kernel to launch them. So it would just need another 16MB partition for this to be possible.
+## Four combinations only Three in use
+
+So we have a fourth state available which could be re-purposed for another OS? eg Sailfish/UBports/postmarketos/experimental kernel, as selected by the user. The current SF/UB images circulating just piggy back on the linux partition in a hidden folder, they only need a different kernel to launch them. So it would just need another 16MB partition for this to be possible.
 
 ## Historic key combinations
 
