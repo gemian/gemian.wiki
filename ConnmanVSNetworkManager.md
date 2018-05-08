@@ -25,3 +25,5 @@ The current combo of ofono+connman+cmst in stretch fails in a few ways:
 * Fails to init ofono if cmst is not running
 * If both ofono and wifi are active when returning from flight mode will automatically connect ofono first, even thought wifi was the active connection previously, and cmst wont permit re-ordering of cellular contexts with wifi ones.
 * Nothing notices incoming calls.
+
+NetworkManager is built without ofono support in Debian 9, because of this after starting ofono NetworkManager will not see the ril.
