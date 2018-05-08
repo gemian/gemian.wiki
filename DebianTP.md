@@ -1,6 +1,6 @@
 ### Note: This info is related to the first (and secret second) Debian Technology Preview release from Planet, it is hoped most of the niggles mentioned here will be fixed in the next image.
 
-The Dualboot image lets you press the external key to boot Debian. If you downloaded the TP firmware prior to 6th March, then the keypress combination for Debian and Recover are swapped. If downloaded after then the silver external button launches Debian.
+The Dualboot image lets you press the external key bto boot Debian. If you downloaded the TP firmware prior to 6th March, then the keypress combination for Debian and Recover are swapped. If downloaded after then the silver external button launches Debian. Full info on key combinations [Bootloader](Bootloader).
 
 The default user is 'gemini' with the password also 'gemini'.
 
