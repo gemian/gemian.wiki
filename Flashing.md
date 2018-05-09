@@ -1,0 +1,9 @@
+Official [Flashing Guide](http://support.planetcom.co.uk/index.php/Flashing_Guide) 
+
+The original scatter file gives you a roughly 31:24:3 Debian:AndroidUserData:AndroidSys split. Here are some alternative ratios, file names are roughly Debian_AndroidUserData sizes:
+* [Gemini_Debian_TP_15_40_Scatter](http://gemian.thinkglobally.org/Gemini_Debian_TP_15_40_Scatter.txt) - Small Linux
+* [Gemini_Debian_TP_20_35_Scatter](http://gemian.thinkglobally.org/Gemini_Debian_TP_20_35_Scatter.txt)
+* [Gemini_Debian_TP_30_25_Scatter](http://gemian.thinkglobally.org/Gemini_Debian_TP_30_25_Scatter.txt) - Roughly Evens (similar to original)
+* [Gemini_Debian_TP_40_15_Scatter](http://gemian.thinkglobally.org/Gemini_Debian_TP_40_15_Scatter.txt)
+* [Gemini_Debian_TP_45_10_Scatter](http://gemian.thinkglobally.org/Gemini_Debian_TP_45_10_Scatter.txt) - Small Android
+* [Gemini_Debian_TP_50_05_Scatter](http://gemian.thinkglobally.org/Gemini_Debian_TP_50_05_Scatter.txt) - Tiny Android
