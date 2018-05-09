@@ -19,11 +19,17 @@ sudo systemctl enable connman
 sudo systemctl start connman
 ```
 
-Both work for wifi out of the box. Both need work for cellular (ofono).
+## Connman
+
+Currently works for WiFi, but does strange things with mobile data.
 
 The current combo of ofono+connman+cmst in stretch fails in a few ways:
 * Fails to init ofono if cmst is not running
 * If both ofono and wifi are active when returning from flight mode will automatically connect ofono first, even thought wifi was the active connection previously, and cmst wont permit re-ordering of cellular contexts with wifi ones.
-* Nothing notices incoming calls.
+* Nothing notices incoming calls, and ofono(ubports branch) crashes on incoming calls.
+
+## NetworkManager
+
+Currently works for WiFi but fails to correctly set the /etc/resolv.conf file so you need to manually add in a DNS server.
 
 NetworkManager is built without ofono support in Debian 9, because of this after starting ofono NetworkManager will not see the ril.
