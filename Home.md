@@ -6,13 +6,9 @@ The wiki is for those who want to get involved in the project and help out, for 
 
 This project is focused on improving the Linux user experience for all the available input methods Keyboard+Touch+Mouse. So that we can remain within the Linux side all the time. Switching OS's would result in for example broken text message conversations with messages stored in a different place based upon which OS was booted at the time of message reception.
 
-The Gemini device is shipping without Linux, but with an installer to let us choose:
- * Debian 9 - Proper open source desktop apps available, need to port phone parts.
- * Sailfish - Appears to have good phone feature support, presume cannot run regular Linux desktop apps?
- * Ubuntu 17.10 - Could be better to track Long Term Support (LTS) releases eg 18.04 when it's released, the same as the KDE Neon team do.
- * Postmarket OS - Sounds like its not very complete just yet.
+The Gemini device is shipping without Linux, but with an installer to let us install it later. Currently only the Debian/Lineage images are publicly available, with Sailfish/UBPorts/PostMarketOS images circulating by private beta for those that are interested in trying them out.
 
-This project is focused on Debian 9 as we like the idea of having full desktop apps available when mouse and screen are available, but also having nice small screen keyboard friendly apps when on the move.
+This project is focused on Debian 9 as we like the idea of having full desktop apps available when mouse and screen are available, but also having a set of nice small screen keyboard friendly apps when on the move.
 
 ## Debian Technology Preview
 
