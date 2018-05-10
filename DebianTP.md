@@ -8,6 +8,8 @@ The default user is 'gemini' with the password also 'gemini'.
 
 I selected, lxqt - kwin.
 
+## Connect to WiFi to update from outside to get keyboard maps
+
 The keyboard mapping is not yet setup correctly so you may want to connect to your local wifi and then ssh into the device to be able to type useful things like / or - as used in apt-get etc. I found that the 'Connman UI Setup' wifi password box had the ok/save button off the bottom of the screen. You can move oversized windows around by holding alt and dragging them.
 
 I found that it was set to ftp.ru.debian.org in /etc/apt/sources.list.d/multistrap-debian.list so switched to my more local 'uk', it would make sense to pick a local debian mirror.
