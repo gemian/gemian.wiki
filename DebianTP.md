@@ -133,6 +133,19 @@ xss-lock gemian-lock
 ```
 So that it will get installed as your session screensaver. As a bonus the external silver button now tells you the time without having to open the device first.
 
+## Set Brightness
+
+Set normal brightness to something less bright (or more if out in the sunshine).
+```
+sudo apt-get install repowerd-tools
+```
+
+Follow the on-screen instructions:
+```
+sudo repowerd-brightness-tool
+```
+I picked '5' and then 'n' for a set normal to 50% brightness and switch to that.
+
 ## Speed up chromium
 
 Link some libs so chromium will find them:
