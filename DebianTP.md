@@ -146,6 +146,8 @@ sudo repowerd-brightness-tool
 ```
 I picked '5' and then 'n' for a set normal to 50% brightness and switch to that.
 
+Note this is using a debugging tool, ultimately we should be setting this from the fn+B/fn+N keys (or other keys on other layouts if appropriate).
+
 ## Speed up chromium
 
 Link some libs so chromium will find them:
