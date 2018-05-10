@@ -14,6 +14,8 @@ The keyboard mapping is not yet setup correctly so you may want to connect to yo
 
 I found that it was set to ftp.ru.debian.org in /etc/apt/sources.list.d/multistrap-debian.list so switched to my more local 'uk', it would make sense to pick a local debian mirror.
 
+## Set a shell so that you can use QTerminal to make the text readable
+
 The gemini user has no default shell set, sudo nano /etc/passwd and add /bin/bash to the end of the line for the gemini user, then close and restart your XTerm to fix that.
 
 ## Audio
