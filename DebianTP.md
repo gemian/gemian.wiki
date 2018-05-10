@@ -202,7 +202,7 @@ You have a reasonable chance of making use of dialer & messaging apps to the deg
 
 TODO: Various UI niggles, monitor for incoming calls, launch the dialer-app, answer on external button, allow reading of SMS messages (currently summary only is visible), allow sending of SMS messages add mobile data options to connman UI.
 
-## GPRS
+## Mobile-Data
 
 After doing the above to get ofono active, you can install ofono-scripts then:
 ```
