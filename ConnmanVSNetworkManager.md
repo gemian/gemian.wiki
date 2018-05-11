@@ -30,6 +30,6 @@ The current combo of ofono+connman+cmst in stretch fails in a few ways:
 
 ## NetworkManager
 
-Currently works for WiFi but fails to correctly set the /etc/resolv.conf file so you need to manually add in a DNS server.
+Currently works for WiFi but fails to correctly set the /etc/resolv.conf file so you need to manually add in a DNS server.(This is only an issue if you have connman and NetWorkmanager installed at the same time this may be causing an issue with resolvconf but troubleshoot is ongoing.)
 
 NetworkManager is built without ofono support in Debian 9, because of this after starting ofono NetworkManager will not see the ril.
