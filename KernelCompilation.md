@@ -53,7 +53,7 @@ Finally, use mkbootimg to combine kernel and ramdisk into boot.img-format file:
 
 ```bash
 ./mkbootimg/mkbootimg \
-    --kernel KERNEL_OUT/arch/arm64/boot/Image.gz \
+    --kernel KERNEL_OUT/arch/arm64/boot/Image.gz-dtb \
     --ramdisk ramdisk.cpio.gz \
     --base 0x40080000 \
     --second_offset 0x00e80000 \
