@@ -2,7 +2,7 @@
 
 Some notes on [Flashing](Flashing), including flash guides and alternative scatter files for other file-system disk space splits.
 
-The Dualboot image lets you press the external key to boot Debian. If you downloaded the TP firmware prior to 6th March, then the keypress combination for Debian and Recover are swapped. If downloaded after then the silver external button launches Debian. Full info on key combinations [Bootloader](Bootloader).
+The Dualboot image lets you press the external key to boot Debian. If you downloaded the TP firmware prior to 6th March, then the keypress combination for Debian and Recover are swapped. If downloaded after then the silver external button launches Debian. Full info on key combinations [Bootloader](Bootloader). The 11th May onwards downloads can be flashed with the kernels swapped to that you can default to linux, sliver button to Android.
 
 The default user is 'gemini' with the password also 'gemini'.
 
@@ -65,6 +65,8 @@ GID_MAX                 200000
 Then before you login you must add your new user to the same groups as the gemini user, its easiest to just edit the groups file and add your user to the end of each of the group names. If you don't add your user to the groups before trying to login through x11 then kwin will not setup correctly and you'll just get a mouse cursor, if that happens just copy the kwin config from the gemini user across.
 
 ## Update the kernel
+
+NOTE[HAZARD WARNING]: If you've used the planet Partition tool to swap your primary boot to linux then you need to change the below instructions to flash your linux kernel to /dev/disk/by-partlabel/boot instead as in the swapped state the linux_boot partition is now your android kernel.
 
 Gemian now includes a branch of xkb with some initial keyboard maps, these need a newer kernel, this can be done on device without going back to the flashing system:
 ```
