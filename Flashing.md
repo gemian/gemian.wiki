@@ -2,7 +2,7 @@ Official [Flashing Guide](http://support.planetcom.co.uk/index.php/Flashing_Guid
 
 The original scatter file gives you a roughly 31:24:3 Debian:AndroidUserData:AndroidSys split.
 
-The Official [PartitionTool](http://support.planetcom.co.uk/download/partitionTool.html) lets you choose any ratio you like, though some extremes may not work.
+The Official [PartitionTool](http://support.planetcom.co.uk/download/partitionTool.html) lets you choose any ratio you like, and select whether linux or android are the default boot options.
 
 Here are some alternative ratios targetting the first 6th March to 11th May dual boot DebianTP, file names are roughly Debian_AndroidUserData sizes:
 * [Gemini_Debian_TP_15_40_Scatter](http://gemian.thinkglobally.org/Gemini_Debian_TP_15_40_Scatter.txt) - Small Linux
