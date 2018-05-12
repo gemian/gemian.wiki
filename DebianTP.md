@@ -106,10 +106,15 @@ GID_MAX                 200000
 ```
 Add a new user:
 ```
-sudo adduser adam
+sudo adduser username
 ```
 
-Then before you login you must add your new user to the extra groups (the add extra groups will do that for you, so you can probably ignore this bit). If you don't add your user to the groups before trying to login through x11 then kwin will not setup correctly and you'll just get a mouse cursor, if that happens just copy the kwin config from the gemini user across.
+Then before you login with x11 to your new user you need to copy the kwinrc file from the gemini user. If you don't do this you'll just get a black screen and mouse cursor.
+
+Logout and login (remotely) to the new user then:
+```
+cp /home/gemini/.config/kwinrc ~/.config/
+```
 
 ## Update the kernel
 
