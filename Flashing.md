@@ -4,7 +4,7 @@ The original scatter file gives you a roughly 31:24:3 Debian:AndroidUserData:And
 
 The Official [PartitionTool](http://support.planetcom.co.uk/download/partitionTool.html) lets you choose any ratio you like, and select whether linux or android are the default boot options.
 
-Here are some alternative ratios targetting the 6th March to 11th May dual boot DebianTP, These won't work with the the later release, you should use the above Partition Tool (or rename the debian.img to linux.img file name in the scatter file)
+Here are some alternative ratios targetting the 6th March to 11th May dual boot DebianTP, these won't work with the the later release, you should use the above Partition Tool (or rename the debian.img to linux.img file name in the scatter file)
 File names are roughly Debian_AndroidUserData sizes:
 * [Gemini_Debian_TP_15_40_Scatter](http://gemian.thinkglobally.org/Gemini_Debian_TP_15_40_Scatter.txt) - Small Linux
 * [Gemini_Debian_TP_20_35_Scatter](http://gemian.thinkglobally.org/Gemini_Debian_TP_20_35_Scatter.txt)
