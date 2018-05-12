@@ -118,7 +118,7 @@ cp /home/gemini/.config/kwinrc ~/.config/
 
 ## Update the kernel
 
-NOTE[HAZARD WARNING]: If you've used the planet Partition tool to swap your primary boot to linux then you need to change the below instructions to flash your linux kernel to /dev/disk/by-partlabel/boot instead as in the swapped state the linux_boot partition is now your android kernel. Note initial indications are that the boot partition is ignoring writes which wasn't the case with the linux_boot one before this option was suggested.
+NOTE[HAZARD WARNING]: If you've used the [Gemini Partition Tool](http://support.planetcom.co.uk/download/partitionTool.html) to swap your primary boot to linux then its its no longer possible to update your kernel in this way. You'll have to go back to the flashing tool.
 
 Gemian now includes a branch of xkb with some initial keyboard maps, these need a newer kernel, this can be done on device without going back to the flashing system:
 ```
