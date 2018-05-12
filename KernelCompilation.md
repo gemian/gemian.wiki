@@ -57,7 +57,7 @@ Finally, use mkbootimg to combine kernel and ramdisk into boot.img-format file:
     --ramdisk ramdisk.cpio.gz \
     --base 0x40080000 \
     --second_offset 0x00e80000 \
-    --cmdline "bootopt=64S3,32N2,64N2 androidboot.selinux=permissive buildvariant=userdebug" \
+    --cmdline "bootopt=64S3,32N2,64N2 log_buf_len=4M" \
     --kernel_offset 0x00000000 \
     --ramdisk_offset 0x04f80000 \
     --tags_offset 0x03f80000 \
