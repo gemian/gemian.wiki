@@ -10,13 +10,51 @@ I selected, lxqt - kwin.
 
 ## Connect to WiFi to update from outside to get keyboard maps
 
-The keyboard mapping is not yet setup correctly so you may want to connect to your local wifi and then ssh into the device to be able to type useful things like / or - as used in apt-get etc. I found that the 'Connman UI Setup' wifi password box had the ok/save button off the bottom of the screen. You can move oversized windows around by holding alt and dragging them.
+The keyboard mapping is not yet setup correctly so you may want to connect to your local wifi and then ssh into the device to be able to type useful things like / or - as used in apt-get etc. I found that the 'Connman UI Setup' wifi password box had the ok/save button off the bottom of the screen. You can move oversized windows around by holding alt and dragging them. Once connected you can check the details tab for your local ip and ssh in from any other device on the network.
+
+You can also connect over the USB cable 
+```
+ssh gemini@10.15.19.82
+```
+
+## Set a shell so that the device is usable
+
+The gemini user has no default shell set:
+```
+sudo nano /etc/passwd
+```
+Add /bin/bash to the end of the line for the gemini user. Logout and login again.
+
+## More disk space
+
+The updated image has minimal head room so the first thing to do is to on-line resize your root file system to make use of the space:
+```
+df -h
+```
+Gives for example:
+```
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/mmcblk0p29  4.4G  4.1G   97M  98% /
+```
+Do the resize:
+```
+$ sudo resize2fs -p /dev/mmcblk0p29
+```
+Then check the free space again:
+```
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/mmcblk0p29   45G  4.1G   39G  10% /
+```
+
+## Pick a more local mirror and update all the packages
 
 I found that it was set to ftp.ru.debian.org in /etc/apt/sources.list.d/multistrap-debian.list so switched to my more local 'uk', it would make sense to pick a local debian mirror.
 
-## Set a shell so that you can use QTerminal to make the text readable
-
-The gemini user has no default shell set, sudo nano /etc/passwd and add /bin/bash to the end of the line for the gemini user, then close and restart your XTerm to fix that.
+```
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get dist-upgrade
+```
 
 ## Audio
 
@@ -98,25 +136,6 @@ Note: This is only useful for 'smoke' testing a new kernel, the lk bootloader do
 sudo dpkg-reconfigure tzdata
 ```
 
-## More disk space
-It turns out that the scatter file used for the DebianTP release was a 50/50 disk space split, but to make it easier to flash the initial drive image is much smaller. You just need to on-line resize your root file system to make use of the space:
-```
-df -h
-```
-Gives for example:
-```
-Filesystem       Size  Used Avail Use% Mounted on
-/dev/mmcblk0p29  6.3G  5.0G  976M  84% /
-```
-Do the resize:
-```
-$ sudo resize2fs -p /dev/mmcblk0p29
-```
-Then check the free space again:
-```
-Filesystem       Size  Used Avail Use% Mounted on
-/dev/mmcblk0p29   31G  5.1G   24G  18% /
-```
 
 
 ## Some basic utilities you might have expected to be installed
