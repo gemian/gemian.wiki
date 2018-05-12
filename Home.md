@@ -12,7 +12,7 @@ This project is focused on Debian 9 as we like the idea of having full desktop a
 
 ## Debian Technology Preview
 
-Planet have released the first TP of the Debian image, see [Linux_Support](http://support.planetcom.co.uk/index.php/Linux_Support).
+Planet have released the a new dual boot image with updated Android and the same first Debian image, see [Gemini_Firmware](http://support.planetcom.co.uk/index.php/Gemini_Firmware).
 
 Please add any useful info here: [Debian TP](DebianTP)
 
