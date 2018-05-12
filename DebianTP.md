@@ -1,4 +1,4 @@
-### Note: This info is related to the first (and secret second) Debian Technology Preview release from Planet, it is hoped most of the niggles mentioned here will be fixed in the next image.
+### Note: This info is now updated for the Android + Rooted Android + Debian Technical Preview 1 - 11/05/2018 release from Planet, it is hoped most of the niggles mentioned here will be fixed in the next image (Debian Technical Preview 2).
 
 Some notes on [Flashing](Flashing), including flash guides and alternative scatter files for other file-system disk space splits.
 
