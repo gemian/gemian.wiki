@@ -16,6 +16,7 @@ You can also connect over the USB cable
 ```
 ssh gemini@10.15.19.82
 ```
+You will still need to provide a connection to the internet back out of the device, this can be done by USB, but I just connected to wifi with connman. [someone can update this later with instructions on how to do that]
 
 ## Set a shell so that the device is usable
 
@@ -58,13 +59,13 @@ sudo apt-get dist-upgrade
 
 ## Audio
 
-Audio won't work until you create some empty mount points and then reboot:
+Audio won't work until you create some empty mount points and then reboot (probably leave the rebooting till you've updated the kernel - if it needs updating):
 ```
 sudo mkdir /nvcfg
 sudo mkdir /nvdata
 ```
 
-To get the volume control to work you need to attach a mouse and right click on the volume control and select 'Configure "Volume Control"'. You need to keep the device as PulseAudio, but set it to 'Droid sink primary' for the output. Then set the External mixer to 'alsamixer'.
+To get the volume control to work you need to attach a mouse and right click on the volume control and select 'Configure "Volume Control"'. You need to keep the device as PulseAudio, but set it to 'Droid sink primary' for the output. Then set the External mixer to 'alsamixer'. (This option won't be available until after you've rebooted)
 
 ## Locales
 
@@ -91,6 +92,10 @@ LAST_UID=200000
 
 FIRST_GID=100000
 LAST_GID=200000
+
+EXTRA_GROUPS="sudo audio video aid_system aid_graphics aid_input aid_audio aid_net_bt_admin aid_net_bt aid_inet aid_inet_raw aid_inet_admin"
+
+ADD_EXTRA_GROUPS=1
 ```
 Also /etc/login.defs
 ```
@@ -99,8 +104,12 @@ UID_MAX                 200000
 GID_MIN                 100000
 GID_MAX                 200000
 ```
+Add a new user:
+```
+sudo adduser adam
+```
 
-Then before you login you must add your new user to the same groups as the gemini user, its easiest to just edit the groups file and add your user to the end of each of the group names. If you don't add your user to the groups before trying to login through x11 then kwin will not setup correctly and you'll just get a mouse cursor, if that happens just copy the kwin config from the gemini user across.
+Then before you login you must add your new user to the extra groups (the add extra groups will do that for you, so you can probably ignore this bit). If you don't add your user to the groups before trying to login through x11 then kwin will not setup correctly and you'll just get a mouse cursor, if that happens just copy the kwin config from the gemini user across.
 
 ## Update the kernel
 
@@ -154,6 +163,8 @@ xss-lock gemian-lock
 ```
 So that it will get installed as your session screensaver. As a bonus the external silver button now tells you the time without having to open the device first.
 
+Note: You really do need repowerd and gemian-lock working together for sleep to work at all, also WiFi being on is known to reduce sleep efficiency significantly more than it does on Android. This needs setting for the logged in user and means that sleep only works after you've logged in. 
+
 ## Set Brightness
 
 Set normal brightness to something less bright (or more if out in the sunshine).
@@ -185,7 +196,7 @@ Exec=/usr/bin/chromium --use-gl=egl %U
 
 ## Being able to build things that link to GLESv2
 
-Re-link the moved lib
+Re-link the moved lib (the rm may not be needed)
 ```
 sudo rm /usr/lib/aarch64-linux-gnu/libGLESv2.so
 sudo ln -s /usr/lib/aarch64-linux-gnu/libhybris-egl/libGLESv2.so.2.0.0 /usr/lib/aarch64-linux-gnu/libGLESv2.so
