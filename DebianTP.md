@@ -163,9 +163,10 @@ sudo apt-get install repowerd xss-lock gemian-lock saytime
 ```
 Then you need to add to your x-login session (lxqt configuration
 center -> session settings -> autostart -> add):
-```
-xss-lock gemian-lock
-```
+
+* Name: Screen Lock
+* Command: xss-lock gemian-lock
+
 So that it will get installed as your session screensaver. As a bonus the external silver button now tells you the time without having to open the device first.
 
 Note: You really do need repowerd and gemian-lock working together for sleep to work at all, also WiFi being on is known to reduce sleep efficiency significantly more than it does on Android. This needs setting for the logged in user and means that sleep only works after you've logged in. 
