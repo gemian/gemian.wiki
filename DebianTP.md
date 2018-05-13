@@ -154,7 +154,7 @@ sudo dpkg-reconfigure tzdata
 
 ## Some basic utilities you might have expected to be installed
 ```
-sudo apt-get install iputils-ping systemd-sysv lximage-qt
+sudo apt-get install iputils-ping systemd-sysv lximage-qt iproute2
 ```
 
 ## Sleep on close
