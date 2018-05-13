@@ -2,7 +2,7 @@ Official [Flashing Guide](http://support.planetcom.co.uk/index.php/Flashing_Guid
 
 The Official [PartitionTool](http://support.planetcom.co.uk/download/partitionTool.html) lets you choose any ratio you like, and select whether Linux or Android are the default boot options.
 
-Note: If you pick to swap the default boot to Linux then its boot partition will be write protected and so you won't be able to easily update your kernels. That is unless we change the boot loader to permit updates to the kernel.
+Note: If you pick to swap the default boot to Linux then its boot partition will be write protected and so you won't be able to easily update your kernels. That is unless we change the boot loader to permit updates to the kernel. Also the linux flash tool does let you 'Download' to single partitions to apply kernel updates without disturbing the rest of the system.
 
 ## Historic info
 
