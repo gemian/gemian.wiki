@@ -202,6 +202,13 @@ You can tell chromium to use open gl, add --use-gl=egl to the desktop file:
 Exec=/usr/bin/chromium --use-gl=egl %U
 ```
 
+## Add LED support
+
+So far it just supports caps lock:
+```
+sudo apt-get install gemian-leds
+```
+
 ## Being able to build things that link to GLESv2
 
 Re-link the moved lib (the rm may not be needed)
