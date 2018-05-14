@@ -25,21 +25,23 @@ Enable and start the lxc networking component:
 > sudo systemctl enable lxc-net  
 > sudo systemctl start lxc-net
 
-Create a container for it:
-> sudo lxc-create --name neon -t download
+Create a container for it:  
+> sudo lxc-create --name neon -t download  
+
 Answers to its questions (for local pc testing, for on device will need neon support rumoured to be coming soon arm64):  
 ubuntu - xenial - amd64
 
-This will have made your container in:
-> /var/lib/lxc/neon/
-Some useful commands to check things are all good:
+This will have made your container in:  
+> /var/lib/lxc/neon/  
+
+Some useful commands to check things are all good:  
 > sudo lxc-ls  
 > sudo lxc-info --name neon  
 
-Start the container:
+Start the container:  
 > sudo lxc-start --name neon --logfile /home/[USER]/lxc_neon.log --logpriority DEBUG
 
-Enter the container:
+Enter the container:  
 > sudo lxc-attach --name neonvm
 
 Install some packages:
