@@ -84,6 +84,8 @@ If you want to use a desktop environment other than lxqt you need to fix or disa
 
 Once you've done the updates the sddm (the login screen) has in its top edge a dropdown so you can pick the keyboard layout. This will set the keyboard for the session. Settings from within lxqt may override this, best avoided.
 
+We are still adding to the list of fn+[picture] buttons configured by default, to get the latest you need to remove your .config/lxqt/globalkeyshortcuts.conf (logout+login) to get it to auto-repopulate with the new combinations. There is definitely something odd in the handling of this file in terms of keeping user customisations. Well tested patches welcome.
+
 ## Adding a new user
 
 If you want to make new users you should first edit some config files to set the default's to ranges that avoid ID's used by android.
