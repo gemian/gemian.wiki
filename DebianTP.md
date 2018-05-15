@@ -82,6 +82,8 @@ After an apt-get update you'll have the keymaps available. We've mapped most of 
 
 If you want to use a desktop environment other than lxqt you need to fix or disable the shortcuts configured in your choice of desktop. Gemian team are focusing on one slice of usable Debian not supporting every option.
 
+Once you've done the updates the sddm (the login screen) has in its top edge a dropdown so you can pick the keyboard layout. This will set the keyboard for the session. Settings from within lxqt may override this, best avoided.
+
 ## Adding a new user
 
 If you want to make new users you should first edit some config files to set the default's to ranges that avoid ID's used by android.
