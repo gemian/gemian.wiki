@@ -158,7 +158,7 @@ sudo dpkg-reconfigure tzdata
 
 ## Some basic utilities you might have expected to be installed
 ```
-sudo apt-get install iputils-ping systemd-sysv lximage-qt iproute2 dnsutils
+sudo apt-get install iputils-ping systemd-sysv lximage-qt iproute2 dnsutils gucharmap
 ```
 
 ## Sleep on close
