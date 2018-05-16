@@ -86,6 +86,10 @@ Once you've done the updates the sddm (the login screen) has in its top edge a d
 
 We are still adding to the list of fn+[picture] buttons configured by default, to get the latest you need to remove your .config/lxqt/globalkeyshortcuts.conf (logout+login) to get it to auto-repopulate with the new combinations. There is definitely something odd in the handling of this file in terms of keeping user customisations. Well tested patches welcome.
 
+## Set Brightness
+
+This can now be set from the keyboard shortcuts, you just need to update/dist-upgrade and reset the shortcuts as above.
+
 ## Adding a new user
 
 If you want to make new users you should first edit some config files to set the default's to ranges that avoid ID's used by android.
@@ -174,23 +178,6 @@ center -> session settings -> autostart -> add):
 So that it will get installed as your session screensaver. As a bonus the external silver button now tells you the time without having to open the device first.
 
 Note: You really do need repowerd and gemian-lock working together for sleep to work at all, also WiFi being on is known to reduce sleep efficiency significantly more than it does on Android. This needs setting for the logged in user and means that sleep only works after you've logged in. 
-
-## Set Brightness
-
-Set normal brightness to something less bright (or more if out in the sunshine).
-```
-sudo apt-get install repowerd-tools
-```
-
-Follow the on-screen instructions:
-```
-sudo repowerd-brightness-tool
-```
-I picked '5' and then 'n' for a set normal to 50% brightness and switch to that.
-
-Note this is using a debugging tool, ultimately we should be setting this from the fn+B/fn+N keys (or other keys on other layouts if appropriate).
-
-Note2: There appears to be a bug with applying the normal brightness on boot.
 
 ## Speed up chromium
 
