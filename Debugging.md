@@ -26,3 +26,17 @@ busctl introspect org.freedesktop.login1 /org/freedesktop/login1/session/self
 
 sudo dbus-send --system --dest=net.connman --type=method_call --print-reply / net.connman.Manager.GetProperties
 ```
+
+### Kernel debugging
+
+The initramfs will be available to telnet over usb if the kernel fails to boot (sailfish boat loader feature).
+
+The rndis device might auto dhcp if your attached to a linux box running network manager, if not you can setup the usb network with with:
+```
+sudo ip addr add 192.168.2.10/24 dev usb0; sudo ip link set usb0 up
+```
+Then telnet in:
+```
+telnet 192.168.2.15 23
+```
+To see what went wrong.
