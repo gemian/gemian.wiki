@@ -1,3 +1,50 @@
 ## Useful info for users of Debian Technical Preview 2
 
 This is basically just TP1 + all the updates.
+
+There are still some things you you need to do and some you might like to do:
+
+## More disk space
+
+The updated image has minimal head room so the first thing to do is to on-line resize your root file system to make use of the space:
+```
+df -h
+```
+Gives for example:
+```
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/mmcblk0p29  4.4G  4.1G   97M  98% /
+```
+Do the resize:
+```
+$ sudo resize2fs -p /dev/mmcblk0p29
+```
+Then check the free space again:
+```
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/mmcblk0p29   45G  4.1G   39G  10% /
+```
+
+## Pick a more local mirror and update all the packages
+
+The image comes set as a generic http.debian.net in /etc/apt/sources.list.d/multistrap-debian.list you might get faster downloads with a more local mirror.
+
+## Set your timezone
+```
+sudo dpkg-reconfigure tzdata
+```
+##
+
+You might want to set local ntp servers: [local sources](http://www.pool.ntp.org/zone/@)
+```
+/etc/ntp.conf
+```
+
+## Locales
+
+You probably want to pick a language_location specific UTF8 locale:
+```
+sudo dpkg-reconfigure locales
+```
+eg for the UK - en_GB.UTF-8.
+
