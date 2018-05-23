@@ -2,7 +2,7 @@
 
 This is basically just TP1 + all the updates.
 
-There are still some things you you need to do and some you might like to do:
+There are still some things you need to do and some you might like to do:
 
 ## First login
 
