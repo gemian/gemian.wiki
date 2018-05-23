@@ -4,9 +4,15 @@ This is basically just TP1 + all the updates.
 
 There are still some things you you need to do and some you might like to do:
 
+## First login
+
+You should select your keyboard layout from the login screen, you only need to do this once after that it is remembered though wont show correctly until you type the first letter of your password.
+
+The default user is gemini, and the password gemini.
+
 ## More disk space
 
-The updated image has minimal head room so the first thing to do is to on-line resize your root file system to make use of the space:
+The image has minimal head room so the first thing to do is to on-line resize your root file system to make full use of the space on the partition:
 ```
 df -h
 ```
