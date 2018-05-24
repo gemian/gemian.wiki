@@ -12,7 +12,7 @@ At the same level of the "kernel-3.18" directory:
 Download a prebuilt gcc:
 
 ```bash
-$ git clone https://android.googlesource.com/platform/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9 -b nougat-release -depth 1
+$ git clone https://android.googlesource.com/platform/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9 -b nougat-release --depth 1
 ```
 
 Create KERNEL_OUT dir:
