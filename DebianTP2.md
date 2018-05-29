@@ -75,7 +75,7 @@ Test to see if it works better for you a short term test:
 xkbset sticky -twokey -latchlock
 ```
 
-Make it permanent, by adding the following to ~/.xsessionrc (logout/in):
+Make it permanent, by adding the following to ~/.xsessionrc (then logout/in):
 ```
 # setting the expiry of the settings
 xkbset exp -sticky -twokey -latchlock
