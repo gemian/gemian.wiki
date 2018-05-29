@@ -61,3 +61,25 @@ The volume buttons change the lxqt volume indicator, if they don't work you migh
 ## Sleep on close
 
 We have auto-configured xss-lock gemian-lock to fire off on device close, however this conflicts with the lxqt power management 'enable lid watcher' and will cause a crash and log your user out. If you find that your back at the sddm login screen after closing the device check to turn off the lid watcher.
+
+## Sticky keys
+
+If your not a touch typist you might like sticky keys so that you don't have to twist your fingers in funny positions to select modified functions.
+
+```
+sudo apt-get install xkbset
+```
+
+Test to see if it works better for you a short term test:
+```
+xkbset sticky -twokey -latchlock
+```
+
+Make it permanent, by adding the following to ~/.xsessionrc (logout/in):
+```
+# setting the expiry of the settings
+xkbset exp -sticky -twokey -latchlock
+
+# stickykey settings
+xkbset sticky -twokey -latchlock
+```
