@@ -11,8 +11,4 @@ Then import it into Gemini:
 
 > syncevolution backend=evolution-calendar --import calendar.vcs
 
-NOTE: Assumption that we will use evolution-data-server as the contacts/calendar store on the device (this will be independent of the UI), you may also need to apt-get install syncevolution before the import command will work. You can verify the import by using the evolution application.
-
-# Text Messages
-
-Need to decide upon backend for this. UT uses its own sqlite database, what do other Sailfish/Tizen use?
+NOTE: You may also need to apt-get install syncevolution before the import command will work. You can verify the import by using the evolution application. There are also keyboard friendly UI's [Contacts](https://gemian.thinkglobally.org/#Contacts) and [Calendar](https://gemian.thinkglobally.org/#Calendar).
