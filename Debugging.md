@@ -29,7 +29,7 @@ sudo dbus-send --system --dest=net.connman --type=method_call --print-reply / ne
 
 ### Kernel debugging
 
-## Stuck kernel
+#### Stuck kernel
 
 The initramfs will be available to telnet over usb if the kernel fails to boot (sailfish boat loader feature).
 
@@ -43,6 +43,6 @@ telnet 192.168.2.15 23
 ```
 To see what went wrong.
 
-## Rebooting kernel
+#### Rebooting kernel
 
 Check the /proc/last_kmsg
