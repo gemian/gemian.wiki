@@ -35,7 +35,11 @@ $ make O=../KERNEL_OUT -C kernel-3.18 ARCH=arm64  CROSS_COMPILE=../aarch64-linux
 
 ## Compiling the kernel directly on your Gemini PDA (arm64)
 
-If you want to build the kernel on your Gemini, you will need to install the build dependencies. I will update this wiki entry when I do a fresh re-build.
+If you want to build the kernel on your Gemini, you will need to install the build dependencies. I will update this wiki entry when I do a fresh re-build. It definitely required the following:
+
+```bash
+$sudo apt-get install gcc libncurses bc
+```
 
 You will need to disable a bunch of compiler warnings about indentations etc. the simple way is just to disable all warnings by editing the kernel Makefile 
 
