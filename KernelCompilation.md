@@ -66,3 +66,14 @@ Finally, use mkbootimg to combine kernel and ramdisk into boot.img-format file:
 ```
 
 Resulting linux_boot.img can be flashed onto device using FlashTool or any other method.
+
+
+### Updating to an experimental kernel
+
+If you want to just try a one off version of a new kernel and you don't know if its going to work or not its best to pop it over the recovery partition, then boot holding the escape key (or whatever your boot loader normally gives you a dead android for)
+
+```
+sudo dd if=my-custom-linux-boot.img of=/dev/disk/by-partlabel/recovery
+```
+
+Note: This is only useful for 'smoke' testing a new kernel, the lk bootloader doesn't init the modem for recovery. Ideally we'd have another boot partition available as per [Bootloader](Bootloader) for experimenting or another OS. If it fails then you want to boot back to (~ recovery ~|~ a known good kernel ~) and check /proc/last_kmsg for any useful info.
