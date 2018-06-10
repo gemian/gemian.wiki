@@ -12,6 +12,8 @@ There are already some Linux trees:
 # Ressources
   * https://en.wikichip.org/wiki/mediatek/helio/mt6797x
   * http://www.awinic.com.cn/download.php?id=upload/1525315520_.pdf (AW9120.pdf - LED controller)
+  * http://mtk.bcnfs.org - effort for mainlining MTK stuff
+    * https://git.kernel.org/pub/scm/linux/kernel/git/matthias.bgg/linux.git/ - git repo thereof
 
 # Status of mainlining X27
   * Core:
