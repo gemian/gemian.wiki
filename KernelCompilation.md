@@ -1,24 +1,24 @@
 Building Gemian kernel for Gemini PDA is currently done outside of Debian packaging system. Here are the instructions to compile it (loosely based on https://github.com/bq/aquaris-M10-FHD).
 
-## Compiling the kernel
+## Compiling the kernel common steps
 First, you should clone the kernel repository:
 
 ```bash
 $ git clone https://github.com/gemian/gemini-linux-kernel-3.18 kernel-3.18
 ```
+Create KERNEL_OUT dir:
 
+```bash
+$ mkdir KERNEL_OUT   
+```
+
+## Cross-compiling the kernel (on an x86 machine)
 At the same level of the "kernel-3.18" directory:
 
 Download a prebuilt gcc:
 
 ```bash
 $ git clone https://android.googlesource.com/platform/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9 -b nougat-release --depth 1
-```
-
-Create KERNEL_OUT dir:
-
-```bash
-$ mkdir KERNEL_OUT   
 ```
 
 Your directory tree should look like this:
@@ -32,6 +32,47 @@ Create kernel config based on _aeon6797_6m_n_halium_defconfig_, then, finally, b
 $ make O=../KERNEL_OUT -C kernel-3.18 ARCH=arm64 aeon6797_6m_n_halium_defconfig
 $ make O=../KERNEL_OUT -C kernel-3.18 ARCH=arm64  CROSS_COMPILE=../aarch64-linux-android-4.9/bin/aarch64-linux-android- -j8
 ```
+
+## Compiling the kernel directly on your Gemini PDA (arm64)
+
+If you want to build the kernel on your Gemini, you will need to install the build dependencies. I will update this wiki entry when I do a fresh re-build.
+
+You will need to disable a bunch of compiler warnings about indentations etc. the simple way is just to disable all warnings by editing the kernel Makefile 
+
+```bash
+$ vi ./kernel-3.18/Makefile 
+```
+
+and adding '-Wall' to the KBUILD_CFLAGS so it looks like
+
+```
+KBUILD_CFLAGS   := -w -Wall -Wundef -Wstrict-prototypes -Wno-trigraphs 
+                   -fno-strict-aliasing -fno-common 
+                   -Werror-implicit-function-declaration 
+                   -Wno-format-security 
+                   -std=gnu89
+``` 
+You can get the current kernel configuration from your running kernel using the following commands
+
+```bash
+$ cat /proc/config.gz | gunzip > running.config 
+```
+
+You should copy that to your KERNEL_OUT folder to make that the current config for the build
+
+```bash
+$ cp running.config KERNEL_OUT/.config 
+```
+
+And then customize from there with Make option 'menuconfig' before making the kernel
+
+```bash
+$ make O=../KERNEL_OUT -C kernel-3.18 menuconfig -j8
+$ make O=../KERNEL_OUT -C kernel-3.18 -j8
+```
+
+If you are doing this from a kernel that was originally cross-compiled you will need to go into 'General Setup->Cross-compiler tool prefix' and delete the string 'aarch64-linux-android-4.9/bin/aarch64-linux-android-'. Suggest that is the only change you make initially as this should build and help you confirm you have all the build dependencies. Errors thrown will help you identify which libs/dependencies you need to install.
+
 
 ## Creating bootable image
 Gemini PDA bootloader requires kernel to be in Android Boot Image format, which includes kernel itself, ramdisk and parameters/cmdline in single file which is then flashed onto boot/linux_boot partition.
