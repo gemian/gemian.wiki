@@ -16,3 +16,15 @@ File names are roughly Debian_AndroidUserData sizes:
 * [Gemini_Debian_TP_40_15_Scatter](http://gemian.thinkglobally.org/Gemini_Debian_TP_40_15_Scatter.txt)
 * [Gemini_Debian_TP_45_10_Scatter](http://gemian.thinkglobally.org/Gemini_Debian_TP_45_10_Scatter.txt) - Small Android
 * [Gemini_Debian_TP_50_05_Scatter](http://gemian.thinkglobally.org/Gemini_Debian_TP_50_05_Scatter.txt) - Tiny Android
+
+
+## Other useful tools
+
+Wwr_MTK - useful for backing up and analyzing your ROM. You can use this tool and tutorial to dump your ROM and back up your Linux image once you get it the way you want it.
+
+```
+Wwr_MTK is a tool used for splitting ROM dumps made using SP flash tool and also to generate scatter file. It is an easily be referred to as an alternative tool to MTK droid tool for newer MTK chipsets.
+```
+
+* [Downloads](https://forum.hovatek.com/thread-21969.html) Wwr_MTK Tools versions
+* [Tutorial](https://forum.hovatek.com/thread-21970.html) How to backup a Mediatek Android Phone's Firmware using Wwr_MTK and SP flash tool
