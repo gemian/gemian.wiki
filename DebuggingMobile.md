@@ -30,6 +30,11 @@ Run phonesim in one tab:
 ofono-phonesim -p 12345 -gui /usr/share/phonesim/default.xml
 ```
 
+Stop system ofono:
+```
+sudo systemctl stop ofono
+```
+
 Run ofono in debug mode:
 ```
 sudo OFONO_AT_DEBUG=1 ofonod -n -d
