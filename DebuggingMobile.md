@@ -39,3 +39,9 @@ Run ofono in debug mode:
 ```
 sudo OFONO_AT_DEBUG=1 ofonod -n -d
 ```
+
+Enable and online:
+```
+ofono/test/enable-modem
+ofono/test/online-modem
+```
