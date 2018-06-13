@@ -16,7 +16,7 @@ There are already some Linux trees:
     * https://git.kernel.org/pub/scm/linux/kernel/git/matthias.bgg/linux.git/ - git repo thereof
 
 # Status of mainlining X27
-  * Core:
+  * Core: 4.17: starts until reaching userspace! - https://bpaste.net/show/9867fac6f59b
   * Watchdog:
   * GPIO: 
   * UART:
@@ -25,7 +25,7 @@ There are already some Linux trees:
   * USB:
   * Storage:
   * Display:
-  * GPU:
+  * GPU: https://rosenzweig.io/blog/ is a project for getting drivers for the Mali GPU.
   * Video:
   * WLAN:
   * Bluetooth:
