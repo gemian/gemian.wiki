@@ -46,3 +46,6 @@ To see what went wrong.
 #### Rebooting kernel
 
 Check the /proc/last_kmsg
+
+### Uart for Debuggung
+https://www.oesf.org/forum/index.php?showtopic=35013 has some pictures from the uart. Attention: 1.8V!
