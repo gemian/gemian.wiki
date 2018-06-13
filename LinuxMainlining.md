@@ -19,7 +19,7 @@ There are already some Linux trees:
   * Core: 4.17: starts until reaching userspace! - https://bpaste.net/show/9867fac6f59b
   * Watchdog:
   * GPIO: 
-  * UART:
+  * UART: works - see link to output above.
   * RTC:
   * Power:
   * USB:
