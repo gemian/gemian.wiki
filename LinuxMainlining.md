@@ -9,7 +9,7 @@ There are already some Linux trees:
   * https://github.com/gemian/gemini-linux-kernel-3.18
   * https://github.com/mdgem/kernel-3.18-geminipda - LED driver
 
-# Ressources
+# Resources
   * https://en.wikichip.org/wiki/mediatek/helio/mt6797x
   * http://www.awinic.com.cn/download.php?id=upload/1525315520_.pdf (AW9120.pdf - LED controller)
   * http://mtk.bcnfs.org - effort for mainlining MTK stuff
