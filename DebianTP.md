@@ -51,7 +51,10 @@ Filesystem       Size  Used Avail Use% Mounted on
 
 I found that it was set to ftp.ru.debian.org in /etc/apt/sources.list.d/multistrap-debian.list so switched to my more local 'uk', it would make sense to pick a local debian mirror.
 
+You should also enable security updates, they're missing from the current images.
+
 ```
+sudo echo "deb http://security.debian.org/ stretch/updates main contrib non-free" >>/etc/apt/sources.list
 sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get dist-upgrade
