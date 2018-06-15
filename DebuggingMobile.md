@@ -35,6 +35,8 @@ Stop system ofono:
 sudo systemctl stop ofono
 ```
 
+Note: this works with the upstream ofono not the gemian branch.
+
 Run ofono in debug mode:
 ```
 sudo OFONO_AT_DEBUG=1 ofonod -n -d
