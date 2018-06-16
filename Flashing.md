@@ -17,6 +17,16 @@ File names are roughly Debian_AndroidUserData sizes:
 * [Gemini_Debian_TP_45_10_Scatter](http://gemian.thinkglobally.org/Gemini_Debian_TP_45_10_Scatter.txt) - Small Android
 * [Gemini_Debian_TP_50_05_Scatter](http://gemian.thinkglobally.org/Gemini_Debian_TP_50_05_Scatter.txt) - Tiny Android
 
+## Firmware backup
+
+To take a full backup that can then be flashed with the FlashTool:
+
+* Before doing anything else, backup your NVRAM using the official method just in case this goes horribly wrong
+* Get latest SP Flash Tool: https://forum.hovatek.com/thread-13970.html
+* Select the scatter file from any Gemini firmware release
+* Go to Readback, and read back 0 to 0x40000 of EMMC_BOOT_1 to ROM_0 and 0 to 0xE8F800000 of EMMC_USER to ROM_1. This process takes approx an hour. Note these values are from a Wifi-only Gemini and may differ - for ROM_0 see your scatter file and for ROM_1 follow https://forum.hovatek.com/thread-22701.html
+* Get WwR_MTK: https://forum.hovatek.com/thread-21969.html
+* Continue from step 19 of https://forum.hovatek.com/thread-21970.html
 
 ## Other useful tools
 
