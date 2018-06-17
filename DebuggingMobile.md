@@ -54,7 +54,7 @@ cd /usr/share/ofono/scripts
 ./activate-context 2
 
 # setup networking
-./process-context-settings
+sudo ./process-context-settings
 ```
 
 It is also possible to use connmanctl for some of the above, and ultimately the cmst UI.
