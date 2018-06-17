@@ -11,8 +11,8 @@ apt-get install dialer-app messaging-app
 
 Add radio user & group:
 ```
-groupadd -g 1001 radio
-useradd -u 1001 -g 1001 -s /usr/sbin/nologin radio
+sudo groupadd -g 1001 radio
+sudo useradd -u 1001 -g 1001 -s /usr/sbin/nologin radio
 ```
 
 Then enable ofono:
