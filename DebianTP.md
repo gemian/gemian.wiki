@@ -65,10 +65,8 @@ I found that it was set to ftp.ru.debian.org in /etc/apt/sources.list.d/multistr
 You should also enable security updates, they're missing from the current images.
 
 ```
-sudo echo "deb http://security.debian.org/ stretch/updates main contrib non-free" >>/etc/apt/sources.list.d/multistrap-debian.list
-sudo apt-get update
-sudo apt-get upgrade
-sudo apt-get dist-upgrade
+sudo sh -c 'echo "deb http://security.debian.org/ stretch/updates main contrib non-free" >>/etc/apt/sources.list.d/multistrap-debian.list'
+sudo sh -c 'apt-get update && apt-get upgrade && apt-get dist-upgrade'
 ```
 
 ## Audio
@@ -86,7 +84,7 @@ To get the volume control to work you need to attach a mouse and right click on 
 Locales are not installed so needs installing:
 ```
 sudo apt-get install locales
-dpkg-reconfigure locales
+sudo dpkg-reconfigure locales
 ```
 You'll want to pick your language choice.UTF8 rather than the other options, eg en_GB.UTF-8.
 
