@@ -14,8 +14,14 @@ The keyboard mapping is not yet setup correctly so you may want to connect to yo
 
 You can also connect over the USB cable 
 ```
-ssh gemini@10.15.19.82
+ssh -Y gemini@10.15.19.82
 ```
+
+Optionally, for a more useful shell switch to bash
+```
+exec bash -l
+```
+
 You will still need to provide a connection to the internet back out of the device, this can be done by USB, but I just connected to wifi with connman. [someone can update this later with instructions on how to do that]
 
 ## Set a shell so that the device is usable
