@@ -9,6 +9,12 @@ You can:
 apt-get install dialer-app messaging-app
 ```
 
+Add radio user & group:
+```
+groupadd -g 1001 radio
+useradd -u 1001 -g 1001 -s /usr/sbin/nologin radio
+```
+
 Then enable ofono:
 ```
 sudo systemctl enable ofono
@@ -38,14 +44,12 @@ After doing the above to get ofono active, you can then use cmst to pick 4G conn
 You then need to install ofono-scripts and do some custom tweaks depending on how much auto-configured for your network:
 ```
 cd /usr/share/ofono/scripts
-# there are bugs still to be squashed for gsm so pick lte (if you followed the above instruction then you already did this within the cmst UI)
-./set-tech-preference /ril_0 lte
 
 # List current contexts and check for an internet one
 ./list-contexts
 # Set up an internet APN if it is missing
 ./create-internet-context APN username password
-# for giffgaff: ./create-internet context giffgaff.com giffgaff password
+# with UK giffgaff the APN was automatically created
 
 # Get the number for the new context
 ./list-contexts
