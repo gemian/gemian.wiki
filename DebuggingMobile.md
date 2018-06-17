@@ -31,7 +31,7 @@ This should then enable the dialer to get your local network. You have a reasona
 
 TODO: Various UI niggles, monitor for incoming calls, launch the dialer-app, answer on external button, allow reading of SMS messages (currently summary only is visible), allow sending of SMS messages add mobile data options to connman UI.
 
-## Mobile-Data
+#### Mobile-Data
 
 After doing the above to get ofono active, you can then use cmst to pick 4G connection type (lte) and enable mobile data.
 
