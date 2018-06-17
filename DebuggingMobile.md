@@ -2,9 +2,7 @@
 
 ### on Device
 
-Note: this requires having 'Connman UI Setup' / 'Connman System Tray' / cmst running at the time for it to work.
-
-You can:
+You can install the UI's which also pulls in the dependencies:
 ```
 apt-get install dialer-app messaging-app
 ```
