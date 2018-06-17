@@ -12,17 +12,22 @@ I selected, lxqt - kwin.
 
 The keyboard mapping is not yet setup correctly so you may want to connect to your local wifi and then ssh into the device to be able to type useful things like / or - as used in apt-get etc. I found that the 'Connman UI Setup' wifi password box had the ok/save button off the bottom of the screen. You can move oversized windows around by holding alt and dragging them. Once connected you can check the details tab for your local ip and ssh in from any other device on the network.
 
-You can also connect over the USB cable 
+You can also connect over the USB cable: 
 ```
 ssh -Y gemini@10.15.19.82
 ```
+* The "-Y" option allows X11 apps to tunnel to the local desktop over the ssh session. (Useful later.)
 
-Optionally, for a more useful shell switch to bash
+Optionally, for a more useful shell switch to bash:
 ```
 exec bash -l
 ```
 
-You will still need to provide a connection to the internet back out of the device, this can be done by USB, but I just connected to wifi with connman. [someone can update this later with instructions on how to do that]
+You will still need to provide a connection to the internet back out of the device, this can be done by USB, but I just connected to wifi with connman. This is where the X11 tunneling over ssh comes into play:
+```
+cmst
+```
+
 
 ## Set a shell so that the device is usable
 
