@@ -54,8 +54,13 @@ cd /usr/share/ofono/scripts
 ./activate-context 2
 
 # setup networking
-sudo ./process-context-settings
+connmanctl services
+
+# connect to cellular connection
+connmanctl connect ...
+
 ```
+
 
 It is also possible to use connmanctl for some of the above, and ultimately the cmst UI.
 
