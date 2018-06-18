@@ -19,7 +19,7 @@ sudo systemctl enable ofono
 sudo systemctl start ofono
 ```
 
-For some reason it takes a restart:
+It may take a restart, check if cellular appears in cmst or not:
 ```
 sudo systemctl restart ofono
 ```
