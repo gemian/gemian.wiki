@@ -33,11 +33,11 @@ Now the updated cmst (Connman UI) has a 'Mobile' tab, after restarting ofono you
 
 This should then enable the dialer to get your local network. You have a reasonable chance of making use of dialer & messaging apps to the degree that they are working. Unless your up for helping to fix them then there is little point trying this, they are known to be incomplete.
 
-TODO: Various UI niggles, monitor for incoming calls, launch the dialer-app, answer on external button, allow reading of SMS messages (currently summary only is visible), allow sending of SMS messages add mobile data options to connman UI.
+TODO: Various UI niggles, monitor for incoming calls, launch the dialer-app, answer on external button, allow reading of SMS messages (currently summary only is visible).
 
 #### Mobile-Data
 
-After doing the above to get ofono active, you can then use cmst to pick 4G connection type (lte) and enable mobile data.
+After doing the above to get ofono active, you can then use cmst to view cellular status.
 
 You then need to install ofono-scripts and do some custom tweaks depending on how much auto-configured for your network:
 ```
@@ -45,14 +45,13 @@ cd /usr/share/ofono/scripts
 
 # List current contexts and check for an internet one
 ./list-contexts
-# Set up an internet APN if it is missing
+# Set up an internet APN if it is missing, with giffgaff (UK) the APN was automatically created
 ./create-internet-context APN username password
-# with UK giffgaff the APN was automatically created
 
 # Get the number for the new context
 ./list-contexts
 
-# If /ril_0/context2 
+# If your internet context was /ril_0/context2 
 ./activate-context 2
 
 # setup networking
@@ -63,8 +62,6 @@ connmanctl connect ...
 
 ```
 
-
-It is also possible to use connmanctl for some of the above, and ultimately the cmst UI.
 
 ### on Desktop
 
