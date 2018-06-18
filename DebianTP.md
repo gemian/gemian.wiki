@@ -244,7 +244,7 @@ Note: this requires having 'Connman UI Setup' / 'Connman System Tray' / cmst run
 
 You can:
 ```
-apt-get install dialer-app messaging-app
+apt-get install dialer-app messaging-app ofono-scripts
 ```
 
 Then enable ofono:
@@ -269,7 +269,7 @@ TODO: Various UI niggles, monitor for incoming calls, launch the dialer-app, ans
 
 ## Mobile-Data
 
-After doing the above to get ofono active, you can install ofono-scripts then:
+After doing the above to get ofono active:
 ```
 cd /usr/share/ofono/scripts
 ./enable-modem
