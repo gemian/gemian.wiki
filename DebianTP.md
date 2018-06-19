@@ -138,7 +138,9 @@ cp /home/gemini/.config/kwinrc ~/.config/
 
 ## Update the kernel
 
-NOTE[HAZARD WARNING]: If you've used the [Gemini Partition Tool](http://support.planetcom.co.uk/download/partitionTool.html) to swap your primary boot to linux then its its no longer possible to update your kernel in this way. You'll have to go back to the flashing tool.
+**IMPORTANT NOTE**: Without updated kernel (2018-03-26-H4 or newer) the sleep on lid close does not work !!!
+
+NOTE[HAZARD WARNING]: If you've used the [Gemini Partition Tool](http://support.planetcom.co.uk/download/partitionTool.html) to swap your primary boot to linux then its its no longer possible to update your kernel in this way. You'll have to go back to the flashing tool. **If your primary boot is Android, you can safely upgrade the kernel from the Gemini itself.**
 
 Gemian now includes a branch of xkb with some initial keyboard maps, these need a newer kernel, this can be done on device without going back to the flashing system:
 ```
