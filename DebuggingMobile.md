@@ -35,6 +35,18 @@ This should then enable the dialer to get your local network. You have a reasona
 
 TODO: Various UI niggles, monitor for incoming calls, launch the dialer-app, answer on external button, allow reading of SMS messages (currently summary only is visible).
 
+#### Suggested cmst settings
+
+Interface:  
+* Use Start Options  
+* Retain State
+
+Program Control:  
+* Enable Autostart
+
+Start Options:  
+* Start Minimized  
+
 #### Mobile-Data
 
 After doing the above to get ofono active, you can then use cmst to view cellular status.
