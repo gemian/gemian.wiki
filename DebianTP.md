@@ -65,7 +65,7 @@ I found that it was set to ftp.ru.debian.org in /etc/apt/sources.list.d/multistr
 You should also enable security updates, they're missing from the current images.
 
 ```
-sudo sh -c 'echo "deb http://security.debian.org/ stretch/updates main contrib non-free" >>/etc/apt/sources.list.d/multistrap-debian.list'
+sudo sh -c 'echo "deb [arch=arm64] http://security.debian.org/debian-security/ stretch/updates main contrib non-free" >>/etc/apt/sources.list.d/multistrap-debian.list'
 sudo sh -c 'apt-get update && apt-get upgrade && apt-get dist-upgrade'
 ```
 
