@@ -1,7 +1,7 @@
 # Kernel noise
 
-The kernel is very noisy so here are some of the things that might be worth woring about
+The kernel is very noisy so here are some of the things that might be worth worrying about
 
-* ofonod[*]: Requested file structure differes from SIM: 6fb7  
+* ofonod[*]: Requested file structure differs from SIM: 6fb7  
 See: https://bugs.launchpad.net/ubuntu/+source/ofono/+bug/1255723/comments/1
 
