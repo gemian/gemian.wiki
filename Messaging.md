@@ -4,7 +4,7 @@ We have done a quick port of the messaging-app from Ubuntu-Touch, source: [messa
 
 ## Other messaging clients
 
-[Telegram](TelegramFromContainer) - Some folk on Android use this as their primary SMS sending application, so it sends an SMS if the user isn't on Telegram, it has a QT based desktop app available (in debian backports), keyboard navigation is actually quite bad so that needs work too. https://github.com/telegramdesktop/tdesktop
+[Telegram](TelegramFromContainer) - Some folk on Android use this as their primary SMS sending application, so it sends an SMS if the user isn't on Telegram, it has a QT based desktop app available (in debian backports). https://github.com/telegramdesktop/tdesktop
 
 Matrix - seems to be the new IRC, also has planetgemini:matrix.org as a chatroom so we'll need a native client for that at some point.
 
