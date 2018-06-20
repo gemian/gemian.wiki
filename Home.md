@@ -8,7 +8,7 @@ This project is focused on improving the Linux user experience for all the avail
 
 The Gemini device is shipping without Linux, but with an installer to let us install it later. Currently only the Debian/Lineage images are publicly available, with Sailfish/UBPorts/PostMarketOS images circulating by private beta for those that are interested in trying them out.
 
-This project is focused on Debian 9 as we like the idea of having full desktop apps available when mouse and screen are available, but also having a set of nice small screen keyboard friendly apps when on the move.
+This project is focused on Debian 9 (stretch) and working towards also supporting Debian 10 (buster) as we like the idea of having full desktop apps available when mouse and screen are available, but also having a set of nice small screen keyboard friendly apps when on the move.
 
 ## Debian Technology Preview
 
