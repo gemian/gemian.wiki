@@ -83,3 +83,7 @@ xkbset exp -sticky -twokey -latchlock
 # stickykey settings
 xkbset sticky -twokey -latchlock
 ```
+
+## Mobile
+
+Experimental cellular support: DebuggingMobile
