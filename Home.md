@@ -33,8 +33,8 @@ The full list of applications in the works:
 * [Calendar](Calendar) - Fresh QML app using underlying QtPim API's and talking to EDS.
 * [Contacts](Contacts) - Fresh QML app using underlying QtPim API's and talking to EDS.
 * [Data](Data) - Fresh EFL app using sqlite as the data store.
-* [Phone](Phone) - Port of Ubuntu-Touch dialer-app (QML) (untested due to lack of hardware - unlikely to work until drivers are ported or Debian-Halium is created)
-* [Messaging](Messaging) - Port of Ubuntu-Touch messaging-app (QML) (untested due to lack of hardware - unlikely to work until drivers are ported or Debian-Halium is created)
+* [Phone](Phone) - Port of Ubuntu-Touch dialer-app (QML) (partially usable, still needs work on audio routing, and ability to notice incoming calls)
+* [Messaging](Messaging) - Port of Ubuntu-Touch messaging-app (QML) (now testable)
 
 QML is the basis of the MeeGo/Sailfish/UbuntuTouch projects.  
 EFL is the basis of the Tizen project.
