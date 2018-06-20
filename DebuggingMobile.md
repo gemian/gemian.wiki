@@ -35,7 +35,7 @@ Now the updated cmst (Connman UI) has a 'Mobile' tab, after restarting ofono you
 
 This should then enable the dialer to get your local network. You have a reasonable chance of making use of dialer & messaging apps to the degree that they are working. Unless your up for helping to fix them then there is little point trying this, they are known to be incomplete.
 
-TODO: Various UI niggles, monitor for incoming calls, launch the dialer-app, answer on external button.
+TODO: Various UI glitches, monitor for incoming calls, switch audio automatically between 'phone', 'speaker phone', 'headset', 'BT-headset', launch the dialer-app, answer on external button. Volunteers with unlimited call plans wanted to help figure out what the relevant DBus messages to post are for each of the desired audio states. i.e. make a call then experiment with pavucontrol-qt, and ofono-scripts set-*-volume or similar tools to get the audio working.
 
 #### Suggested cmst settings
 
