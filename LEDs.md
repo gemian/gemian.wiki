@@ -8,4 +8,6 @@ Longer term task - improve driver to expose full power of the controller, with c
 
 ## Debian LED service
 
-The plan is to create a DBUS service that lets multiple apps/system components signal the output to be shown.
+We have started a DBUS service that lets multiple apps/system components signal the output to be shown.
+
+https://github.com/gemian/gemian-leds
