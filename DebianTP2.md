@@ -86,4 +86,4 @@ xkbset sticky -twokey -latchlock
 
 ## Mobile
 
-Experimental cellular support: [DebuggingMobile](../DebuggingMobile)
+Experimental cellular support: [DebuggingMobile](DebuggingMobile)
