@@ -1,4 +1,6 @@
-## Debugging mobile
+## Debugging mobile/cellular connectivity
+
+This is still under development, though send/receive of SMS and Mobile Data can now be tested.
 
 ### on Device
 
@@ -33,7 +35,7 @@ Now the updated cmst (Connman UI) has a 'Mobile' tab, after restarting ofono you
 
 This should then enable the dialer to get your local network. You have a reasonable chance of making use of dialer & messaging apps to the degree that they are working. Unless your up for helping to fix them then there is little point trying this, they are known to be incomplete.
 
-TODO: Various UI niggles, monitor for incoming calls, launch the dialer-app, answer on external button, allow reading of SMS messages (currently summary only is visible).
+TODO: Various UI niggles, monitor for incoming calls, launch the dialer-app, answer on external button.
 
 #### Suggested cmst settings
 
@@ -51,7 +53,9 @@ Start Options:
 
 After doing the above to get ofono active, you can then use cmst to view cellular status.
 
-You then need to install ofono-scripts and do some custom tweaks depending on how much auto-configured for your network:
+At least for SIM's on the UK giffgaff network you can stop here as ofono+connman+cmst auto configure and allow UI based connections. Please update with info on other networks.
+
+If you find that things don't work by automatic, then you then need to install ofono-scripts and do some custom tweaks depending on how much auto-configured for your network:
 ```
 cd /usr/share/ofono/scripts
 
@@ -74,8 +78,11 @@ connmanctl connect ...
 
 ```
 
+Best of luck.
 
 ### on Desktop
+
+If you want to work on the UI's for these things it can help to install ofono-phonesim on the desktop.
 
 Check that phonesim is configured in ofono:
 /etc/ofono/phonesim.conf
