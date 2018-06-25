@@ -84,6 +84,17 @@ xkbset exp -sticky -twokey -latchlock
 xkbset sticky -twokey -latchlock
 ```
 
+## Backports
+
+The packages in stretch are sometimes a bit old, so it can be handy to add backports repositories, see [Debian Backports](https://backports.debian.org/Instructions/) for full instructions.
+
+For example to install telegram-desktop:
+```
+sudo sh -c 'echo "deb http://ftp.debian.org/debian stretch-backports main" >>/etc/apt/sources.list.d/multistrap-debian.list'
+sudo apt update
+sudo apt install telegram-desktop
+```
+
 ## Mobile
 
 Experimental cellular support: [DebuggingMobile](DebuggingMobile)
