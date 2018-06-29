@@ -24,4 +24,8 @@ Given that we have so many things that can be plugged into the USB port it seems
 
 ## Security updates
 
-It seems we forgot to include the security repo for debian stable, so thats an easy fix. Also there is a security pull request on the gemian kernel repo for someone to review. We also need to regenerate the host keys for each device.
+It seems we forgot to include the security repo for debian stable, so thats an easy fix. Also there is a security pull request on the gemian kernel repo for someone to review. We also need to regenerate the host keys for each device (as part of first boot tool?).
+
+## First boot
+
+A first boot setup tool might be nice to allow easy configuration of for example locales/timezones.
