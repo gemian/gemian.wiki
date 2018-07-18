@@ -1,4 +1,4 @@
-Official [Flashing Guide](http://support.planetcom.co.uk/index.php/Flashing_Guide) 
+Official [Android Flashing Guide](http://support.planetcom.co.uk/index.php/Android_Flashing_Guide) , [Linux Flashing Guide](http://support.planetcom.co.uk/index.php/Linux_Flashing_Guide) 
 
 The Official [PartitionTool](http://support.planetcom.co.uk/download/partitionTool.html) lets you choose any ratio you like, and select whether Linux or Android are the default boot options.
 
