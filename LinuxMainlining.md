@@ -8,6 +8,7 @@ There are already some Linux trees:
   * https://github.com/dguidipc/gemini-android-kernel-3.18 - from planet computers
   * https://github.com/gemian/gemini-linux-kernel-3.18
   * https://github.com/mdgem/kernel-3.18-geminipda - LED driver
+  * https://github.com/ali1234/linux-gemini - with possible history attached
 
 # Resources
   * https://en.wikichip.org/wiki/mediatek/helio/mt6797x
