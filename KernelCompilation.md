@@ -33,6 +33,17 @@ $ make O=../KERNEL_OUT -C kernel-3.18 ARCH=arm64 aeon6797_6m_n_halium_defconfig
 $ make O=../KERNEL_OUT -C kernel-3.18 ARCH=arm64  CROSS_COMPILE=../aarch64-linux-android-4.9/bin/aarch64-linux-android- -j8
 ```
 
+## Cross compiling with debian provided compiler
+
+You can simplify the above and use the debian provided compiler on stretch:
+
+```
+$ sudo apt-get install gcc-aarch64-linux-gnu
+$ cd kernel-3.18
+$ make O=../KERNEL_OUT ARCH=arm64 aeon6797_6m_n_halium_defconfig
+$ make O=../KERNEL_OUT ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu-
+```
+
 ## Compiling the kernel directly on your Gemini PDA (arm64)
 
 If you want to build the kernel on your Gemini, you will need to install the build dependencies. I will update this wiki entry when I do a fresh re-build. It definitely required the following:
