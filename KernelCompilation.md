@@ -90,7 +90,7 @@ If you are doing this from a kernel that was originally cross-compiled you will 
 
 
 ## Creating bootable image
-Gemini PDA bootloader requires kernel to be in Android Boot Image format, which includes kernel itself, ramdisk and parameters/cmdline in single file which is then flashed onto boot/linux_boot partition.
+Gemini PDA bootloader requires kernel to be in Android Boot Image format, which includes kernel itself, ramdisk and parameters/cmdline in single file which is then flashed onto boot/boot2/boot3 partition.
 
 mkbootimg comes from Android Open Source Project, but no Makefile is provided to build it on Linux, so use forked version:
 
