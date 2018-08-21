@@ -84,7 +84,7 @@ xkbset exp -sticky -twokey -latchlock
 xkbset sticky -twokey -latchlock
 ```
 
-### apt based kernels
+### Update your kernel
 
 We've started work on adding kernel updates via apt. So you can now:
 ```
