@@ -84,6 +84,19 @@ xkbset exp -sticky -twokey -latchlock
 xkbset sticky -twokey -latchlock
 ```
 
+### apt based kernels
+
+We've started work on adding kernel updates via apt. So you can now:
+```
+sudo apt install gemini-kernel-image-3.18
+```
+
+Currently there is no way of knowing which kernel was used to boot the current boot so you have to manually install the kernel to the relevant partition (boot/boot2/boot3).
+
+```
+sudo dd if=/usr/share/kernel/linux-boot.img of=/dev/disk/by-partlabel/boot*
+```
+
 ## Backports
 
 The packages in stretch are sometimes a bit old, so it can be handy to add backports repositories, see [Debian Backports](https://backports.debian.org/Instructions/) for full instructions.
