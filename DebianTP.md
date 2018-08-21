@@ -149,7 +149,7 @@ NOTE[HAZARD WARNING]: If you've used the [Gemini Partition Tool](http://support.
 Gemian now includes a branch of xkb with some initial keyboard maps, these need a newer kernel, this can be done on device without going back to the flashing system:
 ```
 wget https://gemian.thinkglobally.org/linux-boot-2018-03-26-H4.img
-sudo dd if=linux-boot-2018-03-26-H4.img of=/dev/disk/by-partlabel/linux_boot
+sudo dd if=linux-boot-2018-03-26-H4.img of=/dev/disk/by-partlabel/boot*
 ```
 You can check your kernel version with a:
 ```
@@ -160,6 +160,19 @@ After the update it should show:
 Linux localhost 3.18.41+ #4 SMP PREEMPT Wed Mar 26 22:43:05 MSK 2018 aarch64 GNU/Linux
 ```
 Probably best to check your version before updating it, the date stamp is the most reliable way of knowing what is newer, the build numbers randomly reset.
+
+### apt based kernels
+
+We've started work on adding kernel updates via apt. So instead of the above you can now:
+```
+sudo apt install gemini-kernel-image-3.18
+```
+
+Currently there is no way of knowing which kernel was used to boot the current boot so you have to manually install the kernel to the relevant partition (boot/boot2/boot3).
+
+```
+sudo dd if=/usr/share/kernel/linux-boot.img of=/dev/disk/by-partlabel/boot*
+```
 
 ### Updating to an experimental kernel
 
