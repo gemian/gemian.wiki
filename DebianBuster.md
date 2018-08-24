@@ -33,3 +33,4 @@ Moving the .git folders from checked out gemian repositories into the relevant f
 
 Check that back in and kick off a jenkins build.
 
+After updating to a new version you'll probably need to rebuild a few other things too: qtpim, ubuntu-ui-toolkit.
