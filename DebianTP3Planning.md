@@ -16,7 +16,7 @@ Prioritising BT headset/audio jack headset then, open/closed state of device to 
 3. Repowerd - needs to extend call support currently it looks to handle it a bit, basically it needs to keep the device fully powered whilst there is a call in progress, or an incoming one is noticed and we are ringing/vibrating/pulsing LED's etc.
 4. Notifications - currently a new text message will launch a notification in lxqt land, I've not actually looked to see what component is responsible for this, but whatever it is its a candidate for handling incoming calls. Currently its 'Activity' buttons don't work, it would be nice if for example messaging/dialer could be opened from these popups.
 5. LEDs - currently gemian-leds handles the caps lock and wifi/cellular/bluetooth status on LED's 6&7, I'm thinking of waiting till MonkeyOfDoom(irc) has finished the work on improving the LED driver started here - https://github.com/mdgem/kernel-3.18-geminipda - before doing some kind of nice editor for the block of five.
-6. It sounds like x27 folk have to change some settings in Android before SFOS can talk mobile things, I'm guessing that applies to Debian as well, can we have details of those changes so that we can make things work for Linux only folk too.
+6. It sounds like x27 folk have to change some settings in Android before SFOS can talk mobile things, I'm guessing that applies to Debian as well, can we have details of those changes so that we can make things work for Linux only folk too. This may not be the case, conflicting rumours.
 
 ## USB support
 
