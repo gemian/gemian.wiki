@@ -1,5 +1,6 @@
 # Overview
 There are already some efforts for mainlining:
+  * https://github.com/Jasu/gemini-pda-buildroot
   * https://github.com/freedomtan/X20-96-board/wiki/booting-mainline-kernel
 
 # Sources
