@@ -62,6 +62,8 @@ You need to install connman-plugin-suspend-wmtwifi to avoid this:
 sudo apt install connman-plugin-suspend-wmtwifi
 ```
 
+Turns out this plugin just stops the repeated reconnection's to wifi. It still eats lots of battery.
+
 ## Volume control
 
 The volume buttons change the lxqt volume indicator, if they don't work you might need to set the mixer you need to attach a mouse and right click on the volume control and select 'Configure "Volume Control"'. You need to keep the device as PulseAudio, but set it to 'Droid sink primary' for the output. Then set the External mixer to 'alsamixer'.
