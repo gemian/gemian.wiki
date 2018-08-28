@@ -15,6 +15,8 @@ sudo groupadd -g 1001 radio
 sudo useradd -u 1001 -g 1001 -s /usr/sbin/nologin radio
 ```
 
+If you needed to add the groups, then a system reboot may be needed, or at least restarting more than just ofono.
+
 Then enable ofono:
 ```
 sudo systemctl enable ofono
