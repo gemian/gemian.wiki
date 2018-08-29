@@ -34,3 +34,16 @@ Moving the .git folders from checked out gemian repositories into the relevant f
 Check that back in and kick off a jenkins build.
 
 After updating to a new version you'll probably need to rebuild a few other things too: qtsystems, qtpim, ubuntu-ui-toolkit.
+
+## New pulseaudio
+
+This involves nabbing the latest debian sources:
+
+```
+apt-get source pulseaudio
+```
+
+Moving the .git folders from checked out gemian repository of the buster branch into the relevant folder, then copying all the changes to the build applied by gemian back to the the build (easiest to use beyond compare). There are quite a few changes to pulse audio, mostly adding of pulseaudio-module-droid, disable testing on arm64.
+
+Check that back in and kick off a jenkins build.
+
