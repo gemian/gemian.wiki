@@ -8,7 +8,7 @@ With two buttons there are four combinations available (This is true for the Mul
 ```
  [ESC][SILVER]
   [ON][EXT]
-1. [0][0] - boot1 (first OS as selected by user in partition tool)
+1. [0][0] - boot (first OS as selected by user in partition tool)
 1. [0][1] - boot2 (second OS as selected by user in partition tool)
 1. [1][0] - boot Recovery
 1. [1][1] - boot3 (third OS as selected by user in partition tool)
