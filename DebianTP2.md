@@ -35,6 +35,8 @@ Filesystem       Size  Used Avail Use% Mounted on
 
 The image comes set as a generic http.debian.net in /etc/apt/sources.list.d/multistrap-debian.list you might get faster downloads with a more local mirror.
 
+Conflicts trying to upgrade libreoffice-base/common can be resolved using `--force-overwrite`, [as documented here](https://www.oesf.org/forum/index.php?showtopic=35403&st=0&p=288925&#entry288925).
+
 ## Set your timezone
 ```
 sudo dpkg-reconfigure tzdata
