@@ -2,8 +2,6 @@ We need an efficient window manager that is preferably available on Debian and s
 
 ## Dual Screen or Mirror only
 
-Note: Feedback from backers meeting, I asked a friend to ask whether there was likely to be a hardware restriction on screen mirroring being the only option (as no one seems to have demoed multi-screen). The response is that the CTO was not a hundred percent sure, but thought it likely to be the case. Which is a shame.
-
 One option for the mirror only case is to then detect the presence/absence of the external screen and change the scale based upon that. Possibly also dropping the brilliance/backlight on the internal screen and also flipping the touch sensor to a touch-pad mode where any drags just move the mouse pointer on the screen by the drag amount, will be interesting to see if the drivers give us any hint of pressure amount to enable tap detection.
 
 ## Meta-Keys
