@@ -28,12 +28,6 @@ From reading the comments from supporters on the indiegogo page, some folk may a
 
 ## Possible window managers
 
-### LXDE
-
-Looks to be the default shipping on Gemini Debian.
-
-RAM: 360-380M
-
 ### LXQt
 
 A rewrite of LXDE using much the QT libs so would also be a good fit for porting apps from UT or Sailfish origin.
@@ -42,7 +36,7 @@ RAM: 390-410M
 
 ### Enlightenment
 
-Would probably need a more recent version packaging for Debian only E17 available D9, looks to have a good bling to cpu/ram usage ratio. Would be a good fit for porting apps from Tizen origin.
+Would probably need a more recent version packaging for Debian only E17 available D9, looks to have a good bling to cpu/ram usage ratio. Could be a good fit for porting apps from Tizen origin.
 
 RAM: 190-210M
 
@@ -52,7 +46,13 @@ It has a mobile mode supported by the Illume module - This is a module to make E
  
 A tiling window manager which lets the user manage application windows without using a mouse and avoids window decorations as much as possible. Available as debian package, needs addition of a /usr/share/xsessions/ratpoison.desktop file to appear in the list of available desktops. (Exec & TryExec should say ratpoison) to logout you just do a Ctrl-t : quit, appears to use its own menu configuration files so will need some work to make it useful.
 
+Problems: Eric BF reports that ratpoison key grabber has the classic problem common to most linux window mangers of considering a 'named' key such as Fn+R=Print(uk) taking the entire key rather than just the Fn+ modified vesion.
+
 RAM: 160M
+
+### stumpwm (suggested by Eric BF)
+
+Eric BF reports that this window manager doesn't have the classic named key grabbing problem of other wm's key grabbers.
 
 ### XMonad (suggested by Simon5mx)
 
@@ -77,6 +77,10 @@ Not available as a package on debian 9.
 https://i3wm.org/
 
 Available on debian 9.
+
+### LXDE
+
+RAM: 360-380M
 
 ### Plasma 5
 
