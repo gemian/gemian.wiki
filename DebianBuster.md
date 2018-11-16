@@ -14,6 +14,18 @@ You just need to shunt the libs out the way again as was done as part of the ini
 sudo mv /usr/lib/aarch64-linux-gnu/libGLESv* /usr/lib/aarch64-linux-gnu/libEGL.so* /usr/lib/aarch64-linux-gnu/mesa-egl
 ```
 
+### Other x fails
+
+Sometimes the hwcomposer_drv.so can fail to load, eg in: /home/gemini/.local/share/xorg/Xorg.0.log
+```
+(EE) Failed to load /usr/lib/xorg/modules/drivers/hwcomposer_drv.so: libEGL.so.1: cannot open shared object file: No such file or directory
+```
+
+This can be fixed by, also by repeating part of the initial config:
+```
+update-alternatives --set aarch64-linux-gnu_egl_conf /usr/lib/aarch64-linux-gnu/libhybris-egl/ld.so.conf
+```
+
 ## New SDDM
 
 Add the sddm github as an upstream after pulling out the gemian branch, fetch and then merge the relevant release version from github. Fix merge conflicts and commit.
