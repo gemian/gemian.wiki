@@ -1,6 +1,6 @@
 ## Debugging mobile/cellular connectivity
 
-This is still under development, though send/receive of SMS and Mobile Data can now be tested.
+This is still under development, though send/receive of SMS, Mobile Data and calls on 'speaker' mode can now be tested.
 
 ### on Device
 
