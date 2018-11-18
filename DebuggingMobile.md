@@ -2,7 +2,8 @@
 
 This is still under development, though send/receive of SMS, Mobile Data and calls on 'speaker' mode can now be tested.
 
-Note: recent testing indicates that ofono needs a kick each time the device is rebooted, a simple:
+#### Note
+Recent testing indicates that ofono needs a kick each time the device is rebooted, a simple:
 ```
 sudo systemctl restart ofono
 ```
