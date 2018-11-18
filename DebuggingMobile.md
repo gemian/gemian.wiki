@@ -2,6 +2,12 @@
 
 This is still under development, though send/receive of SMS, Mobile Data and calls on 'speaker' mode can now be tested.
 
+Note: recent testing indicates that ofono needs a kick each time the device is rebooted, a simple:
+```
+sudo systemctl restart ofono
+```
+Followed by waiting 20 seconds seems to do the trick.
+
 ### on Device
 
 You can install the UI's which also pulls in the dependencies:
