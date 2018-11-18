@@ -84,9 +84,9 @@ Best of luck.
 
 #### Calls
 
-You can use 'dialer-app' to make calls, and incoming calls launch a lxqt message box and seem to auto-answer after a couple of rings (this is not what we want).
+You can use 'dialer-app' to make calls, and incoming calls launch a lxqt message box.
 
-You wont get audio within the calls other than on a one call at a time basis. To enable that you go to 'LXQT menu->Sound&Video->PulseAudio Volume Control'. Under configuration there is droid_card.primary - profile, select  call mode. Then under output/input select 'output to speaker', and 'input from call'. The next call should now have these set, but it resets on hangup.
+You wont get audio within the calls other than by tapping the 'speaker' button, see TODO items above.
 
 ### on Desktop
 
