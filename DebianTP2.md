@@ -123,3 +123,32 @@ sudo apt install telegram-desktop
 ## Mobile
 
 Experimental cellular support: [DebuggingMobile](DebuggingMobile)
+
+## Controlling Screen Locking
+
+If you desire you can disable the idle timeout display off by doing the following:
+
+`sudo nano /etc/X11/xorg.conf`
+
+At the top of the file there is a `ServerFlags` section.  Add/replace the following in the `ServerFlags` section:
+
+```
+    Option "OffTime" "0"
+    Option "StandbyTime" "0"
+    Option "SuspendTime" "0"
+    Option "BlankTime" "0"
+```
+
+When finished your `ServerFlags` section should look like this:
+
+```
+Section "ServerFlags"
+    Option "OffTime" "0"
+    Option "StandbyTime" "0"
+    Option "SuspendTime" "0"
+    Option "BlankTime" "0"
+EndSection
+```
+
+Save the file (_ctrl+x_) and reboot your Gemini.  Following the reboot your screen will now only power off on lid close and turn on again when opened.
+
