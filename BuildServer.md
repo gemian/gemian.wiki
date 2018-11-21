@@ -21,7 +21,10 @@ For builds that depend upon other builds we need to add the local repository as 
 apt-get -y install wget gnupg
 if [ -z $DIST ];
 then
-echo "deb http://gemian.thinkglobally.org/stretch stretch main" > /etc/apt/sources.list.d/dh-virtualenv.list
+echo "deb http://ftp.debian.org/debian stretch-backports main\ndeb http://gemian.thinkglobally.org/stretch stretch main" > /etc/apt/sources.list.d/dh-virtualenv.list
+elif [ $DIST = "stretch" ];
+then
+echo "deb http://ftp.debian.org/debian stretch-backports main\ndeb http://gemian.thinkglobally.org/$DIST $DIST main" > /etc/apt/sources.list.d/dh-virtualenv.list
 else
 echo "deb http://gemian.thinkglobally.org/$DIST $DIST main" > /etc/apt/sources.list.d/dh-virtualenv.list
 fi
