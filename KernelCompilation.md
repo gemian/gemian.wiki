@@ -1,4 +1,6 @@
-Building Gemian kernel for Gemini PDA is currently done outside of Debian packaging system. Here are the instructions to compile it (loosely based on https://github.com/bq/aquaris-M10-FHD).
+Building Gemian kernel for Gemini PDA used to be done outside of Debian packaging system. Here are the instructions to compile it (loosely based on https://github.com/bq/aquaris-M10-FHD) on that basis.
+
+We have now also got a 'packaging' and 'native' branches for two versions of the kernel source that let you compile the kernel on an amd64 (packaging branch) or arm64 (native branch). So you can ignore the following and just do a regular 'debuild -b -uc -us' after pulling down the relevant branch and dependencies.
 
 ## Compiling the kernel common steps
 First, you should clone the kernel repository:
