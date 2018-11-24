@@ -11,3 +11,8 @@ Longer term task - improve driver to expose full power of the controller, with c
 We have started a DBUS service that lets multiple apps/system components signal the output to be shown.
 
 https://github.com/gemian/gemian-leds
+
+## Possible Kernel interface improvement
+
+MonkeyofDoom suggested copying the approach from:
+https://www.kernel.org/doc/Documentation/leds/leds-lp5562.txt
