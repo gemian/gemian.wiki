@@ -6,6 +6,23 @@ Short term - use current driver to turn on/off LED's to indicate Caps Lock and W
 
 Longer term task - improve driver to expose full power of the controller, with close to zero core CPU required for transitions and updates.
 
+## Manual LED control
+
+You can manually set the LEDs from the command line.
+
+Main Set of LED's on the 20 output aw9120, grouped as RGB, 1-5 (block), 6 - opposite end to power LED, 7 - inside only red and blue:
+```
+echo 1 0 1 0 > /proc/aw9120_operation
+echo 4 0 0 2 > /proc/aw9120_operation
+echo 7 0 2 > /proc/aw9120_operation
+```
+
+LED next to power LED:
+```
+echo 1 | sudo tee --append /sys/class/leds/green/brightness
+echo 1 | sudo tee --append /sys/class/leds/red/brightness
+```
+
 ## Debian LED service
 
 We have started a DBUS service that lets multiple apps/system components signal the output to be shown.
