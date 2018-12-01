@@ -51,6 +51,7 @@ EFL is the basis of the Tizen project.
 * [Browser](Browser)
 * terminal
 * [Maps](Maps)
+* [Watch](Watch) - pebble and other watch integration would be useful
 * [Firewall](Firewall) - It could be useful to be able to block internet access to some applications based upon the connectivity available, eg when your paying for it.
 * [Migration](Migration) - wiki pages/instructions on how to move data from/to other devices from the contacts/messages back ends of other devices
 * [Anbox](Anbox) - Android in a box - using lxc containers
