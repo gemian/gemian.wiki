@@ -35,3 +35,64 @@ https://github.com/gemian/gemian-leds
 
 MonkeyofDoom suggested copying the approach from:
 https://www.kernel.org/doc/Documentation/leds/leds-lp5562.txt
+
+## Using the PWM controller
+
+The aw9120 chip has a PWM controller as well as the constant current controller, this means you can code more complex animations.
+
+Unfortunately the chip only supports either an animation to max brightness or a specific PWM brightness value.
+
+Example pulsing red led's left to right and back again animation:
+```
+echo 0x01 0x00 > /proc/aw9120_reg #disable
+
+echo 0x50 0x0FFF > /proc/aw9120_reg #LEDs ON
+echo 0x51 0x00FF > /proc/aw9120_reg #LEDs ON
+echo 0x55 0x00 > /proc/aw9120_reg #SRAM control
+echo 0x56 0x00 > /proc/aw9120_reg #SRAM control
+
+echo 0x01 0x01 > /proc/aw9120_reg #enable
+
+#HOLD
+echo 0x53 0x00 > /proc/aw9120_reg
+echo 0x54 0x00 > /proc/aw9120_reg
+
+#LOADADDR
+echo 0x7e 0x00 > /proc/aw9120_reg
+
+#PROG
+echo 0x7f 0x9F03 > /proc/aw9120_reg
+echo 0x7f 0xBF00 > /proc/aw9120_reg
+
+#START
+echo 0x7f 0xc6ff > /proc/aw9120_reg #LED2R
+echo 0x7f 0xe9ff > /proc/aw9120_reg #LED1R
+echo 0x7f 0x3C10 > /proc/aw9120_reg
+echo 0x7f 0xc9ff > /proc/aw9120_reg #LED1R
+echo 0x7f 0xe6ff > /proc/aw9120_reg #LED2R
+echo 0x7f 0x3C10 > /proc/aw9120_reg
+echo 0x7f 0xc6ff > /proc/aw9120_reg #LED2R
+echo 0x7f 0xe3ff > /proc/aw9120_reg #LED3R
+echo 0x7f 0x3C10 > /proc/aw9120_reg
+echo 0x7f 0xc3ff > /proc/aw9120_reg #LED3R
+echo 0x7f 0xecff > /proc/aw9120_reg #LED4R
+echo 0x7f 0x3C10 > /proc/aw9120_reg
+echo 0x7f 0xccff > /proc/aw9120_reg #LED4R
+echo 0x7f 0xe0ff > /proc/aw9120_reg #LED5R
+echo 0x7f 0x3C10 > /proc/aw9120_reg
+echo 0x7f 0xc0ff > /proc/aw9120_reg #LED5R
+echo 0x7f 0xecff > /proc/aw9120_reg #LED4R
+echo 0x7f 0x3C10 > /proc/aw9120_reg
+echo 0x7f 0xccff > /proc/aw9120_reg #LED4R
+echo 0x7f 0xe3ff > /proc/aw9120_reg #LED3R
+echo 0x7f 0x3C10 > /proc/aw9120_reg
+echo 0x7f 0xc3ff > /proc/aw9120_reg #LED3R
+echo 0x7f 0xe6ff > /proc/aw9120_reg #LED2R
+echo 0x7f 0x3C10 > /proc/aw9120_reg
+echo 0x7f 0x0002 > /proc/aw9120_reg #Jump to START, PC=2
+
+#RUN
+echo 0x5f 0x0000 > /proc/aw9120_reg
+echo 0x53 0x01 > /proc/aw9120_reg
+echo 0x54 0x02 > /proc/aw9120_reg
+```
