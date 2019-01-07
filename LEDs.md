@@ -96,3 +96,44 @@ echo 0x5f 0x0000 > /proc/aw9120_reg
 echo 0x53 0x01 > /proc/aw9120_reg
 echo 0x54 0x02 > /proc/aw9120_reg
 ```
+
+Example pulsing single LED rotating through R/G/B states where the brightness of each colour is more evenly matched:
+```
+echo 0x01 0x00 > /proc/aw9120_reg #disable
+
+echo 0x50 0x0FFF > /proc/aw9120_reg #LEDs ON
+echo 0x51 0x00FF > /proc/aw9120_reg #LEDs ON
+echo 0x55 0x00 > /proc/aw9120_reg #SRAM control
+echo 0x56 0x00 > /proc/aw9120_reg #SRAM control
+
+echo 0x01 0x01 > /proc/aw9120_reg #enable
+
+#HOLD
+echo 0x53 0x00 > /proc/aw9120_reg
+echo 0x54 0x00 > /proc/aw9120_reg
+
+#LOADADDR
+echo 0x7e 0x00 > /proc/aw9120_reg
+
+#PROG
+echo 0x7f 0x9F03 > /proc/aw9120_reg
+echo 0x7f 0xBF00 > /proc/aw9120_reg
+
+#START
+echo 0x7f 0xafa0 > /proc/aw9120_reg #LED_6_R
+echo 0x7f 0x3C20 > /proc/aw9120_reg
+echo 0x7f 0xaf00 > /proc/aw9120_reg #LED_6_R
+echo 0x7f 0xb050 > /proc/aw9120_reg #LED_6_G
+echo 0x7f 0x3C20 > /proc/aw9120_reg
+echo 0x7f 0xb000 > /proc/aw9120_reg #LED_6_G
+echo 0x7f 0xb1ff > /proc/aw9120_reg #LED_6_B
+echo 0x7f 0x3C20 > /proc/aw9120_reg
+echo 0x7f 0xb100 > /proc/aw9120_reg #LED_6_B
+
+echo 0x7f 0x0002 > /proc/aw9120_reg #Jump to START, PC=2
+
+#RUN
+echo 0x5f 0x0000 > /proc/aw9120_reg
+echo 0x53 0x01 > /proc/aw9120_reg
+echo 0x54 0x02 > /proc/aw9120_reg
+```
