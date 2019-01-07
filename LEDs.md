@@ -65,29 +65,29 @@ echo 0x7f 0x9F03 > /proc/aw9120_reg
 echo 0x7f 0xBF00 > /proc/aw9120_reg
 
 #START
-echo 0x7f 0xc6ff > /proc/aw9120_reg #LED2R
-echo 0x7f 0xe9ff > /proc/aw9120_reg #LED1R
+echo 0x7f 0xc6ff > /proc/aw9120_reg #LED4R
+echo 0x7f 0xe9ff > /proc/aw9120_reg #LED5R
 echo 0x7f 0x3C10 > /proc/aw9120_reg
-echo 0x7f 0xc9ff > /proc/aw9120_reg #LED1R
-echo 0x7f 0xe6ff > /proc/aw9120_reg #LED2R
+echo 0x7f 0xc9ff > /proc/aw9120_reg #LED5R
+echo 0x7f 0xe6ff > /proc/aw9120_reg #LED4R
 echo 0x7f 0x3C10 > /proc/aw9120_reg
-echo 0x7f 0xc6ff > /proc/aw9120_reg #LED2R
+echo 0x7f 0xc6ff > /proc/aw9120_reg #LED4R
 echo 0x7f 0xe3ff > /proc/aw9120_reg #LED3R
 echo 0x7f 0x3C10 > /proc/aw9120_reg
 echo 0x7f 0xc3ff > /proc/aw9120_reg #LED3R
-echo 0x7f 0xecff > /proc/aw9120_reg #LED4R
+echo 0x7f 0xecff > /proc/aw9120_reg #LED2R
 echo 0x7f 0x3C10 > /proc/aw9120_reg
-echo 0x7f 0xccff > /proc/aw9120_reg #LED4R
-echo 0x7f 0xe0ff > /proc/aw9120_reg #LED5R
+echo 0x7f 0xccff > /proc/aw9120_reg #LED2R
+echo 0x7f 0xe0ff > /proc/aw9120_reg #LED1R
 echo 0x7f 0x3C10 > /proc/aw9120_reg
-echo 0x7f 0xc0ff > /proc/aw9120_reg #LED5R
-echo 0x7f 0xecff > /proc/aw9120_reg #LED4R
+echo 0x7f 0xc0ff > /proc/aw9120_reg #LED1R
+echo 0x7f 0xecff > /proc/aw9120_reg #LED2R
 echo 0x7f 0x3C10 > /proc/aw9120_reg
-echo 0x7f 0xccff > /proc/aw9120_reg #LED4R
+echo 0x7f 0xccff > /proc/aw9120_reg #LED2R
 echo 0x7f 0xe3ff > /proc/aw9120_reg #LED3R
 echo 0x7f 0x3C10 > /proc/aw9120_reg
 echo 0x7f 0xc3ff > /proc/aw9120_reg #LED3R
-echo 0x7f 0xe6ff > /proc/aw9120_reg #LED2R
+echo 0x7f 0xe6ff > /proc/aw9120_reg #LED4R
 echo 0x7f 0x3C10 > /proc/aw9120_reg
 echo 0x7f 0x0002 > /proc/aw9120_reg #Jump to START, PC=2
 
