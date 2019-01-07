@@ -16,6 +16,7 @@ There are already some Linux trees:
   * http://www.awinic.com.cn/download.php?id=upload/1525315520_.pdf (AW9120.pdf - LED controller)
   * http://mtk.bcnfs.org - effort for mainlining MTK stuff
     * https://git.kernel.org/pub/scm/linux/kernel/git/matthias.bgg/linux.git/ - git repo thereof
+    * https://mtk.bcnfs.org/doku.php?id=devices:mediatek_x20 - overview of the state of the x20
 
 # Status of mainlining X27
   * Core: 4.17: starts until reaching userspace! - https://bpaste.net/show/9867fac6f59b
