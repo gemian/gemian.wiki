@@ -6,6 +6,8 @@ Short term - use current driver to turn on/off LED's to indicate Caps Lock and W
 
 Longer term task - improve driver to expose full power of the controller, with close to zero core CPU required for transitions and updates.
 
+Update: now implemented see below.
+
 ## Manual LED control
 
 You can manually set the LEDs from the command line.
