@@ -36,104 +36,12 @@ https://github.com/gemian/gemian-leds
 MonkeyofDoom suggested copying the approach from:
 https://www.kernel.org/doc/Documentation/leds/leds-lp5562.txt
 
+Though for animations the feeding directly to the chip register to program it might actually be the most flexible way of organising things.
+
 ## Using the PWM controller
 
 The aw9120 chip has a PWM controller as well as the constant current controller, this means you can code more complex animations.
 
-Unfortunately the chip only supports either an animation to max brightness or a specific PWM brightness value.
+Unfortunately the chip only supports animations with PWM levels changed by a value of one per time step. eg. fading the red channel from 0-255 whilst also fading the green from 0-20 will have both red and green fading evenly from 0-20 where the red will then continue to 255 for the remaining time steps. So if you want to fade to a specific RGB value it makes for interesting other colours on the way. You can offset the start of the animations of each colour step.
 
-Example pulsing red led's left to right and back again animation:
-```
-echo 0x01 0x00 > /proc/aw9120_reg #disable
-
-echo 0x50 0x0FFF > /proc/aw9120_reg #LEDs ON
-echo 0x51 0x00FF > /proc/aw9120_reg #LEDs ON
-echo 0x55 0x00 > /proc/aw9120_reg #SRAM control
-echo 0x56 0x00 > /proc/aw9120_reg #SRAM control
-
-echo 0x01 0x01 > /proc/aw9120_reg #enable
-
-#HOLD
-echo 0x53 0x00 > /proc/aw9120_reg
-echo 0x54 0x00 > /proc/aw9120_reg
-
-#LOADADDR
-echo 0x7e 0x00 > /proc/aw9120_reg
-
-#PROG
-echo 0x7f 0x9F03 > /proc/aw9120_reg
-echo 0x7f 0xBF00 > /proc/aw9120_reg
-
-#START
-echo 0x7f 0xc6ff > /proc/aw9120_reg #LED4R
-echo 0x7f 0xe9ff > /proc/aw9120_reg #LED5R
-echo 0x7f 0x3C10 > /proc/aw9120_reg
-echo 0x7f 0xc9ff > /proc/aw9120_reg #LED5R
-echo 0x7f 0xe6ff > /proc/aw9120_reg #LED4R
-echo 0x7f 0x3C10 > /proc/aw9120_reg
-echo 0x7f 0xc6ff > /proc/aw9120_reg #LED4R
-echo 0x7f 0xe3ff > /proc/aw9120_reg #LED3R
-echo 0x7f 0x3C10 > /proc/aw9120_reg
-echo 0x7f 0xc3ff > /proc/aw9120_reg #LED3R
-echo 0x7f 0xecff > /proc/aw9120_reg #LED2R
-echo 0x7f 0x3C10 > /proc/aw9120_reg
-echo 0x7f 0xccff > /proc/aw9120_reg #LED2R
-echo 0x7f 0xe0ff > /proc/aw9120_reg #LED1R
-echo 0x7f 0x3C10 > /proc/aw9120_reg
-echo 0x7f 0xc0ff > /proc/aw9120_reg #LED1R
-echo 0x7f 0xecff > /proc/aw9120_reg #LED2R
-echo 0x7f 0x3C10 > /proc/aw9120_reg
-echo 0x7f 0xccff > /proc/aw9120_reg #LED2R
-echo 0x7f 0xe3ff > /proc/aw9120_reg #LED3R
-echo 0x7f 0x3C10 > /proc/aw9120_reg
-echo 0x7f 0xc3ff > /proc/aw9120_reg #LED3R
-echo 0x7f 0xe6ff > /proc/aw9120_reg #LED4R
-echo 0x7f 0x3C10 > /proc/aw9120_reg
-echo 0x7f 0x0002 > /proc/aw9120_reg #Jump to START, PC=2
-
-#RUN
-echo 0x5f 0x0000 > /proc/aw9120_reg
-echo 0x53 0x01 > /proc/aw9120_reg
-echo 0x54 0x02 > /proc/aw9120_reg
-```
-
-Example pulsing single LED rotating through R/G/B states where the brightness of each colour is more evenly matched:
-```
-echo 0x01 0x00 > /proc/aw9120_reg #disable
-
-echo 0x50 0x0FFF > /proc/aw9120_reg #LEDs ON
-echo 0x51 0x00FF > /proc/aw9120_reg #LEDs ON
-echo 0x55 0x00 > /proc/aw9120_reg #SRAM control
-echo 0x56 0x00 > /proc/aw9120_reg #SRAM control
-
-echo 0x01 0x01 > /proc/aw9120_reg #enable
-
-#HOLD
-echo 0x53 0x00 > /proc/aw9120_reg
-echo 0x54 0x00 > /proc/aw9120_reg
-
-#LOADADDR
-echo 0x7e 0x00 > /proc/aw9120_reg
-
-#PROG
-echo 0x7f 0x9F03 > /proc/aw9120_reg
-echo 0x7f 0xBF00 > /proc/aw9120_reg
-
-#START
-echo 0x7f 0xafa0 > /proc/aw9120_reg #LED_6_R
-echo 0x7f 0x3C20 > /proc/aw9120_reg
-echo 0x7f 0xaf00 > /proc/aw9120_reg #LED_6_R
-echo 0x7f 0xb050 > /proc/aw9120_reg #LED_6_G
-echo 0x7f 0x3C20 > /proc/aw9120_reg
-echo 0x7f 0xb000 > /proc/aw9120_reg #LED_6_G
-echo 0x7f 0xb1ff > /proc/aw9120_reg #LED_6_B
-echo 0x7f 0x3C20 > /proc/aw9120_reg
-echo 0x7f 0xb100 > /proc/aw9120_reg #LED_6_B
-
-echo 0x7f 0x0002 > /proc/aw9120_reg #Jump to START, PC=2
-
-#RUN
-echo 0x5f 0x0000 > /proc/aw9120_reg
-echo 0x53 0x01 > /proc/aw9120_reg
-echo 0x54 0x02 > /proc/aw9120_reg
-```
+Install 'gemian-leds-scripts' for some example scripts.
