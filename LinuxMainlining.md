@@ -1,7 +1,7 @@
 # Overview
 There are already some efforts for mainlining:
   * https://github.com/Jasu/gemini-pda-buildroot - 4.19rc2
-  * https://github.com/freedomtan/X20-96-board/wiki/booting-mainline-kernel
+  * https://github.com/freedomtan/X20-96-board/wiki/booting-mainline-kernel - v4.9-rc1
   * https://github.com/NotKit/kernel-4.9-geminipda - 4.9
   * https://github.com/hzy199411/linux-x20 - 4.19
 
