@@ -8,8 +8,8 @@ There are already some efforts for mainlining:
 There are already some Linux trees:
 ## 3.18 (orignal one)
   * https://github.com/dguidipc/gemini-android-kernel-3.18 - from planet computers
-  * https://github.com/gemian/gemini-linux-kernel-3.18
-  * https://github.com/mdgem/kernel-3.18-geminipda - LED driver
+  * https://github.com/gemian/gemini-linux-kernel-3.18 - our branch with our fixes
+  * https://github.com/mdgem/kernel-3.18-geminipda - LED driver (now merged in our branch, driver needed some more fixes)
   * https://github.com/ali1234/linux-gemini - with possible history attached
 
 # Resources
