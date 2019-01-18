@@ -2,6 +2,7 @@
 There are already some efforts for mainlining:
   * https://github.com/Jasu/gemini-pda-buildroot
   * https://github.com/freedomtan/X20-96-board/wiki/booting-mainline-kernel
+  * https://github.com/hzy199411/linux-x20
 
 # Sources
 There are already some Linux trees:
