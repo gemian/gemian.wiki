@@ -1,6 +1,6 @@
 ## Debugging mobile/cellular connectivity
 
-This is still under development, though send/receive of SMS, Mobile Data and calls on 'speaker' mode can now be tested.
+This is still under development, though send/receive of SMS, Mobile Data and calls can now be tested.
 
 #### Note
 Recent testing indicates that ofono needs a kick each time the device is rebooted, a simple:
@@ -20,6 +20,11 @@ Add radio user & group:
 ```
 sudo groupadd -g 1001 radio
 sudo useradd -u 1001 -g 1001 -s /usr/sbin/nologin radio
+```
+
+Update system.img (contains the android components that run in the lxc container)
+```
+TODO
 ```
 
 If you needed to add the groups, then a system reboot may be needed, or at least restarting more than just ofono.
@@ -42,9 +47,7 @@ ofono-setup
 
 Now the updated cmst (Connman UI) has a 'Mobile' tab, after restarting ofono you can 'Power' the Cellular part. 
 
-This should then enable the dialer to get your local network. You have a reasonable chance of making use of dialer & messaging apps to the degree that they are working. Unless your up for helping to fix them then there is little point trying this, they are known to be incomplete.
-
-TODO: Various UI glitches, monitor for incoming calls, switch audio automatically between 'phone', 'speaker phone', 'headset', 'BT-headset', launch the dialer-app, answer on external button.
+This should then enable the dialer to get your local network. You have a reasonable chance of making use of dialer & messaging apps to the degree that they are working. We need to make some changes to make them more keyboard friendly.
 
 #### Suggested cmst settings
 
@@ -91,9 +94,11 @@ Best of luck.
 
 #### Calls
 
-You can use 'dialer-app' to make calls, and incoming calls launch a lxqt message box.
+You can use 'dialer-app' to make calls, and incoming calls launch a lxqt message box. When logged into the device you need to tap the OK button to answer the call, the dropdown on the notification is known to be broken. When the device is closed/lock screen active you can answer calls with the silver button (and also hangup).
 
-You wont get audio within the calls other than by tapping the 'speaker' button, see TODO items above.
+The call is configured to start on earpiece mode but if you close and reopen the device it will automatically go to speaker phone mode, and back to earpiece when you close it again. Plugging in a headset should also work as expected.
+
+In earpiece mode the device orientation if detectable (requires updated system.img) will be used to set the microphone in use. The LEDs will indicate red for the microphone and green for the loudspeaker.
 
 ### on Desktop
 
