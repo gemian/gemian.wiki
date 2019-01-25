@@ -33,13 +33,6 @@ We have started a DBUS service that lets multiple apps/system components signal 
 
 https://github.com/gemian/gemian-leds
 
-## Possible Kernel interface improvement
-
-MonkeyofDoom suggested copying the approach from:
-https://www.kernel.org/doc/Documentation/leds/leds-lp5562.txt
-
-Though for animations the feeding directly to the chip register to program it might actually be the most flexible way of organising things.
-
 ## Using the PWM controller
 
 The aw9120 chip has a PWM controller as well as the constant current controller, this means you can code more complex animations.
@@ -47,3 +40,7 @@ The aw9120 chip has a PWM controller as well as the constant current controller,
 Unfortunately the chip only supports animations with PWM levels changed by a value of one per time step. eg. fading the red channel from 0-255 whilst also fading the green from 0-20 will have both red and green fading evenly from 0-20 where the red will then continue to 255 for the remaining time steps. So if you want to fade to a specific RGB value it makes for interesting other colours on the way. You can offset the start of the animations of each colour step.
 
 Install 'gemian-leds-scripts' for some example scripts.
+
+***
+
+See [Hardware Hacking](HardwareHacking)
