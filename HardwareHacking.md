@@ -1,6 +1,6 @@
-Many interesting bits of hardware are included inside the device, this page is for documenting any interesting snippets of info about them.
+Many interesting bits of hardware are included inside the device, this page is for documenting any interesting snippets of info about them, links to data-sheets etc.
 
-#i2c bus
+# i2c bus
 Hardware attached to the i2c bus can be easily listed as follows: 
 ```
 cat /sys/class/i2c-adapter/i2c-*/*/name
