@@ -1,0 +1,57 @@
+Many interesting bits of hardware are included inside the device, this page is for documenting any interesting snippets of info about them.
+
+#i2c bus
+Hardware attached to the i2c bus can be easily listed as follows: 
+```
+cat /sys/class/i2c-adapter/i2c-*/*/name
+```
+
+On the gemini this gives:
+```
+fusb301a
+speaker_amp
+rt9466
+strobe_main
+sw_charger
+buck_boost
+fusb301
+msensor_mmc3530
+i2c_lcd_bias
+alsps
+humidity
+gsensor_bmi160
+gyro_bmi160
+gsensor
+gyro
+barometer
+camera_main
+camera_main_af
+camera_sub_af
+aw9120_led
+camera_sub
+sii9022_hdmi
+siiedid
+solomon_touch
+cap_touch
+nfc
+aw9523_key
+vproc_buck
+rt5735-regulator
+vgpu_buck
+camera_main_hw
+```
+
+## aw9120_led
+This is the led controller, we now have good access to this hardware see [LEDs](LEDs)
+
+## aw9523_key
+This uses a gpio controller from AWINIC to drive the keyboard circuits, see the [datasheet](http://www.awinic.com.cn/product_nei.php?id=60)
+
+## sii9022_hdmi
+This appears to be a HDMI transmitter chip, with presumably the reciprocal receiver chip in the Planet HDMI dongle.
+
+## rt5735-regulator
+This is a 5A Step-Down converter, see [datasheet](https://www.richtek.com/assets/product_file/RT5735/DS5735-00.pdf). TODO: find out what this is used for in the device?
+
+## rt9466
+This is a 5A Li-Ion battery charger, see [datasheet](https://www.richtek.com/assets/product_file/RT9466/DS9466-01.pdf)
