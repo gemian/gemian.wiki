@@ -19,6 +19,7 @@ There are already some Linux trees:
   * http://mtk.bcnfs.org - effort for mainlining MTK stuff
     * https://git.kernel.org/pub/scm/linux/kernel/git/matthias.bgg/linux.git/ - git repo thereof
     * https://mtk.bcnfs.org/doku.php?id=devices:mediatek_x20 - overview of the state of the x20
+  * [Hardware Hacking](HardwareHacking) - info found out about the hardware inside the gemini
 
 # Status of mainlining X27
   * Core: 4.17: starts until reaching userspace! - https://bpaste.net/show/9867fac6f59b
