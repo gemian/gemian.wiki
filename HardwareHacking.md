@@ -48,7 +48,7 @@ This is the led controller, we now have good access to this hardware see [LEDs](
 This uses a gpio controller from AWINIC to drive the keyboard circuits, see the [datasheet](http://www.awinic.com.cn/product_nei.php?id=60)
 
 ## sii9022_hdmi
-This appears to be a HDMI transmitter chip, with presumably the reciprocal receiver chip in the Planet HDMI dongle.
+This appears to be a HDMI transmitter chip, see the [datasheet](https://www.semiconductorstore.com/pdf/newsite/siliconimage/SiI9022a_pb.pdf).
 
 ## rt5735-regulator
 This is a 5A Step-Down converter, see [datasheet](https://www.richtek.com/assets/product_file/RT5735/DS5735-00.pdf). TODO: find out what this is used for in the device?
