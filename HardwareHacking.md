@@ -62,3 +62,9 @@ Currently with WiFi enabled the battery life is unacceptably low, mainly due to 
 https://en.forum.labs.mediatek.com/t/lowest-power-wifi-configuration-mt7697/2436
 
 https://docs.labs.mediatek.com/resource/mt7687-mt7697/en/tutorials/low-power-mode-and-power-measurement#LowPowerModeandPowermeasurement-Concept
+
+# Haptic feedback (vibrator)
+Access the kernel module directly with a number of milliseconds to vibrate for (0 will clear any remaining time, value will be capped to 15000 as the max):
+```
+echo 100 | sudo tee --append /sys/class/timed_output/vibrator/enable
+```
