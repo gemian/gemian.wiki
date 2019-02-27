@@ -52,6 +52,7 @@ This is a HDMI transmitter chip, see the [datasheet](https://www.semiconductorst
 
 ## *_bmi160 (possibly also LSM6DS3)
 This is the accelerometer and gyroscope, see the [datasheet BMI160](https://www.mouser.com/ds/2/783/BST-BMI160-DS000-07-786474.pdf) and [datasheet LSM6DS3](https://www.st.com/resource/en/datasheet/lsm6ds3.pdf)
+At least the initial Gemini PDA's x25's had the BMI160's rather than the LSM6DS3's, but our kernel is built with drivers for both, indicating that the factory may consider them interchangeable chips swapping as and when at build time.
 
 ## rt5735-regulator
 This is a 5A Step-Down converter, see [datasheet](https://www.richtek.com/assets/product_file/RT5735/DS5735-00.pdf). TODO: find out what this is used for in the device?
