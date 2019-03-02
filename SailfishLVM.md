@@ -1,8 +1,10 @@
 # Sailfish's LVM config
 
-The latest sailfish image has moved to LVM
+The latest Sailfish image has moved to LVM, this is of interest to Gemian as we wish to allow Multi-OS gemini's with more than just the planet supplied options of Android + One other non-Android image.
 
-The ramdisk (part of the boot partition along with the kernel) contains the following interesting files:
+The layout is PV 'sailfish' with LV's of root and home. The idea would be for Gemian to make our ramdisk 'LVM' aware, in that if on boot we discover that we have a sailfish PV with say LV's of say stretch-root and stretch-home we would then mount them, but still also work with the old non-LVM root and stowaways based devices. Its also interesting to note that Sailfish consider it perfectly fine to fully delete their entire LVM PV and re-create for a factory reset, this would of course scrub our piggyback LVM roots.
+
+The community beta ramdisk (part of the boot partition along with the kernel) contains the following interesting files:
 
 /etc/sysconfig/init
 ```
@@ -236,4 +238,421 @@ fi
 log "Can't continue system boot. Exiting."
 exit 1
 ```
+/sbin/find-mmc-bypartlabel
+```
+#!/bin/sh
+#
+# Tool for finding mmc device node path based on it's part label.
+#
+# Copyright (C) 2015 Jolla Ltd.
+# Contact: Kalle Jokiniemi <kalle.jokiniemi@jolla.com>
+#
+# This program is free software; you can redistribute it and/or
+# modify it under the terms of the GNU General Public License
+# as published by the Free Software Foundation; version 2
+# of the License.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program; if not, write to the Free Software
+# Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.
 
+# Pass the partition label name as $1
+if test -z $1; then
+	echo "$0: Error, no label name given!" > /dev/kmsg
+	exit 1
+fi
+
+if ! test -d /sys/class/block; then
+	echo "$0: Error, please mount sysfs" > /dev/kmsg
+	exit 1
+fi
+
+while [ ! -d /sys/class/block/mmcblk0p* ]; do
+    echo "find-mmc-bypartlabel: Waiting for /sys/class/block/mmcblk0p*..." > /dev/kmsg
+    (( i++ ))
+    sleep 0.5
+    if [ $i == 10 ]; then
+        echo "find-mmc-bypartlabel: Error: timeout waiting for /sys/class/block/mmcblk0p*" > /dev/kmsg
+        exit 1
+    fi
+done
+
+for mmc_sysfs in $(ls -d /sys/class/block/mmcblk0p*); do
+	if cat $mmc_sysfs/uevent | grep -w PARTNAME=$1 > /dev/null; then
+		FIMAGE_DEV_NAME=$(echo $mmc_sysfs | cut -d "/" -f 5)
+		echo "/dev/$FIMAGE_DEV_NAME"
+		exit 0
+	fi
+done
+
+echo "$0: Error, could not find partition label \"$1\"" > /dev/kmsg
+exit 1
+```
+
+/sbin/factory-reset-external
+```
+#!/bin/sh
+#
+# External storage factory reset for Sailfish OS.
+#
+# Copyright (C) 2017 Jolla Ltd.
+#
+# This program is free software; you can redistribute it and/or
+# modify it under the terms of the GNU General Public License
+# as published by the Free Software Foundation; version 2
+# of the License.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program; if not, write to the Free Software
+# Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.
+
+# Parameters:
+# $@ -> Device paths of partitions to reformat.
+
+format_script()
+{
+cat << 'EOF'
+#!/bin/sh
+
+function log
+{
+	echo "$0: $1" > /dev/kmsg
+}
+
+for device in $@; do
+	unset TYPE
+	unset LABEL
+	unset UUID
+
+	if [ ! -e "$device" ]; then
+		continue
+	fi
+
+	partitionname=$( basename $device )
+	partitionblock=$( readlink -f /sys/class/block/$partitionname )
+
+	if [ ! -e "$partitionblock" ]; then
+		continue
+	fi
+
+	deviceblock=$( dirname "$partitionblock" )
+
+	if ! grep -Fxq SD $deviceblock/device/type; then
+		log "$device is not an SD-card! Skipping"
+		continue
+	fi
+
+	eval "$(/sbin/blkid -c /dev/null -o export $device)"
+
+	case "$TYPE" in
+		vfat)
+			format_command=/sbin/mkfs.vfat
+			format_arguments=()
+			if [ ! -z "$UUID" ]; then
+				format_arguments=( "${format_arguments[@]}" -i "${UUID//-}" )
+			fi
+			if [ ! -z "$LABEL" ]; then
+				format_arguments=( "${format_arguments[@]}" -n "${LABEL}" )
+			fi
+			;;
+		ext4)
+			format_command=/sbin/mkfs.ext4
+			format_arguments=( -F -E root_owner=100000:100000 )
+			if [ ! -z "$UUID" ]; then
+				format_arguments=( "${format_arguments[@]}" -U "${UUID}" )
+			fi
+			if [ ! -z "$LABEL" ]; then
+				format_arguments=( "${format_arguments[@]}" -L "${LABEL}")
+			fi
+			;;
+		*)
+			if [ -z "$TYPE" ]; then
+				continue
+			fi
+
+			format_command=
+			format_arguments=
+			;;
+	esac
+
+	if [ -f $format_command ]; then
+		log "Formatting $device as $TYPE"
+
+		if test "$SAILFISHOS_WIPE_PARTITIONS" = "1"; then
+			dd if=/dev/zero of=$device bs=1M
+		fi
+
+		echo $format_command "${format_arguments[@]}" $device
+		$format_command "${format_arguments[@]}" $device || log "Failed to format $device"
+	else
+		TEMPMOUNT=$(mktemp -d)
+
+		if mount $device $TEMPMOUNT; then
+			log "Erasing data from $device"
+
+			find $TEMPMOUNT -mindepth 1 -delete
+
+			if test "$SAILFISHOS_WIPE_PARTITIONS" = "1"; then
+				dd if=/dev/zero of=$TEMPMOUNT/large
+				rm -f $TEMPMOUNT/large
+			fi
+
+			umount $TEMPMOUNT
+		else
+			log "Failed to mount $device to erase data"
+
+			if test "$SAILFISHOS_WIPE_PARTITIONS" = "1"; then
+				log "Erasing partition"
+				dd if=/dev/zero of=$device
+			fi
+		fi
+
+		rmdir $TEMPMOUNT
+	fi
+done
+EOF
+}
+
+# Format devices from the rootfs where there is a full shell and more file-system tools.
+TEMPMOUNT=$(mktemp -d)
+if mount /dev/sailfish/root $TEMPMOUNT; then
+	mount -t tmpfs tmpfs $TEMPMOUNT/tmp
+	mount -t devtmpfs devtmpfs $TEMPMOUNT/dev
+	mount -t proc proc $TEMPMOUNT/proc
+	mount -t sysfs sys $TEMPMOUNT/sys
+	format_script > $TEMPMOUNT/tmp/format-devices
+	chmod 755 $TEMPMOUNT/tmp/format-devices
+	chroot $TEMPMOUNT /tmp/format-devices $@
+	umount $TEMPMOUNT/tmp $TEMPMOUNT/dev $TEMPMOUNT/proc $TEMPMOUNT/sys
+
+	# Clean up
+	umount $TEMPMOUNT
+else
+	echo "$0: Failed to mount rootfs" > /dev/kmsg
+	if test "$SAILFISH_WIPE_PARTITIONS" = "$1"; then
+		for device in $@; do
+			dd if=/dev/zero of=$device
+		done
+	fi
+fi
+rmdir $TEMPMOUNT
+```
+
+/sbin/factory-reset-lvm
+```
+#!/bin/sh
+#
+# Factory reset tool for LVM based Sailfish OS filesystems.
+#
+# Copyright (C) 2015 Jolla Ltd.
+# Contact: Kalle Jokiniemi <kalle.jokiniemi@jolla.com>
+#
+# This program is free software; you can redistribute it and/or
+# modify it under the terms of the GNU General Public License
+# as published by the Free Software Foundation; version 2
+# of the License.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program; if not, write to the Free Software
+# Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.
+
+# Parameters:
+# $1 -> Root size in MB
+# $2 -> Reserve space for later use in MB
+
+ROOTDEV="/dev/sailfish/root"
+HOMEDEV="/dev/sailfish/home"
+ROOTIMG="root.img"
+HOMEIMG="home.img"
+NAME=$0
+
+PHYSDEV_PART_LABEL="sailfish"
+FIMAGE_PART_LABEL="fimage"
+# From https://github.com/mer-hybris/hybris-initrd
+. /etc/sysconfig/partitions
+
+flash_script()
+{
+cat << 'EOF'
+#!/bin/sh
+for SCRIPT in /var/lib/platform-updates/* ; do
+	if [ -x $SCRIPT ]; then
+		echo "$SCRIPT ... "
+		$SCRIPT && echo "OK" || echo "FAILED"
+	fi
+done
+EOF
+}
+
+flash_firmwares()
+{
+	if test -z $1; then
+		echo "$NAME: No mount point given" > /dev/kmsg
+		exit 1
+	fi
+	mount -t tmpfs tmpfs $1/tmp
+	mount -t devtmpfs devtmpfs $1/dev
+	mount -t proc proc $1/proc
+	flash_script > $1/tmp/flash-firmwares
+	chmod 755 $1/tmp/flash-firmwares
+	chroot $1 /tmp/flash-firmwares
+	umount $1/tmp $1/dev $1/proc
+}
+
+if test -z $1 || ! test $1 -ge 0; then
+	echo "$NAME: Please pass root size in MB as parameter!" > /dev/kmsg
+	exit 1
+fi
+
+if test -z $2 || ! test $2 -ge 0; then
+	echo "$NAME: Please pass reserve size in MB as parameter!" > /dev/kmsg
+	exit 1
+fi
+
+ROOT_SIZE=$1
+RESERVE_KB=$(expr $2 \* 1024)
+
+echo "$NAME: Starting factory reset.." > /dev/kmsg
+
+PHYSDEV=$(find-mmc-bypartlabel "$PHYSDEV_PART_LABEL")
+if test $? != "0"; then
+	echo "$NAME: Error: could not find sailfish partition" > /dev/kmsg
+	exit 1
+fi
+
+FIMAGE_DEV_PATH=$(find-mmc-bypartlabel "$FIMAGE_PART_LABEL")
+if test $? != "0"; then
+	echo "$NAME: Error: could not find fimage partition" > /dev/kmsg
+	exit 1
+fi
+
+echo "$NAME: fimage partition in $FIMAGE_DEV_PATH" > /dev/kmsg
+
+FIMAGE_MOUNT=$(mktemp -d)
+if ! mount "$FIMAGE_DEV_PATH" "$FIMAGE_MOUNT"; then
+	echo "$NAME: Error, could not mount fimage for factory reset!" > /dev/kmsg
+	rmdir $FIMAGE_MOUNT
+	exit 1
+fi
+
+# Find the biggest versioned Sailfish folder and use that
+SAILFISH_FIMAGE=$(ls -d $FIMAGE_MOUNT/Sailfish* | tail -1)
+WORKDIR=$(pwd)
+
+if test -z $SAILFISH_FIMAGE; then
+	echo "$NAME: Error: Could not find a recovery image folder!" > /dev/kmsg
+	exit 1
+fi
+
+# Check that the factory images are ok to use and detect compression method.
+cd $SAILFISH_FIMAGE
+if test -f $ROOTIMG.lzo && test -f $HOMEIMG.lzo; then
+	ROOTIMG="$ROOTIMG.lzo"
+	HOMEIMG="$HOMEIMG.lzo"
+	DECOMPRESS_CMD="lzopcat"
+elif test -f $ROOTIMG.gz && test -f $HOMEIMG.gz; then
+	ROOTIMG="$ROOTIMG.gz"
+	HOMEIMG="$HOMEIMG.gz"
+	DECOMPRESS_CMD="pigz -d -c"
+elif test -f $ROOTIMG.bz2 && test -f $HOMEIMG.bz2; then
+	ROOTIMG="$ROOTIMG.bz2"
+	HOMEIMG="$HOMEIMG.bz2"
+	DECOMPRESS_CMD="bzip2 -d -c"
+elif test -f $ROOTIMG.xz && test -f $HOMEIMG.xz; then
+	ROOTIMG="$ROOTIMG.xz"
+	HOMEIMG="$HOMEIMG.xz"
+	DECOMPRESS_CMD="xz -d -c"
+else
+	echo "$NAME: Error: cannot find sailfish recovery image!" > /dev/kmsg
+	exit 1
+fi
+
+if ! md5sum -c $ROOTIMG.md5 > /dev/kmsg; then
+	echo "$NAME: Error: root recovery image corrupted!" > /dev/kmsg
+	exit 1
+fi
+
+if ! md5sum -c $HOMEIMG.md5 > /dev/kmsg; then
+	echo "$NAME: Error: home recovery image corrupted!" > /dev/kmsg
+	exit 1
+fi
+
+cd $WORKDIR
+
+# Clean up old LVM if it happens to exist
+lvm vgchange -a n
+lvm vgremove -y sailfish
+lvm pvremove -y $PHYSDEV
+
+if test "$SAILFISHOS_WIPE_PARTITIONS" = "1"; then
+	dd if=/dev/zero of=$PHYSDEV bs=1M
+fi
+
+# Create the LVM setup
+if ! lvm pvcreate $PHYSDEV; then
+	echo "$NAME: Error, could create LVM physical device for $PHYSDEV" > /dev/kmsg
+	exit 1
+fi
+
+# If the PV exists, creating VG should never fail
+lvm vgcreate sailfish $PHYSDEV
+
+# Checking for errors to maybe catch wrong root size parameter
+if ! lvm lvcreate -L "$ROOT_SIZE"M --name root sailfish; then
+	echo "$NAME: Error, could create root LV" > /dev/kmsg
+	exit 1
+fi
+
+
+# Calculate home size
+FREE_EXTENTS=$(lvm vgdisplay sailfish -c | cut -d ":" -f 16)
+EXTENT_SIZE=$(lvm vgdisplay sailfish -c | cut -d ":" -f 13)
+FREE_KB=$(expr $FREE_EXTENTS \* $EXTENT_SIZE)
+HOME_SIZE=$(expr $FREE_KB - $RESERVE_KB)
+
+# Check for too big reserve (not enough room left for home) case (1024kB * 64 = 64MB)
+if test $HOME_SIZE -le 65536; then
+	echo "$NAME: Error: too big reserve, not enough space for home" > /dev/kmsg
+	exit 1
+fi
+
+# Create home LV
+lvm lvcreate -L "$HOME_SIZE"K --name home sailfish
+
+# Start restoring Sailfish OS from the factory images
+$DECOMPRESS_CMD $SAILFISH_FIMAGE/$ROOTIMG > $ROOTDEV
+$DECOMPRESS_CMD $SAILFISH_FIMAGE/$HOMEIMG > $HOMEDEV
+sync
+
+resize2fs -f $ROOTDEV
+resize2fs -f $HOMEDEV
+
+sync
+
+# Flash firmwares from the resetted root
+TEMPMOUNT=$(mktemp -d)
+mount $ROOTDEV $TEMPMOUNT
+flash_firmwares $TEMPMOUNT
+
+# Clean up
+umount $TEMPMOUNT
+rmdir $TEMPMOUNT
+
+umount $FIMAGE_MOUNT
+rmdir $FIMAGE_MOUNT
+```
