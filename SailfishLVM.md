@@ -2,7 +2,7 @@
 
 The latest Sailfish image has moved to LVM, this is of interest to Gemian as we wish to allow Multi-OS gemini's with more than just the planet supplied options of Android + One other non-Android image.
 
-The layout is PV 'sailfish' with LV's of 'root' and 'home'. The idea would be for Gemian to make our ramdisk 'LVM' aware, in that if on boot we discover that we have a sailfish PV with say LV's of say 'stretch-root' and 'stretch-home' we would then mount them, but still also work with the old non-LVM root and old style stowaways based devices. Its also interesting to note that Sailfish consider it perfectly fine to fully delete their entire LVM PV and re-create for a factory reset, this would of course scrub our piggyback LVM roots.
+The layout is PV 'sailfish' with LV's of 'root' and 'home'. The idea would be for Gemian to make our ramdisk 'LVM' aware, in that if on boot we discover that we have a sailfish PV with say a LV of 'stretch' we would then mount it, but still also work with the old non-LVM root and old style stowaways based devices. Its also interesting to note that Sailfish consider it perfectly fine to fully delete their entire LVM PV and re-create for a factory reset, this would of course scrub our piggyback LVM roots.
 
 The community beta ramdisk (part of the boot partition along with the kernel) contains the following interesting files:
 
