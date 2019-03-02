@@ -52,3 +52,7 @@ It would be nice to work out the random rebooting/freezing, which interestingly 
 Nikita suggested it might be related to a deadlock in our mishmash X+sleep environment, having watched this old video about [how crazy X11 is](https://m.youtube.com/watch?v=RIctzAQOe44) I'm slightly more inclined to say maybe we just cut our losses and move with the times and go to Wayland, particularly as we want to be battery efficient. I'm assuming that we'd be able to take some of the work from sailfish/[wlroots](https://github.com/NotKit/wlroots) for that? And possibly work with them to get the external display stuff working too? (assuming they are planning on supporting that). Or move to [fyne.io](http://fyne.io) which is rumoured to be also targeting Wayland on Gemini also.
 
 There has been no progress on this so I suspect this is now scheduled for post TP3.
+
+## Moving to LVM
+
+The latest sailfish images have moved to using LVM, see [SailfishLVM](SailfishLVM)
