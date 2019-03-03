@@ -51,8 +51,12 @@ telnet 192.168.2.15 23
 To see what went wrong.
 
 #### Rebooting kernel
+Check the /proc/last_kmsg which contains the last boots kernel log circular buffer
 
-Check the /proc/last_kmsg
-
-### Uart for Debuggung
+### Uart for debugging
 https://www.oesf.org/forum/index.php?showtopic=35013 has some pictures from the uart. Attention: 1.8V!
+
+Can also be connected via the USB port with a modified cable.
+
+## Halium / Android lxc container debugging
+You can use /system/bin/logcat to list logging from the android side.
