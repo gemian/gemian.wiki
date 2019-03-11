@@ -6,7 +6,7 @@ KDE Neon tracks the latest KDE software and builds upon the latest Ubuntu LTS.
 
 Basic ubuntu + a couple of neon apps will use 2.5GB of disk.
 
-Install lxc:
+Install lxc and dnsmasq:
 > sudo apt-get install lxc dnsmasq
 
 Create /etc/default/lxc-net with the following:
@@ -34,6 +34,12 @@ ubuntu - xenial - amd64
 This will have made your container in:  
 > /var/lib/lxc/neon/  
 
+You'll need to edit the config:  
+> sudo nano /var/lib/lxc/neon/config
+
+Add:  
+> lxc.aa_allow_incomplete = 1
+
 Some useful commands to check things are all good:  
 > sudo lxc-ls  
 > sudo lxc-info --name neon  
@@ -42,7 +48,7 @@ Start the container:
 > sudo lxc-start --name neon --logfile /home/[USER]/lxc_neon.log --logpriority DEBUG
 
 Enter the container:  
-> sudo lxc-attach --name neonvm
+> sudo lxc-attach --name neon
 
 Install some packages:
 > root@neon:/# apt-get install nano dbus-x11 openssh-client
