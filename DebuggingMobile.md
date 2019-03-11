@@ -7,7 +7,13 @@ Recent testing indicates that ofono needs a kick each time the device is reboote
 ```
 sudo systemctl restart ofono
 ```
-Followed by waiting 20 seconds seems to do the trick.
+Followed by waiting 20 seconds seems to do the trick. You only need to do this if cellular is missing from the list in Connman UI.
+
+For the orientation detection to work you have to give it a kick (kill the sensorservice - it'll auto restart, tell pulse audio to restart to so that it notices the sensor service):
+```
+sudo pkill -f sensorservice
+pulseaudio -k
+```
 
 ### on Device
 
@@ -22,25 +28,15 @@ sudo groupadd -g 1001 radio
 sudo useradd -u 1001 -g 1001 -s /usr/sbin/nologin radio
 ```
 
-Update system.img (contains the android components that run in the lxc container)
-```
-TODO
-```
-
 If you needed to add the groups, then a system reboot may be needed, or at least restarting more than just ofono.
 
-Then enable ofono:
+Update system.img (contains the android components that run in the lxc container)
 ```
-sudo systemctl enable ofono
-sudo systemctl start ofono
+sudo apt install gemian-system
 ```
+You definitely need to restart if the system.img has been changed.
 
-It may take a restart, check if cellular appears in cmst or not:
-```
-sudo systemctl restart ofono
-```
-
-Then setup ofono:
+Then setup ofono (uncertain if this is needed):
 ```
 ofono-setup
 ```
