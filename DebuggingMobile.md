@@ -9,7 +9,7 @@ sudo systemctl restart ofono
 ```
 Followed by waiting 20 seconds seems to do the trick. You only need to do this if cellular is missing from the list in Connman UI.
 
-For the orientation detection to work you have to give it a kick (kill the sensorservice - it'll auto restart, tell pulse audio to restart to so that it notices the sensor service):
+For the orientation detection to work you have to give it a kick after each device reboot. Kill the sensorservice - it'll auto restart, tell pulse audio to restart to so that it notices the sensor service:
 ```
 sudo pkill -f sensorservice
 pulseaudio -k
