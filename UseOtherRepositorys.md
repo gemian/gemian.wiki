@@ -75,11 +75,11 @@ Update /var/lib/lxc/neon/config to add mount points for X (on host system):
 > lxc.mount.entry =/home/[USER]/.Xauthority home/[USER]/.Xauthority none rw,bind,create=file 0 0
 
 Restart container:
-> sudo lxc-stop --name neonvm  
-> sudo lxc-start --name neonvm --logfile /home/[USER]/lxc_neonvm.log --logpriority DEBUG
+> sudo lxc-stop --name neon  
+> sudo lxc-start --name neon --logfile /home/[USER]/lxc_neon.log --logpriority DEBUG
 
 Re enter container:
-> sudo lxc-attach --name neonvm
+> sudo lxc-attach --name neon
 
 Switch to user ubuntu:
 > su ubuntu
