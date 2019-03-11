@@ -7,7 +7,7 @@ KDE Neon tracks the latest KDE software and builds upon the latest Ubuntu LTS.
 Basic ubuntu + a couple of neon apps will use 2.5GB of disk.
 
 Install lxc:
-> sudo apt-get install lxc
+> sudo apt-get install lxc dnsmasq
 
 Create /etc/default/lxc-net with the following:
 
