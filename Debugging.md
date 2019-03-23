@@ -27,12 +27,22 @@ busctl introspect org.freedesktop.login1 /org/freedesktop/login1/session/self
 sudo dbus-send --system --dest=net.connman --type=method_call --print-reply / net.connman.Manager.GetProperties
 ```
 
-Stuck at Bootloader Screen? Check Xorg logs for errors:
+#### Stuck at Bootloader Screen?
+
+Check Xorg logs for errors:
 First, plug the USB-C cable into the left side of the Gemini and attach the USB-A end to a Linux machine. On the linux machine, in a terminal, run `ssh gemini@10.15.19.82` , then log in with your normal gemini user. From there:
 ```
 cat /var/log/Xorg.0.log
 ```
 You may need to try booting a few times to be able to get in.
+
+#### Connection dropping whilst debugging
+
+You can also connect over the USB cable:
+```
+ssh -Y gemini@10.15.19.82
+```
+The "-Y" option allows X11 apps to tunnel to the local desktop over the ssh session. (Useful later.)
 
 ### Kernel debugging
 
