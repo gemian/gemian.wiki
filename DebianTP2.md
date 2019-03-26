@@ -12,7 +12,7 @@ The default user is gemini, and the password gemini.
 
 ## More disk space
 
-The image has minimal head room so the first thing to do is to on-line resize your root file system to make full use of the space on the partition:
+The image has minimal head room so the first thing to do is to on-line resize your root file system to make full use of the space on the partition, (note that the newer boot images do this for you so it may not be needed):
 ```
 df -h
 ```
