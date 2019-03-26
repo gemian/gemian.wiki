@@ -64,7 +64,7 @@ You need to install connman-plugin-suspend-wmtwifi to avoid this:
 sudo apt install connman-plugin-suspend-wmtwifi
 ```
 
-Turns out this plugin just stops the repeated reconnection's to wifi. It still eats lots of battery.
+Turns out this plugin just stops the repeated re-connection's to wifi. It still eats lots of battery.
 
 ## Volume control
 
@@ -98,12 +98,16 @@ xkbset sticky -twokey -latchlock
 
 ### Update your kernel
 
-We've started work on adding kernel updates via apt. So you can now:
+We've started work on adding kernel updates via apt. So you can now install either the built in modules version:
 ```
 sudo apt install gemini-kernel-image-3.18
 ```
+Or the loadable modules version:
+```
+sudo apt install gemian-modular-kernel
+```
 
-Currently there is no way of knowing which kernel was used to boot the current boot so you have to manually install the kernel to the relevant partition (boot/boot2/boot3).
+People who have recently flashed with the updated bootloader will be suggested a single line to update the booted kernel, for others there is no way of knowing which kernel was used to boot so you have to manually install the kernel to the relevant partition (boot/boot2/boot3). Once we have enough positive feedback from our kernels we'll make the new bootloader case do the kernel update for you.
 
 ```
 sudo dd if=/usr/share/kernel/linux-boot.img of=/dev/disk/by-partlabel/boot*
