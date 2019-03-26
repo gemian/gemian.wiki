@@ -10,6 +10,8 @@ You should select your keyboard layout from the login screen, you only need to d
 
 The default user is gemini, and the password gemini.
 
+You can personalise your device to use your own choice of username by using the 'sudo adduser' command (this will give your new user a uid in the valid range avoiding the clash with lxc android system image values, other ways of adding users will probably give a user account that wont be listed on the login screen).
+
 ## More disk space
 
 The image has minimal head room so the first thing to do is to on-line resize your root file system to make full use of the space on the partition, (note that the newer boot images do this for you so it may not be needed):
