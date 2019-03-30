@@ -90,7 +90,7 @@ Best of luck.
 
 ##### Network provisioning
 
-Ofono supports automatically performing some provisioning tasks (configuring APNs, etc.) using an XML file that identifies network settings for different providers.  To take advantage of this, save [serviceproviders.xml](https://git.merproject.org/mer-core/mobile-broadband-provider-info/master/mobile-broadband-provider-info/serviceproviders.xml) to `/usr/share/mobile-broadband-provider-info/serviceproviders.xml` before trying to set up mobile data.
+Ofono supports automatically performing some provisioning tasks (configuring APNs, etc.) using an XML file that identifies network settings for different providers.  To take advantage of this, save [serviceproviders.xml](https://git.merproject.org/mer-core/mobile-broadband-provider-info/blob/master/mobile-broadband-provider-info/serviceproviders.xml) to `/usr/share/mobile-broadband-provider-info/serviceproviders.xml` before trying to set up mobile data.
 
 #### Calls
 
