@@ -92,14 +92,6 @@ Best of luck.
 
 Ofono supports automatically performing some provisioning tasks (configuring APNs, etc.) using an XML file that identifies network settings for different providers.  To take advantage of this, save [serviceproviders.xml](https://git.merproject.org/mer-core/mobile-broadband-provider-info/master/mobile-broadband-provider-info/serviceproviders.xml) to `/usr/share/mobile-broadband-provider-info/serviceproviders.xml` before trying to set up mobile data.
 
-##### Logs
-
-Several components related to the radio
-
-##### Network-specific settings
-
-###### AT&T US
-
 #### Calls
 
 You can use 'dialer-app' to make calls, and incoming calls launch a lxqt message box. When logged into the device you need to tap the OK button to answer the call, the dropdown on the notification is known to be broken. When the device is closed/lock screen active you can answer calls with the silver button (and also hangup).
