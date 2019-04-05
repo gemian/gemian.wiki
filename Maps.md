@@ -10,6 +10,6 @@ Key features:
 
 ## Some suggestions from folks
 
-* [Navit](https://wiki.openstreetmap.org/wiki/Navit)
+* [Navit](https://wiki.openstreetmap.org/wiki/Navit) | [Source](https://github.com/navit-gps/navit/)
 * [Pure Maps](https://github.com/rinigus/pure-maps)
 * [OSM Scout](https://github.com/Karry/osmscout-sailfish)
