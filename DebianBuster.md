@@ -34,7 +34,7 @@ Then nab the latest debian sources and compare the debian directories for any ch
 
 ## New QT
 
-Note, this shouldn't be a problem in the future: https://tracker.debian.org/news/1004843/accepted-qtbase-opensource-src-5112dfsg-8-source-amd64-all-into-experimental-experimental/
+Note, this shouldn't be a problem in the future: https://tracker.debian.org/news/1004843/accepted-qtbase-opensource-src-5112dfsg-8-source-amd64-all-into-experimental-experimental/ - scrub that they dropped it - https://lists.debian.org/debian-devel/2018/11/msg00557.html
 
 This involves nabbing the latest debian sources:
 
