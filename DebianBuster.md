@@ -47,7 +47,7 @@ Moving the .git folders from checked out gemian repositories into the relevant f
 
 Check that back in and kick off a jenkins build.
 
-After updating to a new version you'll probably need to rebuild a few other things too: qtsystems, qtpim, ubuntu-ui-toolkit. When there is a new version number (likely to cause a ABI break), also rebuild sddm, qtfeedback, history-service, telephony-service, messaging, dialer, etc.
+After updating to a new version you'll probably need to rebuild a few other things too: qtsystems, qtpim, ubuntu-ui-toolkit. When there is a new version number (likely to cause a ABI break), also rebuild sddm, qtfeedback, qtubuntu-sensors, history-service, telephony-service, messaging, dialer, etc.
 
 ## New pulseaudio
 
