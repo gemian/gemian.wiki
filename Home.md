@@ -1,6 +1,6 @@
 Welcome to the Gemian (Gemini-Keyboard-Apps) - wiki
 
-The wiki is for those who want to get involved in the project and help out, for people who are interested in keeping up-to date with the Debian image updates see [DebianTP](DebianTP) or if just want to try out the apps you should check the main project site: [Gemian - Gemini Keyboard Apps](http://gemian.thinkglobally.org/)
+The wiki is for those who want to get involved in the project and help out, for people who are interested in keeping up-to date with the Debian image updates see [DebianTP3](DebianTP3) or if just want to try out the apps you should check the main project site: [Gemian - Gemini Keyboard Apps](http://gemian.thinkglobally.org/)
 
 # Debian Linux
 
@@ -14,7 +14,7 @@ This project is focused on Debian 9 (stretch) and working towards also supportin
 
 Planet have released the a new dual boot image with updated Android and the same first Debian image, see [Gemini_Firmware](http://support.planetcom.co.uk/index.php/Gemini_Firmware).
 
-Please add any useful info here: [Debian TP](DebianTP)
+Please add any useful info here: [Debian TP3](DebianTP3)
 
 # Implementation
 
