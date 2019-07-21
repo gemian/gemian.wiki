@@ -115,6 +115,19 @@ People who have recently flashed with the updated bootloader will be suggested a
 sudo dd if=/usr/share/kernel/linux-boot.img of=/dev/disk/by-partlabel/boot*
 ```
 
+## Connman
+
+Since Android is generating a new mac address for your wifi interface at every reboot and Connman is storing the mac address in its services you would need to enter your wifi passwords every time you reboot.
+
+Fortunately there is a way to lock the mac address.
+
+1) install hexedit: `sudo apt install hexedit`
+2) `sudo hexedit /nvdata/APCFG/APRDEB/WIFI` and set a mac address in bytes 04-09 (mind that the base is 0, so it starts at the 5th byte) of the first row (0)
+3) set the i attr on the file: `sudo chattr +i /nvdata/APCFG/APRDEB/WIFI`
+
+This will lock down the mac address.
+
+see: [Firmware causes wifi mac address change on reboot](https://www.oesf.org/forum/index.php?showtopic=35810&st=0&p=292144&#entry292144)
 ## Backports
 
 The packages in stretch are sometimes a bit old, so it can be handy to add backports repositories, see [Debian Backports](https://backports.debian.org/Instructions/) for full instructions.
