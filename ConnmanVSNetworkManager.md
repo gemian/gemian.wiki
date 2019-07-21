@@ -25,6 +25,8 @@ Currently works for WiFi and mobile data.
 
 Still need to implement incoming call detection & answering abilities.
 
+See about [locking down the mac address](https://github.com/gemian/gemini-keyboard-apps/wiki/DebianTP3#connman) so you don't need to enter your wifi password at every reboot.
+
 ## NetworkManager
 
 Currently works for WiFi but in the transition from connman you can get a confused /etc/resolv.conf that may need to be removed.
