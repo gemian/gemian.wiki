@@ -11,4 +11,11 @@ xss-lock gemian-lock &
 ```
 
 # Power management
+1.9% battery drain per hour when
+- screen off
+- wifi off
+- bluetooth off
+
+`systemctl suspend` is unstable - logs need to be analyzed as well.
+
 # Xmobar
