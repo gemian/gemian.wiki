@@ -1,3 +1,5 @@
+xmonad is a dynamically tiling X11 window manager. The Gemini PDA screen is quite wide, so xmonad seems to be a very good fit for windows management.
+ 
 # Installation
 Install Xmonad as root:
 ```
