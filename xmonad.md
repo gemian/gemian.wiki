@@ -20,4 +20,7 @@ xss-lock gemian-lock &
 
 `systemctl suspend` is unstable - logs need to be analyzed as well.
 
+## PowerTOP
+Not working.
+
 # Xmobar
