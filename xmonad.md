@@ -24,3 +24,12 @@ xss-lock gemian-lock &
 Not working - complains about MSR missing.
 
 # Xmobar
+Not working
+- wireless essid
+- battery percentage
+
+Works
+- cpu percentage
+- memory
+- date
+- ac on/off
