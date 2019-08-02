@@ -27,9 +27,9 @@ Not working - complains about MSR missing.
 Not working
 - wireless essid
 - battery percentage
+- ac on/off
 
 Works
 - cpu percentage
 - memory
 - date
-- ac on/off
