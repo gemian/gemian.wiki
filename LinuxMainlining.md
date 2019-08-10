@@ -14,6 +14,7 @@ There are already some Linux trees:
   * https://github.com/ali1234/linux-gemini - with possible history attached
 
 # Resources
+  * https://mtk.bcnfs.org/doku.php?id=linux_mainline_effort - grid of mainline work for mediatek chips
   * https://en.wikichip.org/wiki/mediatek/helio/mt6797x
   * http://www.awinic.com.cn/download.php?id=upload/1525315520_.pdf (AW9120.pdf - LED controller)
   * http://mtk.bcnfs.org - effort for mainlining MTK stuff
