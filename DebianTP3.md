@@ -37,6 +37,17 @@ sudo dpkg-reconfigure locales
 ```
 eg for the UK - en_GB.UTF-8.
 
+## Libreoffice
+
+Due to some peculiarity in the system image creation by multistrap our libreoffice installs get their diverts muddled, if you get issue on upgrading with it complaining about libreoffice do the following:
+
+```
+cd /var/cache/apt/archives
+sudo dpkg --force-all -i libreoffice*.deb
+```
+
+This basically forces a reinstall of all the libreoffice debian packages.
+
 ## Connman
 
 Since Android is generating a new mac address for your wifi interface at every reboot and Connman is storing the mac address in its services you would need to enter your wifi passwords every time you reboot.
