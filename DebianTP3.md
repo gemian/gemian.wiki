@@ -39,7 +39,7 @@ eg for the UK - en_GB.UTF-8.
 
 ## Libreoffice
 
-Due to some peculiarity in the system image creation by multistrap our libreoffice installs get their diverts muddled, if you get issue on upgrading with it complaining about libreoffice do the following:
+Due to some peculiarity in the system image creation by multistrap our libreoffice installs get their diverts muddled, if you get an issue on upgrading with it complaining about libreoffice do the following:
 
 ```
 cd /var/cache/apt/archives
