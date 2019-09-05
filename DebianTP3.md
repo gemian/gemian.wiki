@@ -2,7 +2,22 @@
 
 This is basically just TP1+TP2 + all the updates.
 
-There are still some things you need to do and some you might like to do:
+## Update the bootloader
+
+The official release of this image came along with the update to Android 8.1, unfortunately this meant we lost the changes to allow flashing to the primary boot partition and the inclusion of the bootpartition selected in the cmdline for the kernel.
+
+If you want these features you should swap the boot loader which you can do with a 'download only' where you untick all the partitions except for 'lk' in the flash tool and just flash the one partition.
+
+You will first need to fetch and swap the little kernel boot loader in use:
+```
+wget https://gemian.thinkglobally.org/system/lk_s.img-android8
+mv lk_s.img lk_s.img.original
+mv lk_s.img-android8 lk_s.img
+```
+
+Then if you've already flashed the multi-boot option you can do the 'download only' flash after only selecting the lk partition (you must use the same scatter/configuration text file as when you last did a 'firmware upgrade'). Or if you've not then do as per the regular instructions for a 'firmware upgrade' to repartition for the multi-boot option.
+
+There are still some other things you need to do and some you might like to do:
 
 ## First login
 
