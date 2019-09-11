@@ -74,7 +74,7 @@ echo 100 | sudo tee --append /sys/class/timed_output/vibrator/enable
 
 # Proprietary/GPIO connections
 
-##MT6631
+## MT6631
 This is a local connectivity RF chip
 ### Wifi Low power mode
 Currently with WiFi enabled the battery life is unacceptably low, mainly due to continual reconnection of WiFi whilst the device is supposed to be sleeping. This is something we need to work on, some MediaTek info to follow:
@@ -83,5 +83,5 @@ https://en.forum.labs.mediatek.com/t/lowest-power-wifi-configuration-mt7697/2436
 
 https://docs.labs.mediatek.com/resource/mt7687-mt7697/en/tutorials/low-power-mode-and-power-measurement#LowPowerModeandPowermeasurement-Concept
 
-##MT6176
+## MT6176
 This is the cellular RF chip
