@@ -24,7 +24,7 @@ echo 1 0 1 0 > /proc/aw9120_operation
 echo 4 0 0 2 > /proc/aw9120_operation
 echo 7 0 2 > /proc/aw9120_operation
 ```
-Format LED# R G B, where R/G/B are 1-3 (android kernel), 1-9 ([gemian patched kernel](https://github.com/gemian/gemini-keyboard-apps/wiki/DebianTP2#update-your-kernel))
+Format LED# R G B, where R/G/B are 1-3 (android kernel), 1-9 ([gemian patched kernel](DebianTP2#update-your-kernel))
 
 LED next to power LED:
 ```
