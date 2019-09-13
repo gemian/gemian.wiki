@@ -1,5 +1,7 @@
 Many interesting bits of hardware are included inside the device, this page is for documenting any interesting snippets of info about them, links to data-sheets etc.
 
+For an overview of the chip 96 boards has a spec: https://www.96boards.org/documentation/consumer/mediatekx20/additional-docs/docs/MT6797_Functional_Specification_V1_0.pdf
+
 # i2c bus
 Hardware attached to the i2c bus can be easily listed as follows: 
 ```
