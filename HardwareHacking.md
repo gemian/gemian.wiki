@@ -8,40 +8,48 @@ Hardware attached to the i2c bus can be easily listed as follows:
 cat /sys/class/i2c-adapter/i2c-*/*/name
 ```
 
-On the gemini this gives:
-```
-fusb301a
-speaker_amp
-rt9466
-strobe_main
-sw_charger
-buck_boost
-fusb301
-msensor_mmc3530
-i2c_lcd_bias
-alsps
-humidity
-gsensor_bmi160
-gyro_bmi160
-gsensor
-gyro
-barometer
-camera_main
-camera_main_af
-camera_sub_af
-aw9120_led
-camera_sub
-sii9022_hdmi
-siiedid
-solomon_touch
-cap_touch
-nfc
-aw9523_key
-vproc_buck
-rt5735-regulator
-vgpu_buck
-camera_main_hw
-```
+This gives:
+
+| Gemini PDA  | Cosmo Communicator |
+| ------------- | ------------- |
+| fusb301a | fusb301a |
+| speaker_amp |  |
+| rt9466 |  |
+| strobe_main |  |
+| sw_charger |  |
+| buck_boost |  |
+| fusb301 | usb_type_c |
+| msensor_mmc3530 | msensor |
+| i2c_lcd_bias |  |
+| alsps | alsps |
+| humidity |  |
+| gsensor_bmi160 |  |
+| gyro_bmi160 |  |
+| gsensor |  |
+| gyro |  |
+| barometer | barometer |
+| camera_main | camera_main |
+| | camera_main_eeprom |
+| camera_main_af | camera_main_af |
+| camera_sub_af | camera_sub |
+| aw9120_led |  |
+| camera_sub | camera_sub_eeprom |
+| sii9022_hdmi | sii9022_hdmi |
+| siiedid | siiedid |
+| solomon_touch | solomon_touch |
+| cap_touch | cap_touch |
+| nfc | nfc |
+| aw9523_key | aw9523_key |
+| | aw9524_key |
+| vproc_buck |  |
+| rt5735-regulator | subpmic_pmu |
+| vgpu_buck |  |
+| camera_main_hw | camera_main_two |
+| | camera_main_two_eep |
+| | ccu_sensor_i2c_main |
+| | ccu_sensor_i2c_sub_ |
+| | camera_main_two_af |
+
 
 ## aw9120_led
 This is the led controller, we now have good access to this hardware see [LEDs](LEDs)
