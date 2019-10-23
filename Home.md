@@ -1,4 +1,4 @@
-Welcome to the Gemian (Gemini-Keyboard-Apps) - wiki
+Welcome to the Gemian (Gemini/Cosmo Debian) - wiki
 
 The wiki is for those who want to get involved in the project and help out, for people who are interested in keeping up-to date with the Debian image updates see [DebianTP3](DebianTP3) or if just want to try out the apps you should check the main project site: [Gemian - Gemini Keyboard Apps](http://gemian.thinkglobally.org/)
 
@@ -6,7 +6,7 @@ The wiki is for those who want to get involved in the project and help out, for 
 
 This project is focused on improving the Linux user experience for all the available input methods Keyboard+Touch+Mouse. So that we can remain within the Linux side all the time. Switching OS's would result in for example broken text message conversations with messages stored in a different place based upon which OS was booted at the time of message reception.
 
-The Gemini device is shipping without Linux, but with an installer to let us install it later. Currently the Debian/Kali/Sailfish images are publicly available, with UBPorts/PostMarketOS images circulating by private beta for those that are interested in trying them out as they are not considered usable for daily tasks.
+The Gemini device is shipping without Linux, but with an installer to let us install it later. Currently the Debian/Kali/Sailfish images for Gemini are publicly available, with UBPorts/PostMarketOS images circulating by private beta for those that are interested in trying them out as they are not considered usable for daily tasks.
 
 This project is focused on Debian 9 (stretch) and working towards also supporting Debian 10 (buster) as we like the idea of having full desktop apps available when mouse and screen are available, but also having a set of nice small screen keyboard friendly apps when on the move.
 
