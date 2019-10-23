@@ -29,11 +29,10 @@ This gives:
 | gyro |  |
 | barometer | barometer |
 | camera_main | camera_main |
-| | camera_main_eeprom |
 | camera_main_af | camera_main_af |
-| camera_sub_af | camera_sub |
+| camera_sub_af |  |
 | aw9120_led |  |
-| camera_sub | camera_sub_eeprom |
+| camera_sub | camera_sub |
 | sii9022_hdmi | sii9022_hdmi |
 | siiedid | siiedid |
 | solomon_touch | solomon_touch |
@@ -49,6 +48,8 @@ This gives:
 | | ccu_sensor_i2c_main |
 | | ccu_sensor_i2c_sub_ |
 | | camera_main_two_af |
+| | camera_main_eeprom |
+| | camera_sub_eeprom |
 
 
 ## aw9120_led
