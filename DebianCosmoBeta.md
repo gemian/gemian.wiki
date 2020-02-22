@@ -1,5 +1,6 @@
 Bugs that would be good to fix:
 
+* Change the default user from gemini to either gemian (we are keeping the project name), or cosmo (keep with device name)
 * Have to tap tiny 'ok' button on login
 * Repository certification - On gemini we had a signed repo and included the keys in the default install, the new repo is lacking this
 * The _apt user has to be removed
