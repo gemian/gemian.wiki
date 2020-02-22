@@ -5,3 +5,15 @@ Bugs that would be good to fix:
 * The _apt user has to be removed
 * The automatically set time came up as 14th Feb 2019 when it was in fact 22nd Feb 2020 - It has to manually set correctly before apt will work
 * The adding of the selected boot partition to the cmdline appears to be duplicated along with the verified boot state: (androidboot.verifiedbootstate=green androidboot.bootpartition=DEBIAN_KDE androidboot.verifiedbootstate=green androidboot.bootpartition=DEBIAN_KDE)
+
+
+## General Config
+
+### Locales
+
+Locales are not installed so needs installing:
+```
+sudo apt-get install locales
+sudo dpkg-reconfigure locales
+```
+You'll want to pick your language choice.UTF8 rather than the other options, eg en_GB.UTF-8.
