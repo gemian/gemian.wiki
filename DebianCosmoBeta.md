@@ -1,7 +1,7 @@
 Bugs that would be good to fix:
 
-* Change the default user from gemini to either gemian (we are keeping the project name), or cosmo (keep with device name)
-* Have to tap tiny 'ok' button between login and getting to the session
+* Change the default user from gemini to either gemian (we are keeping the project name), or cosmo (keep with device name) - [Fixed](https://github.com/gemian/gemian-debos-recipes/commit/4ec3b61eb076dfc07f1bda89f70a84ecb7464140)
+* Have to tap tiny 'ok' button between login and getting to the session - Pick plasma as session to avoid
 * Repository certification - On gemini we had a signed repo and included the keys in the default install, the new repo is lacking this
 * The _apt user has to be removed
 * The automatically set time came up as 14th Feb 2019 when it was in fact 22nd Feb 2020 - It has to manually set correctly before apt will work - even installing ntp and selecting the right timezone fails to get it to work automatically
