@@ -2,6 +2,42 @@ Building Gemian kernel for Gemini PDA used to be done outside of Debian packagin
 
 We have now also got a 'packaging' and 'native' branches for two versions of the kernel source that let you compile the kernel on an amd64 (packaging branch) or arm64 (native branch). So you can ignore the following and just do a regular 'debuild -b -uc -us' after pulling down the relevant branch and dependencies.
 
+## Kernel addresses
+
+These can be extracted from a boot.img file using the [bootimgtool](https://github.com/vianney/bootimgtool) on an known good boot image with '-i'.
+
+### Gemini PDA
+
+| | Address | Offset |
+| ------------- | ------------- | ------------- |
+| Page size | 2048 | |
+| Kernel load address       | 0x40080000 |  |
+| Ramdisk load address      | 0x45000000 | 0x04f80000 |
+| Second stage load address | 0x40f00000 | 0x00e80000 |
+| Device tree load address  | 0x00000000 |  |
+| Tags load address         | 0x44000000 | 0x03f80000 |
+
+Giving an example mkbootimg line:
+```
+  mkbootimg --kernel Image.gz-dtb --ramdisk initrd.img-gemini.cpio.gz --base 0x40080000 --second_offset 0x00e80000 --cmdline "bootopt=64S3,32N2,64N2 log_buf_len=4M" --kernel_offset 0x00000000 --ramdisk_offset 0x04f80000 --tags_offset 0x03f80000 --pagesize 2048 -o linux-boot.img
+```
+
+### Cosmo Communicator
+
+| | Address | Offset |
+| ------------- | ------------- | ------------- |
+| Page size | 2048 | |
+| Kernel load address       | 0x40080000 |  |
+| Ramdisk load address      | 0x55000000 | 0x14f80000 |
+| Second stage load address | 0x40f00000 | 0x00e80000 |
+| Device tree load address  | 0x00000000 |  |
+| Tags load address         | 0x54000000 | 0x13f80000 |
+
+Giving an example mkbootimg line:
+```
+  mkbootimg --kernel Image.gz-dtb --ramdisk initrd.img-gemini.cpio.gz --base 0x40080000 --second_offset 0x00e80000 --cmdline "bootopt=64S3,32N2,64N2 log_buf_len=4M" --kernel_offset 0x00000000 --ramdisk_offset 0x14f80000 --tags_offset 0x13f80000 --pagesize 2048 -o linux-boot.img
+```
+
 ## Compiling the kernel common steps
 First, you should clone the kernel repository:
 
