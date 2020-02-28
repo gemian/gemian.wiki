@@ -8,6 +8,7 @@ Bugs that would be good to fix:
 * The adding of the selected boot partition to the cmdline appears to be duplicated along with the verified boot state: (androidboot.verifiedbootstate=green androidboot.bootpartition=DEBIAN_KDE androidboot.verifiedbootstate=green androidboot.bootpartition=DEBIAN_KDE)
 * Self building of kernels on the device fails due to binfmt support not being in the kernel and one of the kernel build steps being a x86 binary.
 * Kernel modules are not working yet
+* Released kernel sources are lacking wifi drivers, need to figure out how to re-include them
 
 ## General Config
 
