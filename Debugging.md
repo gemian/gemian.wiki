@@ -70,3 +70,10 @@ Can also be connected via the USB port with a modified cable.
 
 ## Halium / Android lxc container debugging
 You can use /system/bin/logcat to list logging from the android side.
+
+## Package building
+
+To test build a package locally on the device before uploading it for build server building.
+```
+debuild -b -uc -us
+```
