@@ -41,6 +41,7 @@ You may need to try booting a few times to be able to get in.
 You can also connect over the USB cable:
 ```
 ssh -Y gemini@10.15.19.82
+ssh -Y cosmo@10.15.19.82
 ```
 The "-Y" option allows X11 apps to tunnel to the local desktop over the ssh session. (Useful later.)
 
