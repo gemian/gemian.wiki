@@ -79,6 +79,31 @@ To test build a package locally on the device before uploading it for build serv
 debuild -b -uc -us
 ```
 
+## KDE specific
+
+### Debugging output from KDE-QT components
+
+You can get logging from KDE components by exporting component specific debug requests, eg:
+
+Debugging shortcut keys
+```
+kill {pid of existing kglobalaccel5 process}
+export QT_LOGGING_RULES=kglobalaccel-runtime.debug=true
+/usr/bin/kglobalaccel5 &
+```
+
+Debugging the power devil:
+```
+kill {pid of existing org_kde_powerdevil process}
+export QT_LOGGING_RULES=powerdevil-runtime.debug=true
+/usr/lib/aarch64-linux-gnu/libexec/org_kde_powerdevil -session {NNNNNN As listed when finding pid NNNNNN}
+```
+
+If ssh'ing in you also need to export the display before the above will work:
+```
+export DISPLAY=:0
+```
+
 ## Cosmo specific
 ### Working on experimental kernels
 On the cosmo installing a kernel package automatically dd's it to the current boot partition. If your working on experimental kernels this might not be what you want.
