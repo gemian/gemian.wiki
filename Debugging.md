@@ -78,3 +78,13 @@ To test build a package locally on the device before uploading it for build serv
 ```
 debuild -b -uc -us
 ```
+
+## Cosmo specific
+### Working on experimental kernels
+On the cosmo installing a kernel package automatically dd's it to the current boot partition. If your working on experimental kernels this might not be what you want.
+The simplest thing todo is to make use of an unused boot partition, eg if you've installed your DEBIAN_KDE kernel to the EMPTY_NORMAL_BOOT_3 (41), and you then want to use EMPTY_NORMAL_BOOT_4 (42) for your experiments you can rename it, then flash the provided installer kernel to it:
+```
+sudo parted /dev/block/mmcblk0 name 42 GEMIAN
+sudo dd if=cosmo-customos-installer/linux-cosmo-boot.img of=/dev/disk/by-partlabel/GEMIAN
+```
+Then after rebooting and selecting that boot partition installing a new experimental kernel will only overwrite that boot partition leaving your DEBIAN_KDE original one selectable if you broke something as a way back in without having to re-run the installer.
