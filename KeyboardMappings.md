@@ -64,4 +64,4 @@ Some keys change the next key pressed:
 | àèìòùỹ | Dead Grave | Fn+Shift+M [key] | Fn+Shift+M [key] |
 | ãẽĩõũỹ | Dead Tilde | Fn+Shift+. [key] | Fn+Shift+. [key] |
 
-Dead indicates that nothing is printed until the next character is typed which will then be modified to apply the modification
+Dead indicates that nothing is printed until the next character is typed which will then be modified to apply the modification. Some can also be added together eg: Fn+Shift+H Fn+Shift+' u => ǘ
