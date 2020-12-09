@@ -55,7 +55,7 @@ Some keys change the next key pressed:
 
 | Key | Name | Gemini PDA  | Cosmo Communicator |
 | --- | ---- | ------------- | ------------- |
-| äëïöüÿẅẗḧẍĉ | Dead Diaeresis | Fn+Shift+H [key] | Fn+Shift+H [key] |
+| äëïöüÿẅẗḧẍ | Dead Diaeresis | Fn+Shift+H [key] | Fn+Shift+H [key] |
 | âêîôûŷŵŝĝĥĵẑĉ | Dead Circumflex | Fn+Shift+J [key] | Fn+Shift+J [key] |
 | ǎěǐǒǔřťšďǧȟǰǩľžčǚň | Dead Caron | Fn+Shift+L [key] | Fn+Shift+L [key] |
 | áéíóúýẃéŕṕśǵjḱĺźćǘńḿ | Dead Acute | Fn+Shift+' [key] | Fn+Shift+' [key] |
