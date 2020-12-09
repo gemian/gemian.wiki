@@ -57,8 +57,8 @@ Some keys change the next key pressed:
 | --- | ---- | ------------- | ------------- |
 | äëïöüÿẅẗḧẍ | Dead Diaeresis | Fn+Shift+H [key] | Fn+Shift+H [key] |
 | âêîôûŷŵŝĝĥĵẑĉ | Dead Circumflex | Fn+Shift+J [key] | Fn+Shift+J [key] |
-| ǎěǐǒǔřťšďǧȟǰǩľžčǚň | Dead Caron | Fn+Shift+L [key] | Fn+Shift+L [key] |
-| áéíóúýẃéŕṕśǵjḱĺźćǘńḿ | Dead Acute | Fn+Shift+' [key] | Fn+Shift+' [key] |
+| ǎěǐǒǔřťšďǧȟǰǩľžčň | Dead Caron | Fn+Shift+L [key] | Fn+Shift+L [key] |
+| áéíóúýẃéŕṕśǵjḱĺźćńḿ | Dead Acute | Fn+Shift+' [key] | Fn+Shift+' [key] |
 | ạẹịọụỵẉṛṭọṣḍḥḳḷẓṿḅṇṃ | Dead Below | Fn+Shift+Z [key] | Fn+Shift+Z [key] |
 | ȧėıȯẏẇṙṫṗṡḋḟġḣȷŀżẋċḃṅṁ | Dead Above | Fn+Shift+X [key] | Fn+Shift+X [key] |
 | àèìòùỹ | Dead Grave | Fn+Shift+M [key] | Fn+Shift+M [key] |
