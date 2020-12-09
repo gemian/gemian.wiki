@@ -1,20 +1,66 @@
-For navigation the following keys are important
+# Keyboard Mappings
 
-* The left / right / up / down arrow keys -> usual navigation function
-* Enter -> open selected
-* Escape -> close dialog
-* Ctrl+[letter] -> access a feature directly
-* Alt/Planet+[letter] -> access a menu option directly
-* Alt-Tab -> usual linux application switching
+For full details of all available keyboard maps for different layouts see full config files:
+* [gemini](https://github.com/gemian/xkeyboard-config/blob/stretch/symbols/planet_vndr/gemini)
+* [cosmo](https://github.com/gemian/xkeyboard-config/blob/stretch/symbols/planet_vndr/cosmo)
 
-The Gemini has various feature buttons printed on the keyboard Volume/Brightness/Flight mode etc we should aim to support these.
+## Non-latin characters
 
-Some useful defines: https://cgit.freedesktop.org/xorg/proto/x11proto/tree/XF86keysym.h
+For keyboard that have both Latin and native characters you pick your language variant, eg for Gemini Russia (Cyrillic) or Cosmo Japanese (Kana):
+```
+setxkbmap -model planetgemini -layout ru
+setxkbmap -model planetcosmo -layout jp
+```
 
-We need a key to launch the app launcher, under Android this will be the Planet key but as this doubles as the Alt key on linux and we wish to support the normal usage of full range of desktop linux applications we cannot borrow that key. Currently thinking Fn+Ctrl will be used to launch the app launcher, then arrow keys then enter to select.
+You then have two groups working with simultaneous pressing of both left and right shift keys being how you swap between which is the active group. 
 
-We also need F1-F12 for some legacy apps, though no Gemian apps will use them. Given that we want the usual functions of Ctrl-Alt-Shift keys, and the Fn+Ctrl is used for the more frequently performed Super/Windows/AppLauncher function, and Fn+Alt has things printed on it (hangup etc) the only remaining combination of modifier keys is Fn+Ctrl+Shift these are all in the same corner so should be 2 or 3 finger mash-able with one hand with the other selecting the 1-0 keys to give us f1-f10, f11/f12 could flow down to P+~?
+## Extra keys
 
-Looks like we are going the xkb way: https://github.com/gemian/xkeyboard-config/blob/stretch/symbols/planet_vndr/gemini
+Some useful to know extra keys defined above those printed on the keys.
 
-Could also have a long press pop over accent selection, this should apply to all keyboard variants. The XKB way is to have 'dead keys' that emit no character themselves but cause the next key to have the accent applied. Even if you don't usually have any need for a specific accented character in your language you might be referring to a friend who's name has an accent, uncertain how this would be achieved, xkb offers 'groups' that let you switch from for example the vertically slices of letters printed on the keyboards. These groups are used for layouts where the keyboard has two sets of letters printed on it, pressing both shift keys at the same times changes the group.
+| Key | Name | Gemini PDA  | Cosmo Communicator |
+| --- | ---- | ------------- | ------------- |
+| Ω | Greek OMEGA | Fn+Shift+Q | Fn+Shift+Q |
+| Ł | L stroke | Fn+Shift+W | Fn+Shift+W |
+| ™ | Trademark | Fn+Shift+E | Fn+Shift+E |
+| ® | Registered | Fn+Shift+R | Fn+Shift+R |
+| ¥ | Yen | Fn+Shift+T | Fn+Shift+T |
+| → | Right Arrow | Fn+Shift+Y | Fn+Shift+Y |
+| ← | Left Arrow | Fn+y | Fn+y |
+| ↑ | Up Arrow | Fn+Shift+U | Fn+Shift+U |
+| ↓ | Down Arrow | Fn+u | Fn+u |
+| ± | Plus Minus | Fn+Shift+I | Fn+Shift+I |
+| Ø | Ooblique | Fn+Shift+O | Fn+Shift+O |
+| Þ | Thorn | Fn+Shift+P | Fn+Shift+P |
+| Æ | AE | Fn+Shift+A | Fn+Shift+A |
+| § | Section | Fn+Shift+S | Fn+Shift+S |
+| ß | S Sharp | Fn+s | Fn+s |
+| Ð | ETH | Fn+Shift+D | Fn+Shift+D |
+| ª | Ord Feminine | Fn+Shift+F | Fn+Shift+F |
+| Ŋ | ENG | Fn+Shift+G | Fn+Shift+G |
+| ŋ | eng | Fn+g | Fn+g |
+| ° | Degree | Fn+Shift+K | Fn+Shift+K |
+| ÷ | Division | Fn+h | Fn+h |
+| « | Guillemot Left | Fn+z | Fn+z |
+| » | Guillemot Right | Fn+x | Fn+x |
+| © | Copyright | Fn+Shift+C | Fn+Shift+C |
+| ‘ | Left Single Quote | Fn+Shift+V | Fn+Shift+V |
+| ’ | Right Single Quote | Fn+Shift+B |  |
+| ¡ | Exclaim Down | Fn+Shift+n |  |
+| ☺ | U263A | Fn+. | Fn+. |
+| × | Multiply | Fn+Shift+, | Fn+Shift+, |
+
+Some keys change the next key pressed:
+
+| Key | Name | Gemini PDA  | Cosmo Communicator |
+| --- | ---- | ------------- | ------------- |
+| äëïöüÿẅẗḧẍĉ | Dead Diaeresis | Fn+Shift+H [key] | Fn+Shift+H [key] |
+| âêîôûŷŵŝĝĥĵẑĉ | Dead Circumflex | Fn+Shift+J [key] | Fn+Shift+J [key] |
+| ǎěǐǒǔřťšďǧȟǰǩľžčǚň | Dead Caron | Fn+Shift+L [key] | Fn+Shift+L [key] |
+| áéíóúýẃéŕṕśǵjḱĺźćǘńḿ | Dead Acute | Fn+Shift+' [key] | Fn+Shift+' [key] |
+| ạẹịọụỵẉṛṭọṣḍḥḳḷẓṿḅṇṃ | Dead Below | Fn+Shift+Z [key] | Fn+Shift+Z [key] |
+| ȧėıȯẏẇṙṫṗṡḋḟġḣȷŀżẋċḃṅṁ | Dead Above | Fn+Shift+X [key] | Fn+Shift+X [key] |
+| àèìòùỹ | Dead Grave | Fn+Shift+M [key] | Fn+Shift+M [key] |
+| ãẽĩõũỹ | Dead Tilde | Fn+Shift+. [key] | Fn+Shift+. [key] |
+
+Dead indicates that nothing is printed until the next character is typed which will then be modified to apply the modification
