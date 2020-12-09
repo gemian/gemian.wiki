@@ -20,6 +20,7 @@ Some useful to know extra keys defined above those printed on the keys.
 
 | Key | Name | Gemini PDA  | Cosmo Communicator |
 | --- | ---- | ------------- | ------------- |
+| F1-F10 | Function Keys | Fn+Shift+1 - 10 | Fn+Shift+1 - 10 |
 | Ω | Greek OMEGA | Fn+Shift+Q | Fn+Shift+Q |
 | Ł | L stroke | Fn+Shift+W | Fn+Shift+W |
 | ™ | Trademark | Fn+Shift+E | Fn+Shift+E |
