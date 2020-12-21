@@ -87,7 +87,7 @@ This is a multifunction chip with PMIC, Charging and Camera Flash light
 
 #### MT6358
 
-Battery monitoring
+Battery monitoring, RTC
 
 ### Haptic feedback (vibrator)
 
