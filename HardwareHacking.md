@@ -75,15 +75,22 @@ This is a 5A Li-Ion battery charger, see [datasheet](https://www.richtek.com/ass
 # I2S/SPI Bus
 
 ## PMIC
-### Gemini - MT6351
+### Gemini
+#### MT6351
 
 This is a multifunction chip with PMIC, RTC, Audio and Vibrator
 
-### Cosmo - MT6370
+### Cosmo
+#### MT6370
 
 This is a multifunction chip with PMIC, Charging and Camera Flash light
 
+#### MT6358
+
+Battery monitoring
+
 ### Haptic feedback (vibrator)
+
 Access the kernel module directly with a number of milliseconds to vibrate for (0 will clear any remaining time, value will be capped to 15000 as the max):
 ```
 echo 100 | sudo tee --append /sys/class/timed_output/vibrator/enable
