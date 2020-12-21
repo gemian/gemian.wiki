@@ -74,8 +74,14 @@ This is a 5A Li-Ion battery charger, see [datasheet](https://www.richtek.com/ass
 
 # I2S/SPI Bus
 
-## MT6351
+## PMIC
+### Gemini - MT6351
+
 This is a multifunction chip with PMIC, RTC, Audio and Vibrator
+
+### Cosmo - MT6370
+
+This is a multifunction chip with PMIC, Charging and Camera Flash light
 
 ### Haptic feedback (vibrator)
 Access the kernel module directly with a number of milliseconds to vibrate for (0 will clear any remaining time, value will be capped to 15000 as the max):
