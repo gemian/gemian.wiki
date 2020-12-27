@@ -1,8 +1,8 @@
 # Keyboard Mappings
 
 For full details of all available keyboard maps for different layouts see full config files:
-* [gemini](https://github.com/gemian/xkeyboard-config/blob/stretch/symbols/planet_vndr/gemini)
-* [cosmo](https://github.com/gemian/xkeyboard-config/blob/stretch/symbols/planet_vndr/cosmo)
+* [gemini](https://github.com/gemian/xkeyboard-config/blob/buster/symbols/planet_vndr/gemini)
+* [cosmo](https://github.com/gemian/xkeyboard-config/blob/buster/symbols/planet_vndr/cosmo)
 
 ## Non-latin characters
 
@@ -16,7 +16,7 @@ You then have two groups working with simultaneous pressing of both left and rig
 
 ## Extra keys
 
-Some useful to know extra keys defined above those printed on the keys.
+Some useful to know extra keys defined above those printed on the keys. UK|GB, US & IE layout have the following:
 
 | Key | Name | Gemini PDA  | Cosmo Communicator |
 | --- | ---- | ------------- | ------------- |
