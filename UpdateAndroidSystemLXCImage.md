@@ -21,4 +21,6 @@ The android lxc configuration is done by the [lxc-android](https://github.com/ge
 
 Note: DEBIAN_KDE Cosmo releases 1-3 used custom builds of a subset of the needed system image files in the now/soon to be orphaned [droid-hal-cosmopda-bin](https://github.com/gemian/droid-hal-cosmopda-bin) these were not run in a container.
 
+## Updates
+
 Updates should be possible with the usual apt update/upgrade process.
