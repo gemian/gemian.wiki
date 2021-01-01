@@ -1,8 +1,6 @@
 Bugs that would be good to fix:
 
-* The adding of the selected boot partition to the cmdline appears to be duplicated along with the verified boot state: (androidboot.verifiedbootstate=green androidboot.bootpartition=DEBIAN_KDE androidboot.verifiedbootstate=green androidboot.bootpartition=DEBIAN_KDE)
-* Self building of kernels on the device fails due to binfmt support not being in the kernel and one of the kernel build steps being a x86 binary.
-* Kernel modules are not working yet
+* Self building of kernels on the device fails due to binfmt support not being in the kernel and one of the kernel build steps being a x86 binary - Update to at least 6th Dec 2020 kernel to then be able to self build kernels (apt update&upgrade etc).
 
 ## General Config
 
