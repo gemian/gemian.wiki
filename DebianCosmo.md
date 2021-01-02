@@ -15,7 +15,7 @@ You'll want to pick your language choice.UTF8 rather than the other options, eg 
 
 ### Removing costly journaling to disk
 
-The journalctl command will list contents of the systemd journal, if the path /var/log/journal exists the will be persistant across reboots, however if you remove it then only this boots logs will be stored in ram. Saving on disk writes.
+The journalctl command will list contents of the systemd journal, if the path /var/log/journal exists the will be persistant across reboots, however if you remove it then only this boots logs will be stored (on a ram disk). Saving on disk writes.
 ```
 sudo rm -rf /var/log/journal/
 ```
