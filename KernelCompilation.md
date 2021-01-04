@@ -1,6 +1,54 @@
-Building Gemian kernel for Gemini PDA used to be done outside of Debian packaging system. Here are the instructions to compile it (loosely based on https://github.com/bq/aquaris-M10-FHD) on that basis.
+# Gemini
 
-We have now also got a 'packaging' and 'native' branches for two versions of the kernel source that let you compile the kernel on an amd64 (packaging branch) or arm64 (native branch). So you can ignore the following and just do a regular 'debuild -b -uc -us' after pulling down the relevant branch and dependencies.
+The Gemini kernel is buildable from either 'packaging' and 'native' branches for two versions of the kernel source that let you compile the kernel on an amd64 (packaging branch) or arm64 (native branch). So you can do simple builds with a regular 'debuild -b -uc -us' after pulling down the relevant branch and dependencies.
+
+# Cosmo
+
+The simplest way to for example add a module to your kernel build is to first update to the latest kernel on the server. If the upgrade reports a new kernel then also reboot.
+
+```
+sudo apt update
+sudo apt upgrade
+sudo reboot
+```
+
+Pull down the sources and switch to the packaging branch (the cosmo sources auto switch to cross compiling when needed, this process has also been tested in a debian 10 lxc container on a amd/x86 desktop):
+
+```
+git clone https://github.com/gemian/cosmo-linux-kernel-4.4.git
+git checkout packaging
+```
+
+Edit the config to enable desired modules: cosmo-linux-kernel-4.4/arch/arm64/configs/k71v1_64_bsp_defconfig
+
+Install the build dependencies:
+```
+sudo apt install devscripts build-essential bc qemu-user-binfmt
+```
+
+Compile the new kernel package:
+```
+cd cosmo-linux-kernel-4.4
+debuild -b -uc -us
+```
+
+Install the built packages:
+```
+sudo dpkg -i ../cosmo-linux-kernel*deb
+```
+
+With the cosmo config this will flash the new kernel to the currently selected boot partition. If your doing something experimental that might cause your device to not boot you may wish to have previously flashed the old kernel to a different boot partition for recovery purposes. See [Debugging](https://github.com/gemian/gemian/wiki/Debugging#working-on-experimental-kernels).
+
+### Gotchas
+* If you didn't switch to the packaging branch debuild will complain 'cannot find readable debian/changelog anywhere!' so remember the 'git checkout packaging'.
+* If debuild isn't found check build dependencies (devscripts).
+* If the build fails 'scripts/dtc/dtc_overlay: Exec format error' due to wrong cpu arch check your running a kernel dated Dec 2020 or newer (uname -a) and installed the qemu build dependencies (qemu-user-binfmt).
+
+***
+
+# Historical interest
+
+Building Gemian kernel for Gemini PDA used to be done outside of Debian packaging system. Here are the instructions to compile it (loosely based on https://github.com/bq/aquaris-M10-FHD) on that basis.
 
 ## Kernel addresses
 
