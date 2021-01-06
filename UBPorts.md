@@ -1,6 +1,6 @@
 # Cosmo - UBPorts
 
-It can be useful to have other OS's installed at the same time, especially if you break something whilst experimenting with other things.
+It can be useful to have other OS's installed at the same time, especially if you break something whilst experimenting with other things. From within UBPorts the Gemian install is mounted as /userdata for easy access.
 
 UBPorts are currently making 'flashable' builds of an image that can share the same partition as the Gemian install.
 
