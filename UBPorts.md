@@ -13,7 +13,7 @@ Unpack the downloaded file, you'll get boot and rootfs images.
 ## RootFS
 Move the rootfs to /ubuntu.img within your gemian install.
 ```
-mv out/rootfs.img /ubuntu.img
+sudo mv out/rootfs.img /ubuntu.img
 ```
 ## Kernel
 Rename a spare boot partition so it'll be easy to see in your boot list (assuming you'd picked EMPTY_NORMAL_BOOT_3 (41) when installing DEBIAN_KDE(Gemian), then rename EMPTY_NORMAL_BOOT_4 (42):
