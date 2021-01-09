@@ -104,6 +104,28 @@ If ssh'ing in you also need to export the display before the above will work:
 export DISPLAY=:0
 ```
 
+## TLS/Lib issues
+
+Compiling gst-plugins-bad on the device itself leads to the following error whilst its trying to load all the librarys:
+ImportError: /usr/lib/aarch64-linux-gnu/libgomp.so.1: cannot allocate memory in static TLS block
+
+This can be fixed for make on the cmdline with a:
+```
+export LD_PRELOAD=/usr/lib/aarch64-linux-gnu/libgomp.so.1
+```
+
+To preload the failing library first so ensure its TLS memory is allocated a block, no idea why this doesn't cause one of the other ones to fail as presumably the end result of all taking TLS would still cause them to fail.
+
+You can also run make with a debug flag telling it to output all the libs its loading, if you pipe it to a file:
+```
+LD_DEBUG=libs make &> ../libsused.txt
+```
+You can then process that file to extract the info on the amount of TLS used by each lib:
+```
+for l in `grep trying ../libsused.txt | cut -d '=' -f 2`; do echo lib=$l;  readelf -Wl $l | grep TLS; done
+```
+Strangely building the project on the build server works fine, so I've not investigated how to actually fix this for building on the device. Documenting for interest.
+
 ## Cosmo specific
 ### Working on experimental kernels
 On the cosmo installing a kernel package automatically dd's it to the current boot partition. If your working on experimental kernels this might not be what you want.
