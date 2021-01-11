@@ -64,6 +64,11 @@ To see what went wrong.
 #### Rebooting kernel
 Check the /proc/last_kmsg which contains the last boots kernel log circular buffer
 
+#### If modules refuse to load
+```
+sudo depmod -a
+```
+
 ### Uart for debugging
 https://www.oesf.org/forum/index.php?showtopic=35013 has some pictures from the uart. Attention: 1.8V!
 
