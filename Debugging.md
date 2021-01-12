@@ -36,6 +36,11 @@ cat /var/log/Xorg.0.log
 ```
 You may need to try booting a few times to be able to get in.
 
+You can also try restarting X11:
+```
+sudo systemctl restart display-manager
+```
+
 #### Connection dropping whilst debugging
 
 You can also connect over the USB cable:
