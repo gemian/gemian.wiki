@@ -1,5 +1,5 @@
 # Who
-People willing to be sponsored to do extra work on Gemian.
+People willing to be sponsored to do extra work on Gemian, feel free to add yourself.
 
 | Name | Sponsor link |
 | ---- | ---- |
