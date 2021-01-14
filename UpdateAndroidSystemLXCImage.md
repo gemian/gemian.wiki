@@ -23,4 +23,24 @@ Note: DEBIAN_KDE Cosmo releases 1-3 used custom builds of a subset of the needed
 
 ## Updates
 
-Updates should be possible with the usual apt update/upgrade process.
+Updates should be possible with the usual apt update/upgrade process. Unfortunately the planned upgrade from droid-hal-cosmopda-bin to lxc-android is tricky. The removal of the bin also removes WiFi & Display support so you need to make sure you've first downloaded all the needed parts, to this end the lxc-android package doesn't specify its conflicting dependency and will just throw an error at install time. Once you've got there either ssh into the device over the USB-Network-Tethering or within a screen session with the final install commands lined up to remove;add;reboot so they continue after your x11 session is disappeared.
+
+The general advice will probably be to just do a clean install when we have the whole stack working on the new base.
+
+## Android components required
+
+Various things only work via the Halium bridging. We generally follow the [Sailfish Architecture](https://sailfishos.org/wiki/Architecture)
+
+### Battery charging
+
+This was unexpected, battery charging only operates when '/vendor/bin/fuelgauged' is running.
+
+### Bluetooth
+
+We run bluebinder to link:
+ * Bluez5 <> kernel VHCI <> [bluebinder](https://github.com/gemian/bluebinder) <> [libgbinder](https://github.com/gemian/libgbinder) <> Vendor HAL: android.hardware.bluetooth
+
+### Camera
+
+We branch gst-droid+nemo-gst-interfaces+gst-plugins-bad1.0 as the following chain of parts:
+ * [gst-droid](https://github.com/gemian/gst-droid)+[nemo-gst-interfaces](https://github.com/gemian/nemo-gst-interfaces)+[gst-plugins-bad1.0](https://github.com/gemian/gst-plugins-bad1.0) <> [libhybris](https://github.com/gemian/libhybris) <> [droidmedia](https://github.com/gemian/droidmedia) <> Android BSP libbinder <> minimedia/minisf <> Vendor HAL 
