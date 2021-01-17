@@ -89,6 +89,11 @@ To test build a package locally on the device before uploading it for build serv
 debuild -b -uc -us
 ```
 
+Note: You will also need to install the build tools:
+```
+sudo apt install devscripts build-essential
+```
+
 ## KDE specific
 
 ### Debugging output from KDE-QT components
