@@ -2,9 +2,9 @@ Many interesting bits of hardware are included inside the device, this page is f
 
 | Device | CPU | GPU |
 | ------ | --- | --- |
-| Gemini | MT6797 (X25/27) | Mali T880 MP4 |
-| Cosmo | MT6771 (P70) | Mali G72 MP3 |
-| Astro | MT6873 (Dimensity 800) | Mali G57 MC4 |
+| Gemini | MT6797 (X25/27) | Mali T880 MP4 (Midgard) |
+| Cosmo | MT6771 (P70) | Mali G72 MP3 (Bifrost) |
+| Astro | MT6873 (Dimensity 800) | Mali G57 MC4 (Valhall) |
 
 For an overview of the chip 96 boards has a spec for X20 which is similar: [MT6797_Functional_Specification_V1_0.pdf](https://www.96boards.org/documentation/consumer/mediatekx20/additional-docs/docs/MT6797_Functional_Specification_V1_0.pdf), [MT6797_Register_Table_Part_1.pdf](https://www.96boards.org/documentation/consumer/mediatekx20/additional-docs/docs/MT6797_Register_Table_Part_1.pdf), [MT6797_Register_Table_Part_2.pdf](https://www.96boards.org/documentation/consumer/mediatekx20/additional-docs/docs/MT6797_Register_Table_Part_2.pdf), [MediaTekX20_Schematics_v2.0.pdf](https://github.com/96boards/documentation/raw/master/consumer/mediatekx20/hardware-docs/MediaTekX20_Schematics_v2.0.pdf)
 
