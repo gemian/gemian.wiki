@@ -62,7 +62,7 @@ This gives:
 This is the led controller, we now have good access to this hardware see [LEDs](LEDs)
 
 ## aw9523_key
-This uses a gpio controller from AWINIC to drive the keyboard circuits, see the [datasheet](http://www.awinic.com.cn/product_nei.php?id=60)
+This uses a gpio controller from AWINIC to drive the keyboard circuits, see the [datasheet]https://www.alldatasheet.com/datasheet-pdf/pdf/1148542/AWINIC/AW9523B.html)
 
 ## sii9022_hdmi
 This is a HDMI transmitter chip, see the [datasheet](https://www.semiconductorstore.com/pdf/newsite/siliconimage/SiI9022a_pb.pdf).
