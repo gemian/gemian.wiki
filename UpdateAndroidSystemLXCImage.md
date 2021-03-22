@@ -12,7 +12,7 @@ Built from private branch.
 Upstream sources have stabilised the vendor interface for each Android release so we can now use Halium 9. See 
 UBPorts notes: https://github.com/ubports/porting-notes/wiki/Halium-9 + https://github.com/ubports/porting-notes/wiki/Generic-system-image-(GSI)
 
-The work to create this image is mostly done by Nikita for UBPorts on the Cosmo. Initially we are just nabbing their built images: https://ci.ubports.com/job/Device%20Compatibility%20Images/job/halium-generic_arm64/ which we repackage and checksum for use by our gemian-system package.
+The work to create this image is mostly done by Nikita for UBPorts on the Cosmo. Initially we are just nabbing their built images: https://ci.ubports.com/job/UBportsCommunityPortsJenkinsCI/job/ubports%252Fcommunity-ports%252Fjenkins-ci%252Fgeneric_arm64/job/main/ which we repackage and checksum for use by our gemian-system package.
 
 Currently built from [Nikitas branch](https://gitlab.com/NotKit/halium-build-tools/-/raw/gsi/build.sh) of:
 UBPorts [halium-build-tools](https://gitlab.com/ubports/community-ports/jenkins-ci/halium-build-tools)
