@@ -150,3 +150,18 @@ sudo parted /dev/block/mmcblk0 name 42 GEMIAN
 sudo dd if=cosmo-customos-installer/linux-cosmo-boot.img of=/dev/disk/by-partlabel/GEMIAN
 ```
 Then after rebooting and selecting that boot partition installing a new experimental kernel will only overwrite that boot partition leaving your DEBIAN_KDE original one selectable if you broke something as a way back in without having to re-run the installer.
+
+## Pulseaudio
+
+Pulseaudio is run as the current user and auto respawns if killed, so stop the service
+```
+systemctl --user restart pulseaudio.service
+```
+
+Then you can run within gdb.
+
+```
+gdb /usr/bin/pulseaudio
+(gdb) run
+```
+Running with -vvvv will give more info that may be helpful.
