@@ -165,3 +165,5 @@ gdb /usr/bin/pulseaudio
 (gdb) run
 ```
 Running with -vvvv will give more info that may be helpful.
+
+It can also help to run /system/bin/logcat & in the background first so that any interesting logs there come through in place.
