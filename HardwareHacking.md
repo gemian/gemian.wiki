@@ -115,3 +115,11 @@ https://docs.labs.mediatek.com/resource/mt7687-mt7697/en/tutorials/low-power-mod
 
 ## MT6176
 This is the cellular RF chip
+
+# Misc
+## Screen backlight
+Usually you control this with fn+b or fn+n, but for debugging it can be useful to directly check or set the value:
+```
+cat /sys/class/leds/lcd-backlight/brightness
+echo 150 > /sys/class/leds/lcd-backlight/brightness
+```
