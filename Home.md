@@ -82,10 +82,6 @@ We should aim to get any branched applications changes pushed upstream so that w
 
 * Currently - Working on keyboard layouts, device driver integration (hybris). Will get back to the apps later.
 
-## Funding
-
-* [Funding Options](FundingOptions)
-
 ## Keyboard
 
 ![](images/gemini-keyboard-uk.png)
@@ -103,3 +99,9 @@ Likely to be a hot issue, will need to find and use monitoring tools to identify
 We need to make our flash media last as long as possible: https://en.wikipedia.org/wiki/Wear_leveling
 
 We can also stop linux from doing more writes than we need [ReducingWrites](ReducingWrites).
+
+## Funding
+
+We do have at least one developer who can be encouraged to spend more time working on Gemian through sponsorship:
+
+* [Funding Options](FundingOptions) - list of people you could sponsor
