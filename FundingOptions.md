@@ -3,7 +3,7 @@ People willing to be sponsored to do extra work on Gemian (feel free to add your
 
 | Name | Sponsor link | GitHub 2x | More Time Available
 | ---- | ---- | ---- | ---- |
-| Adam Boardman | https://github.com/sponsors/adamboardman | Yes | Yes |
+| Adam Boardman | https://github.com/sponsors/adamboardman | No | Yes |
 
 ### Prioritisation
 
@@ -15,7 +15,7 @@ You can tail the work log to see what is being worked on minute by minute on the
 
 ### Key
 
-* **GitHub 2x** - Will GitHub still double your contribution - Yes if your still in your first year of sponsorship and sub $5000 overall sponsorship.
+* **GitHub 2x** - GitHub appear to have discontinued contribution matching.
 * **More Time Available** - Update this to No once your being paid a reasonable salary for the maximum amount of time you have available, this will allow new sponsors to prioritise contributions to where it will have the greatest effect.
 
 # Alternatives
