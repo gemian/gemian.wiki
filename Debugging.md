@@ -167,3 +167,13 @@ gdb /usr/bin/pulseaudio
 Running with -vvvv will give more info that may be helpful.
 
 It can also help to run /system/bin/logcat & in the background first so that any interesting logs there come through in place.
+
+## Frame Buffer
+You can get interesting debug info including the FPS displayed as an overlay using the /sys/kernel/debug/disp/cmd_help info.
+```
+# echo disp_info:0x010f > /d/mtkfb
+```
+Then to clear
+```
+# echo disp_info:0x0 > /d/mtkfb
+```
