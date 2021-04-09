@@ -1,5 +1,7 @@
 # Install a second Gemian to an LVM partition on an SD card
 
+**Note: SD Cards don't seem to like running an OS** I've found that my test SD card that's not been used that much is now toasted in terms of running out of wear and so is read-only. We really need some wear levelling before this is realistic.
+
 **Note: This dosn't work** as MMC1 is only noticed at 6.5 into the boot whereas the initramfs does its scan at 2.3 so we need to find out whats different on the Cosmo to the Gemini where mmc0(1.7), mmc1(2.1), local-premount (2.7)
 
 These instructions are to enable installing a second Gemian installation on an SD card, and have been tested from a first Gemian install, though should also be applicable from an UBPorts or Sailfish primary install except you'll need to get a friend to create the kernel (boot partition) image for you.
