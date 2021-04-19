@@ -7,7 +7,7 @@ People willing to be sponsored to do extra work on Gemian (feel free to add your
 
 ### Prioritisation
 
-You can suggest prioritisation of future work through the [sponsors hub](https://gemian.thinkglobally.org/sponsor-hub/).
+You can suggest prioritisation of future work through the [sponsors hub](https://gemian.thinkglobally.org/sponsor-hub/). There is no actual need to be a sponsor to provide prioritisation feed back, though sponsors get priority.
 
 ### Monitor progress
 
