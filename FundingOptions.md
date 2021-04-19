@@ -1,9 +1,9 @@
 # Who
 People willing to be sponsored to do extra work on Gemian (feel free to add yourself this is an open project).
 
-| Name | Sponsor link | GitHub 2x | More Time Available
-| ---- | ---- | ---- | ---- |
-| Adam Boardman | https://github.com/sponsors/adamboardman | No | Yes |
+| Name | Sponsor link | More Time Available
+| ---- | ---- | ---- |
+| Adam Boardman | https://github.com/sponsors/adamboardman | Yes |
 
 ### Prioritisation
 
@@ -15,12 +15,11 @@ You can tail the work log to see what is being worked on minute by minute on the
 
 ### Key
 
-* **GitHub 2x** - GitHub appear to have discontinued contribution matching.
 * **More Time Available** - Update this to No once your being paid a reasonable salary for the maximum amount of time you have available, this will allow new sponsors to prioritise contributions to where it will have the greatest effect.
 
 # Alternatives
 
-Currently using GitHub as they don't charge any fees and double the first years sponsorship up to $5k. Can be setup by the individuals themselves without the need for organisational coordination.
+Currently using GitHub as they don't charge any fees. Can be setup by the individuals themselves without the need for organisational coordination.
 
 Other options include - http://paypal.com or https://stripe.com (£ 1.4%+20p [fosspay](https://github.com/SirCmpwn/fosspay)), https://snowdrift.coop (wacky multiplier), https://liberapay.com (€ complicated percentage) or https://www.patreon.com/ ($ 10%) to raise regular small donations to fund any hosting of apt repository's or to build up a bank of cash to then pay for dev time. Or per bug: https://www.bountysource.com/ to pay for individual bugs fixed.
 
