@@ -1,3 +1,5 @@
+![](images/gemian-log-withtxt2.png)
+
 Welcome to the Gemian (Gemini PDA/Cosmo Communicator - Debian) - wiki
 
 The wiki is for those who want to get involved in the project and help out, for people who are interested in keeping up-to date with the Debian image updates see [DebianTP3](DebianTP3), [DebianCosmo](DebianCosmo) or if just want to try out the apps you should check the main project site: [Gemian - Gemini Keyboard Apps](http://gemian.thinkglobally.org/)
