@@ -1,4 +1,4 @@
-![](images/gemian-log-withtxt2.png?s=200)
+![](images/gemian-log-withtxt2.png?v=4s=200)
 
 Welcome to the Gemian (Gemini PDA/Cosmo Communicator - Debian) - wiki
 
