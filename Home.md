@@ -1,4 +1,4 @@
-![](images/gemian-log-withtxt2.png | width=200)
+![](images/gemian-log-withtxt2.png){:height="50%" width="50%"}
 
 Welcome to the Gemian (Gemini PDA/Cosmo Communicator - Debian) - wiki
 
