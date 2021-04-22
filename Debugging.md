@@ -27,6 +27,20 @@ busctl introspect org.freedesktop.login1 /org/freedesktop/login1/session/self
 sudo dbus-send --system --dest=net.connman --type=method_call --print-reply / net.connman.Manager.GetProperties
 ```
 
+DBus monitoring
+```
+sudo dbus-monitor --system
+sudo dbus-monitor --session
+dbus-monitor --system
+dbus-monitor --session
+```
+
+
+Identifying which process is each :1.111 number:
+```
+busctl
+```
+
 #### Stuck at Bootloader Screen?
 
 Check Xorg logs for errors:
