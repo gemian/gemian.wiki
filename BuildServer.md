@@ -148,6 +148,26 @@ Now follow the http://jenkins-debian-glue.org instructions (automatic).
 
 Then apply the fixes above.
 
+## Debugging build problems with some packages
+
+### AutoPkgTest fails
+
+Some packages fail the autopkgtest stage, haven't figured out the root of the problem so when we get this:
+
+```
++ [ -x /usr/bin/autopkgtest ]
++ newpid autopkgtest --output-dir /tmp/buildd/autopkgtest.out --summary /tmp/buildd/autopkgtest.summary /tmp/buildd/glibc*_arm64.deb -- null
+clone: Invalid argument
++ EXIT=1
+```
+
+We just disable the test (ADT=skip) in the environment variables passed to debian-jenkins-glue's build-and-provide-package:
+```
+export MAIN_ARCHITECTURE='arm64'
+export ADT="skip"
+/usr/bin/build-and-provide-package
+```
+
 ## Some useful sources of info
 
 [1] https://wiki.debian.org/LXC
