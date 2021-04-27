@@ -22,9 +22,7 @@ Note: DEBIAN_KDE Cosmo releases 1-3 used custom builds of a subset of the needed
 
 ## Updates
 
-Updates should be possible with the usual apt update/upgrade process. Unfortunately the planned upgrade from droid-hal-cosmopda-bin to lxc-android is tricky. The removal of the bin also removes WiFi & Display support so you need to make sure you've first downloaded all the needed parts, to this end the lxc-android package doesn't specify its conflicting dependency and will just throw an error at install time. Once you've got there either ssh into the device over the [USB-Network-Tethering](https://github.com/gemian/gemian/wiki/Debugging#connection-dropping-whilst-debugging) or within a screen session with the final install commands lined up to remove;add;reboot so they continue after your x11 session is disappeared.
-
-The general advice is to just do a clean install when we have the whole stack working on the new base. There have also been various changes to the standard group memberships and permissions etc so if you stick with your current install you'll need to apply those changes too.
+Updates should be possible with the usual apt update/upgrade process. Unfortunately the planned upgrade from droid-hal-cosmopda-bin to lxc-android this did not work out. The removal of the bin also removes WiFi & Display support. We also ended up with a re-built droid-hal-cosmopda-bin on the build server that would break anyone not upgrading so we decided upon a one time rename of the apt repo to avoid people upgrading by accident. So everyone can do clean install where we have the whole stack working on the new base. There have also been various changes to the standard group memberships and permissions etc so if you stick with your current install you'll need to apply those changes too.
 
 ## Android components required
 
