@@ -16,6 +16,7 @@ Pull down the sources and switch to the packaging branch (the cosmo sources auto
 
 ```
 git clone https://github.com/gemian/cosmo-linux-kernel-4.4.git
+cd cosmo-linux-kernel-4.4
 git checkout packaging
 ```
 
@@ -28,7 +29,6 @@ sudo apt install devscripts build-essential bc qemu-user-binfmt
 
 Compile the new kernel package:
 ```
-cd cosmo-linux-kernel-4.4
 debuild -b -uc -us
 ```
 
