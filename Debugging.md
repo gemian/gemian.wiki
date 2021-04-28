@@ -56,7 +56,7 @@ sudo systemctl restart display-manager
 ```
 
 #### Connection dropping whilst debugging
-
+##### USB Tethering
 You can also connect over the USB cable:
 ```
 ssh -Y gemini@10.15.19.82
