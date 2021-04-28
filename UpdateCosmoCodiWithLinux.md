@@ -51,4 +51,4 @@ Send completed: True
 Finished
 ```
 
-You need to logout and in again for it to restart the codi-server correctly.
+You need to logout and in again for it to restart the codi-server correctly. Though sometimes codi gets wedged and it takes a reboot.
