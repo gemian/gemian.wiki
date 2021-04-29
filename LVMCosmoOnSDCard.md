@@ -2,8 +2,6 @@
 
 **Note: SD Cards don't seem to like running an OS** I've found that my test SD card that's not been used that much is now toasted in terms of running out of wear and so is read-only. We really need some wear levelling before this is realistic.
 
-**Note: This dosn't work** as MMC1 is only noticed at 6.5 into the boot whereas the initramfs does its scan at 2.3 so we need to find out whats different on the Cosmo to the Gemini where mmc0(1.7), mmc1(2.1), local-premount (2.7)
-
 These instructions are to enable installing a second Gemian installation on an SD card, and have been tested from a first Gemian install, though should also be applicable from an UBPorts or Sailfish primary install except you'll need to get a friend to create the kernel (boot partition) image for you.
 
 Clean out the SD-Card and repartition with one Linux LVM partition:
@@ -69,10 +67,10 @@ The initramfs supplied ramdisk will already check for planetlinux VG's so we onl
 ```
 mkbootimg --kernel "/usr/share/kernel/Image.gz-dtb" --ramdisk "/usr/share/kernel/initrd.img-gemini.cpio.gz" --base 0x40080000 --second_offset 0x00e80000 --cmdline "bootopt=64S3,32N2,64N2 log_buf_len=4M root_lv=gemian" --kernel_offset 0x00000000 --ramdisk_offset 0x14f80000 --tags_offset 0x13f80000 --pagesize 2048 -o "linux-boot-lvm-gemian.img"
 ```
-Follow the [experimental kernel instructions](https://github.com/gemian/gemian/wiki/Debugging#working-on-experimental-kernels) to renamve and flash your just created image, this assumes current standard Cosmo partitioning and that EMPTY_NORMAL_BOOT_4 is still available:
+Follow the [experimental kernel instructions](https://github.com/gemian/gemian/wiki/Debugging#working-on-experimental-kernels) to rename and flash your just created image, this assumes current standard Cosmo partitioning and that EMPTY_NORMAL_BOOT_4 is still available:
 ```
 sudo parted /dev/block/mmcblk0 name 42 GEMIAN-SD
 sudo dd if=linux-boot-lvm-gemian.img of=/dev/disk/by-partlabel/GEMIAN-SD
 ```
 
-**Note: This dosn't work** as MMC1 is only noticed at 6.5 into the boot whereas the initramfs does its scan at 2.3 so we need to find out whats different on the Cosmo to the Gemini where mmc0(1.7), mmc1(2.1), local-premount (2.7)
+**Note: This can only be done after updating to Cosmo Gemian v4** 
