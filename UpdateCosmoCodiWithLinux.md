@@ -37,7 +37,7 @@ Send completed: False
 Finished
 ```
 
-You can then try the slow mode which is more reliable but much slower:
+You can then try the slow mode which is more reliable but much slower (main firmware 1.2M = 12mins):
 
 ```
 $ codi-update -s Cosmo_firmware-stem_ospi2_1_1_1_16.bin
