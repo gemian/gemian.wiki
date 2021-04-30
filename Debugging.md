@@ -99,13 +99,24 @@ You can use /system/bin/logcat to list logging from the android side.
 ## Package building
 
 To test build a package locally on the device before uploading it for build server building.
+
+First you need to get install the dependencies and build tools:
+```
+sudo apt install devscripts build-essential
+```
+If the package is one we have already in the repository then you can get its dependencies with apt:
+```
+sudo apt build-dep [pkgname]
+```
+Otherwise you will get a list of missing packages to install manually when you try to build the package.
+
+Checkout the source either with git or apt source after adding source repositories. Then from inside the project source directory build your project:
 ```
 debuild -b -uc -us
 ```
-
-Note: You will also need to install the build tools:
+This will make a fresh set of debian packages one directory level up from the project in question which you can install with dpkg:
 ```
-sudo apt install devscripts build-essential
+dpkg -i ../[pkgname]_arm64.deb
 ```
 
 ## KDE specific
