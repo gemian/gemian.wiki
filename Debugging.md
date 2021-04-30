@@ -189,7 +189,14 @@ Then you can run within gdb.
 gdb /usr/bin/pulseaudio
 (gdb) run
 ```
-Running with -vvvv will give more info that may be helpful.
+Running with -vvvv will give more info that may be helpful. eg in: "/usr/lib/systemd/user/pulseaudio.service" then:
+```
+systemctl --user daemon-reload
+```
+Also useful is restart once your tailing the logs (sudo journalctl -f):
+```
+pulseaudio -k
+```
 
 It can also help to run /system/bin/logcat & in the background first so that any interesting logs there come through in place.
 
