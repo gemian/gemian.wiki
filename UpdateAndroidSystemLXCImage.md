@@ -26,7 +26,7 @@ Updates should be possible with the usual apt update/upgrade process. Unfortunat
 
 ## Android components required
 
-Various things only work via the Halium bridging. We generally follow the [Sailfish Architecture](https://sailfishos.org/wiki/Architecture)
+Various things only work via the Halium bridging (through a mini lxc contained android to things on the vendor partition). We generally follow the [Sailfish Architecture](https://sailfishos.org/wiki/Architecture) as do UBPorts etc.
 
 ### Battery charging
 
