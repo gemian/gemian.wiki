@@ -4,8 +4,19 @@ For UBPorts - the following document already exists https://gitlab.com/ubports/t
 
 Please feel free to add any additional "standard" tests - clearly the longer the list, the longer a test run; but also the higher the quality.
 
-### Test cases -
-1. Physical SIM card - Make phone call
+### Test categories - 
+1. Phone - basic calls in/out - Cosmo open/closed
+2. Wifi - connections
+3. Bluetooth - types of device
+4. Camera - takes images etc
+5. Apps - maybe check repositories / install few standard apps
+6. Audio - loudspeaker, headphones, microphone
+7. Messaging - SMS, MMS
+8. Sleep/Suspend
+
+
+
+
 
 
  
