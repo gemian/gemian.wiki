@@ -13,6 +13,7 @@ Please feel free to add any additional "standard" tests - clearly the longer the
 6. Audio - loudspeaker, headphones, microphone
 7. Messaging - SMS, MMS
 8. Sleep/Suspend
+9. Ports
 ***
 ### Test cases -
 * 1A - Physical SIM, connection OK to network on powerup
@@ -49,7 +50,10 @@ Please feel free to add any additional "standard" tests - clearly the longer the
 ***
 * 8 - Sleep/Suspend - TBC 
 ***
-
+* 9A - Ports - Battery charging (display, effect, speed) - left hand port (fast)
+* 9B - Ports - Battery charging (display, effect, speed) - right hand port (slow)
+* 9C - Ports - HDMI (special adapter) - right hand port - operation (TBC)
+***
 
 
 
