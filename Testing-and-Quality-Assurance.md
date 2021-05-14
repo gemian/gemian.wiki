@@ -53,6 +53,8 @@ Please feel free to add any additional "standard" tests - clearly the longer the
 * 9A - Ports - Battery charging (display, effect, speed) - left hand port (fast)
 * 9B - Ports - Battery charging (display, effect, speed) - right hand port (slow)
 * 9C - Ports - HDMI (special adapter) - right hand port - operation (TBC)
+* 9D - Ports - USB C - LH - hubs - Ethernet, USB (mouse,keyboard)
+* 9E - Ports - USB C - RH -> (TBC)
 ***
 
 
