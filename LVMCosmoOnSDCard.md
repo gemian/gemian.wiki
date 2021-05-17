@@ -1,6 +1,6 @@
 # Install a second Gemian to an LVM partition on an SD card
 
-**Note: SD Cards don't seem to like running an OS** I've found that my test SD card that's not been used that much is now toasted in terms of running out of wear and so is read-only. We really need some wear levelling before this is realistic.
+**Note: SD Cards don't seem to like running an OS** I've found that my test SD card that's not been used that much is now toasted in terms of running out of wear and so is read-only. We really need some wear levelling before this is realistic, possibly this bug will help: [Reduce Logging Writes](https://github.com/gemian/gemian/issues/19).
 
 These instructions are to enable installing a second Gemian installation on an SD card, and have been tested from a first Gemian install, though should also be applicable from an UBPorts or Sailfish primary install except you'll need to get a friend to create the kernel (boot partition) image for you.
 
