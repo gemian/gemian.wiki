@@ -59,14 +59,24 @@ Repeat for arm64.
 
 Builds will need signing, which will fail if you've not recently entered your gpg key password. So you'll need to login to the jenkins user and perform some action that will request the key, I tend to find that export works well as this fixes a previous build that failed at this point:
 ```
-reprepro -b /srv/repository -v export
+reprepro -b /srv/repository/stretch -v export
 ```
 Extend the timeout so you don't have to keep logging in again all the time, add large ttls to the file: .gnupg/gpg-agent.conf
 ```
 default-cache-ttl 34560000
 max-cache-ttl 34560000
 ```
-I had to restart the server to get it to recognise the new ttls, logging in/out wasn't sufficent.
+I had to restart the server to get it to recognise the new ttls, logging in/out wasn't sufficient.
+
+## Build order
+
+Packages need building in order of dependency.
+
+* xkeyboard-config
+* glibc
+* yamui
+* mkbootimg
+* android-headers
 
 ## lxc specific info
 
