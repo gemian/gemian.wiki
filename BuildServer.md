@@ -72,11 +72,12 @@ I had to restart the server to get it to recognise the new ttls, logging in/out 
 
 Packages need building in order of dependency.
 
-* xkeyboard-config
-* glibc
-* yamui
+* xkeyboard-config - to enable our keyboard
+* glibc - to cope with old kernels
+* yamui - to show gemian logo whilst booting
 * mkbootimg
 * android-headers
+* pulseaudio - to allow external to pulseaudio module compilation
 
 ## lxc specific info
 
