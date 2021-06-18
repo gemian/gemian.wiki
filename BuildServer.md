@@ -79,6 +79,8 @@ Packages need building in order of dependency.
 * android-headers
 * pulseaudio - to allow external to pulseaudio module compilation
 
+* pulseaudio-modules-droid - depends on (pulseaudio, android-headers)
+
 ## lxc specific info
 
 This is how we setup the lxc container that we then installed jenkins onto. For pbuilder/debootstrap to work it needs to be a privileged one:
