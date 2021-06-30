@@ -79,7 +79,8 @@ Packages need building in order of dependency.
 * android-headers
 * pulseaudio - to allow external to pulseaudio module compilation
 
-* pulseaudio-modules-droid - depends on (pulseaudio, android-headers)
+* libhybris - depends (android-headers)
+* pulseaudio-modules-droid - depends on (pulseaudio, android-headers, libhybris)
 * initramfs-tools-halium - depends on (yamui)
 
 ## lxc specific info
