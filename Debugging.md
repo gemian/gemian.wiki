@@ -119,6 +119,13 @@ This will make a fresh set of debian packages one directory level up from the pr
 dpkg -i ../[pkgname]_arm64.deb
 ```
 
+### Download debian packages without installing
+
+```
+sudo apt-get install <pkgname list> -d --reinstall
+```
+Will download files to: /var/cache/apt/archives/
+
 ## KDE specific
 
 ### Debugging output from KDE-QT components
