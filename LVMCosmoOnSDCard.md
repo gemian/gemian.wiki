@@ -1,3 +1,5 @@
+See also: [LVMOnCosmo](LVMOnCosmo)
+
 # Install a second Gemian to an LVM partition on an SD card
 
 **Note: SD Cards don't seem to like running an OS** I've found that my test SD card that's not been used that much is now toasted in terms of running out of wear and so is read-only. We really need some wear levelling before this is realistic, possibly this bug will help: [Reduce Logging Writes](https://github.com/gemian/gemian/issues/19).
