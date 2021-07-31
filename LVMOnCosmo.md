@@ -2,18 +2,20 @@
 
 A modified recovery/lk may at some point be available. Before this is released you can have regular rootfs's on [LVMCosmoOnSDCard](LVMCosmoOnSDCard) however it doesn't solve the limit in the number of boot partitions.
 
-This scans the installable shell files to extract some variables to offer the user relevant options and configure things in advance of passing to the installer scripts to do the install.
+## Recovery - custom os installers
+
+The Recovery console scans the sdcard folder 'cosmo-customos-installer' for shell files and extracts some variables to offer the user relevant options and configure things in advance of passing to the installer scripts to do the install.
 
 Scanned variables:
 * INSTALLER_TITLE - this is listed in recovery menu as a selectable option
 * INSTALL_NAME - this is used as the name of the root LVM partition name and the end of the lvm boot partition name if the user picks to boot from lvm.
 * LINUX_ROOTFS_SIZE_GB - this the integer number of GB's to allocate to the new root logical volume for LVM based installs.
 
-## Update the 3rd party installers
+## Custom installers with LVM support
 
-Straight partition based installers should still be named *_auto.sh, new lvm based installers should be named *_auto_lvm.sh. There have been no intentional backwards compatibility issues added so an installer can happily contain LVM and non-LVM installers without causing problems for users who've yet to update to the new recovery. However if you want to run a 3rd party OS that expects regular partitions and is not yet LVM aware then you'll be stuck keeping with .stowaways or similar.
+Straight partition based installers should still be named *_auto.sh, new lvm based installers should be named *_auto_lvm.sh. There have been no intentional backwards compatibility issues added so an installer can happily contain LVM and non-LVM installers without causing problems for users who've yet to update to the new recovery, or users who have but want to stick to a single regular partition based installs. However if you want to run multiple 3rd party OS that expect a regular partition (ie not yet LVM aware) then you'll be stuck keeping with .stowaways or each over writing previous installs.
 
-Updated installer images will need boot images for both regular partitions and lvm partitions with the name of the root lv embedded within the image in the usual way to ensure the mounting of the relevant logical volume. This should match the INSTALL_NAME variable as defined in your installer script.
+Updated custom installers will need boot images for both regular partitions and lvm partitions with the name of the root lv embedded within the image in the usual way to ensure the mounting of the relevant logical volume. This should match the INSTALL_NAME variable as defined in your installer script.
 
 Partition installer will contain lines such as:
 ```
