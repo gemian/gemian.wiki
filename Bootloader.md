@@ -2,7 +2,7 @@
 
 The cosmo uses the 'Volume Up' in place of the esc key to select the recovery console, this is the finger print rocker switch in the right position when using the cover ui or up when open upon a desk.
 
-Multi boot options are still in flux.
+Multi boot options are via a menu, now using keyboard arrows.
 
 # The Gemini Bootloader
 
