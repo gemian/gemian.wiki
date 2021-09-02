@@ -13,6 +13,8 @@ sudo fdisk /dev/mmcblk1
 
 Delete and create/modify type to Linux LVM partition (8e MBR or 31 GPT)
 
+If you want to use a GPT partition type, use `gdisk` instead of `fdisk` in the command above. The type for LVM is `8e00` (since all the types in `gdisk` are by nature GPT).
+
 # LVM Config
 For more complicated requirements see also [Debian LVM](https://wiki.debian.org/LVM)
 
