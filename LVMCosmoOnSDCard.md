@@ -78,3 +78,5 @@ sudo dd if=linux-boot-lvm-gemian.img of=/dev/disk/by-partlabel/GEMIAN-SD
 ```
 
 **Note: This can only be done after updating to Cosmo Gemian v4** 
+
+It is also possible to flash the initramfs (boot-lvm) to EMPTY_RECOVERY_2 aka TWRP if you aren't planning on using TWRP and you don't need cellular access in Gemian-SD (as slot 2 appears to have trouble with the radio?) but you *can* still use wifi/ethernet for recovering an internal eMMC install in slot 3 or 4 via some clever mounting and chroot usage or just to experiment with "risky" updates on the microSD without affecting your internal installation.
