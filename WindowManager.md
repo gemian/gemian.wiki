@@ -76,6 +76,18 @@ https://i3wm.org/
 
 Available on debian 9.
 
+Works well, keyboard driven, since the "Planet" key is also Alt, that makes a good "Mod" key. 
+
+#### TL;DR fixing i3
+```
+sudo apt update && sudo apt install i3
+sudo sed -i -e 's/47/48/' -e 's/pango://' /etc/i3/config.keycodes
+i3-config-wizard -m alt # or set your user's WM to i3 to launch an i3 session from login
+```
+
+#### The how and why of fixing i3
+There is a bug in the i3-config-wizard triggered by a missing keycode 47 (normally semicolon, but the Cosmo/Gemini didn't keep that on the home row which changed how it appears to i3). The wizard launches when you first enter an i3 session without a valid config file in your home directory either `~/i3/config` or `~/.config/i3/config`. This bug leads to the wizard only writing out a partial config which results in a very hard to use i3. If `wc -l ~/.config/i3/config` only shows ~50 lines or less, congratulations you've hit the bug, the default config should be ~170 lines. You can work around this by changing the missing keycode to one that is valid for the wizard. `sudo sed -i 's/47/48/' /etc/i3/config.keycodes` replaces the semicolon with backslash/bar which is in the place that you would expect semicolon, so it fits the mappings quite nicely. While we are fixing the config, it also appears that the kernel/userland of Gemian doesn't have the right fonts/libraries to display the `pango:` decorated fonts in the default i3 config, so we can strip that out of the template file used by the wizard to generate the config as well. `sudo sed -i 's/pango://' /etc/i3/config.keycodes`.
+
 ### LXDE
 
 RAM: 360-380M
