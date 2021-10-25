@@ -150,4 +150,60 @@ Some hardware feature flags from the cpu:
 
 ## ID_AA64MMFR1_EL1: 0x0
 
-Hardware update of the Access flag and dirty state are not supported, VIMD 8 bits, Virtualization Host Extensions not supported, Disabling of hierarchical controls not supported, LORegions not supported, PAN not supported, The PE never generates an SError interrupt due to an External abort on a speculative read, Distinction between EL0 and EL1 execute-never control at stage 2 not supported, Configurable delayed trapping of WFE is not supported, Enhanced Translation Synchronization is not supported, HCRX_EL2 and its associated EL3 trap are not supported, The FPCR.{AH, FIZ, NEP} fields are not supported, The intermediate caching of translation table walks might include non-coherent caches of previous...
+| Name | bits | value | meaning |
+| ------ | --- | --- | --- |
+| nTLBPA | [51:48] | 0b0000 | The intermediate caching of translation table walks might include non-coherent caches of previous... |
+| AFP | [47:44] | 0b0000 | The FPCR.{AH, FIZ, NEP} fields are not supported |
+| HCX | [43:40] | 0b0000 | HCRX_EL2 and its associated EL3 trap are not supported |
+| ETS | [39:36] | 0b0000 | Enhanced Translation Synchronization is not supported |
+| TWED | [35:32] | 0b0000 | Configurable delayed trapping of WFE is not supported.
+| XNX | [31:28] | 0b0000 | Distinction between EL0 and EL1 execute-never control at stage 2 not supported |
+| SpecSEI | [27:24] | 0b0000 | The PE never generates an SError interrupt due to an External abort on a speculative read |
+| PAN | [23:20] | 0b0000 | PAN not supported |
+| LO | [19:16] | 0b0000 | LORegions not supported |
+| HPDS | [15:12] | 0b0000 | Disabling of hierarchical controls not supported |
+| VH | [11:8] | 0b0000 | Virtualization Host Extensions not supported |
+| VMIDBits | [7:4] | 0b0000 |  8 bits |
+| HAFDBS | [3:0] | 0b0000 | Hardware update of the Access flag and dirty state are not supported |
+
+# Astro - MT6873 (Dimensity 800)
+
+Some hardware feature flags from the cpu:
+
+## ID_AA64MMFR0_EL1: 0x101122
+
+| Name | bits | value | meaning |
+| ------ | --- | --- | --- |
+| ECV | [63:60] | 0b0000 | Enhanced Counter Virtualization is not implemented |
+| FGT | [59:56] | 0b0000 | The fine-grained trap controls are not implemented |
+| ExS | [47:44] | 0b0000 | All exception entries and exits are context synchronization events |
+| TGran4_2 | [43:40] | 0b0000 | Support for 4KB granule at stage 2 is identified in the ID_AA64MMFR0_EL1.TGran4 field |
+| TGran64_2 | [39:36] | 0b0000 | Support for 64KB granule at stage 2 is identified in the ID_AA64MMFR0_EL1.TGran64 field |
+| TGran16_2 | [35:32] | 0b0000 | Support for 16KB granule at stage 2 is identified in the ID_AA64MMFR0_EL1.TGran16 field |
+| TGran4 | [31:28] | 0b0000 | 4KB granule supported |
+| TGran64 | [27:24] | 0b0000 | 64KB granule supported |
+| TGran16 | [23:20] | 0b0001 | 16KB granule supported |
+| BigEndEL0 | [19:16] | 0b0000 | No mixed-endian support at EL0. The SCTLR_EL1.E0E bit has a fixed value |
+| SNSMem | [15:12] | 0b0001 | Does support a distinction between Secure and Non-secure Memory |
+| BigEnd | [11:8] | 0b0001 | Mixed-endian support. The 'SCTLR_ELx'.EE and SCTLR_EL1.E0E bits can be configured |
+| ASIDBits | [7:4] | 0b0010 | 16 bits |
+| PARange | [3:0] | 0b0010 | 40 bits, 1TB |
+
+
+## ID_AA64MMFR1_EL1: 0x10212122
+
+| Name | bits | value | meaning |
+| ------ | --- | --- | --- |
+| nTLBPA | [51:48] | 0b0000 | The intermediate caching of translation table walks might include non-coherent caches of previous... |
+| AFP | [47:44] | 0b0000 | The FPCR.{AH, FIZ, NEP} fields are not supported |
+| HCX | [43:40] | 0b0000 | HCRX_EL2 and its associated EL3 trap are not supported |
+| ETS | [39:36] | 0b0000 | Enhanced Translation Synchronization is not supported |
+| TWED | [35:32] | 0b0000 | Configurable delayed trapping of WFE is not supported.
+| XNX | [31:28] | 0b0001 | Distinction between EL0 and EL1 execute-never control at stage 2 supported |
+| SpecSEI | [27:24] | 0b0000 | The PE never generates an SError interrupt due to an External abort on a speculative read |
+| PAN | [23:20] | 0b0010 | PAN supported and AT S1E1RP and AT S1E1WP instructions supported |
+| LO | [19:16] | 0b0001 | LORegions supported |
+| HPDS | [15:12] | 0b0010 | Disabling of hierarchical controls supported with the TCR_EL1.{HPD1, HPD0}, TCR_EL2.HPD or TCR_EL2.{HPD1, HPD0}, and TCR_EL3.HPD bits, and adds possible hardware allocation of bits[62:59] of the translation table descriptors from the final lookup level for IMPLEMENTATION DEFINED use |
+| VH | [11:8] | 0b0001 | Virtualization Host Extensions supported |
+| VMIDBits | [7:4] | 0b0010 |  16 bits |
+| HAFDBS | [3:0] | 0b0010 | Hardware update of both the Access flag and dirty state is supported |
