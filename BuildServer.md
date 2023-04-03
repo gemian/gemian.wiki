@@ -98,6 +98,7 @@ You should then assign your ip address by editing the config:
 add:
 lxc.network.ipv6 = 2001:.../64
 
+Older Debian's:
 /var/lib/lxc/jenkins/rootfs/etc/network/interfaces
 change:
 iface eth0 inet dhcp
@@ -105,6 +106,8 @@ to:
 iface eth0 inet6 static
         address 2001:...
         network 64
+Newer Debian's: can use DHCP to detect from the config as set in: /etc/systemd/network/eth0.network
+
 
 /var/lib/lxc/jenkins/rootfs/etc/resolv.conf
 swap nameserver to one that exists (ignore warning the resolvconf package isn't installed):
