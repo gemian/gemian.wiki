@@ -73,7 +73,7 @@ I had to restart the server to get it to recognise the new ttls, logging in/out 
 Packages need building in order of dependency.
 
 * xkeyboard-config - to enable our keyboard
-* glibc - to cope with old kernels
+* glibc - to cope with old kernels (not needed with 4.14)
 * yamui - to show gemian logo whilst booting
 * mkbootimg
 * android-headers
@@ -82,6 +82,7 @@ Packages need building in order of dependency.
 * libhybris - depends (android-headers)
 * pulseaudio-modules-droid - depends on (pulseaudio, android-headers, libhybris)
 * initramfs-tools-halium - depends on (yamui)
+* gemian-system
 
 ## lxc specific info
 
