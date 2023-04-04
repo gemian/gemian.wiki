@@ -80,9 +80,11 @@ Packages need building in order of dependency.
 * pulseaudio - to allow external to pulseaudio module compilation
 
 * libhybris - depends (android-headers)
-* pulseaudio-modules-droid - depends on (pulseaudio, android-headers, libhybris)
+* pulseaudio-modules-droid[-modern] - depends on (pulseaudio, android-headers, libhybris)
 * initramfs-tools-halium - depends on (yamui)
-* gemian-system
+* hybris-usb - to allow usb tethering
+* gemian-system - to add the keyboard id etc
+* lxc-android - to start an lxc containerised android to talk to the hardware
 
 ## lxc specific info
 
