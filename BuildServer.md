@@ -169,6 +169,14 @@ Now follow the http://jenkins-debian-glue.org instructions (automatic).
 
 Then apply the fixes above.
 
+## Debos peculiarities for building rootfs
+
+The rootfs building done by debos requires the build container to have a kernel installed even if its not the one running on the host system, when you have different kernels you'll need to create a config symlink to ghosting the running kernel back to the installed one so that things don't fail.
+
+```
+a@b:/boot$ sudo ln -s config-6.1.0-7-amd64 config-5.10.0-21-amd64
+```
+
 ## Debugging build problems with some packages
 
 ### AutoPkgTest fails
