@@ -16,47 +16,51 @@ cat /sys/class/i2c-adapter/i2c-*/*/name
 
 This gives:
 
-| Gemini PDA  | Cosmo Communicator |
-| ------------- | ------------- |
-| fusb301a | fusb301a |
-| speaker_amp |  |
-| rt9466 |  |
-| strobe_main |  |
-| sw_charger |  |
-| buck_boost |  |
-| fusb301 | usb_type_c |
-| msensor_mmc3530 | msensor |
-| i2c_lcd_bias |  |
-| alsps | alsps |
-| humidity |  |
-| gsensor_bmi160 |  |
-| gyro_bmi160 |  |
-| gsensor |  |
-| gyro |  |
-| barometer | barometer |
-| camera_main | camera_main |
-| camera_main_af | camera_main_af |
-| camera_sub_af |  |
-| aw9120_led |  |
-| camera_sub | camera_sub |
-| sii9022_hdmi | sii9022_hdmi |
-| siiedid | siiedid |
-| solomon_touch | solomon_touch |
-| cap_touch | cap_touch |
-| nfc | nfc |
-| aw9523_key | aw9523_key |
-| | aw9524_key |
-| vproc_buck |  |
-| rt5735-regulator | subpmic_pmu |
-| vgpu_buck |  |
-| camera_main_hw | camera_main_two |
-| | camera_main_two_eep |
-| | ccu_sensor_i2c_main |
-| | ccu_sensor_i2c_sub_ |
-| | camera_main_two_af |
-| | camera_main_eeprom |
-| | camera_sub_eeprom |
-
+| Gemini PDA  | Cosmo Communicator | Astro Slide |
+| ------------- | ------------- | ------------- |
+| fusb301a | fusb301a | fusb301a |
+| speaker_amp |  | speaker_amp |
+| rt9466 |  |  |
+| strobe_main |  |  |
+| sw_charger |  |  |
+| buck_boost |  |  |
+| fusb301 | usb_type_c | usb_type_c |
+| msensor_mmc3530 | msensor |  |
+| i2c_lcd_bias |  | i2c_lcd_bias |
+| alsps | alsps |  |
+| humidity |  |  |
+| gsensor_bmi160 |  |  |
+| gyro_bmi160 |  |  |
+| gsensor |  |  |
+| gyro |  |  |
+| barometer | barometer |  |
+| camera_main | camera_main | camera_main |
+| camera_main_af | camera_main_af | camera_main_af |
+| camera_sub_af |  |  |
+| aw9120_led |  |  |
+| camera_sub | camera_sub | camera_sub |
+| sii9022_hdmi | sii9022_hdmi | sii9022_hdmi |
+| siiedid | siiedid | siiedid |
+| solomon_touch | solomon_touch |  |
+| cap_touch | cap_touch | cap_touch |
+| nfc | nfc |  |
+| aw9523_key | aw9523_key | aw9523_key |
+| | aw9524_key |  |
+| vproc_buck |  |  |
+| rt5735-regulator | subpmic_pmu | subpmic_pmu |
+| vgpu_buck |  |  |
+| camera_main_hw | camera_main_two | camera_main_two |
+| | camera_main_two_eep | |
+| | ccu_sensor_i2c_main | |
+| | ccu_sensor_i2c_sub_ | |
+| | camera_main_two_af | |
+| | camera_main_eeprom | camera_eeprom|
+| | camera_sub_eeprom | |
+| | | gt9897 |
+| | | subpmic |
+| | | subpmic_ldo |
+| | | pn544 |
+| | | lt8912 |
 
 ## aw9120_led
 This is the led controller, we now have good access to this hardware see [LEDs](LEDs)
