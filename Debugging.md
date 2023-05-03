@@ -135,9 +135,9 @@ You can get logging from KDE components by exporting component specific debug re
 Debugging shortcut keys
 ```
 kill {pid of existing kglobalaccel5 process}
-export QT_LOGGING_RULES=kglobalaccel-runtime.debug=true
-/usr/bin/kglobalaccel5 &
+QT_LOGGING_RULES="k*=true" /usr/bin/kglobalaccel5
 ```
+This will give logging directly on the console.
 
 Debugging the power devil:
 ```
