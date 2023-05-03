@@ -151,6 +151,37 @@ If ssh'ing in you also need to export the display before the above will work:
 export DISPLAY=:0
 ```
 
+## Keyboard issues
+
+The keyboard layout should be selected on install via /etc/default/keyboard being created on first boot by the gemian-setup package as selected by the installer menu.
+
+However when we move between debian versions or for other distros it can be useful to know some useful commands.
+
+To get a one off layout for this boot for testing (setxkbmap -model planet<gemini|cosmo|astro> -layout <us|gb|jp|...>):
+```
+setxkbmap -model planetastro -layout jp
+```
+
+To see what the rules look like:
+```
+setxkbmap -print
+```
+Gives:
+```
+xkb_keymap {
+        xkb_keycodes  { include "evdev+aliases(qwerty)" };
+        xkb_types     { include "complete"      };
+        xkb_compat    { include "complete+japan"        };
+        xkb_symbols   { include "pc+planet_vndr/astro(jp)+inet(evdev)+planet_vndr/astro(escape)"        };
+        xkb_geometry  { include "pc(pc104)"     };
+};
+```
+
+If you want to see what the resultant keymap for the display:
+```
+xkbcomp $DISPLAY resultant.xkb
+```
+
 ## TLS/Lib issues
 
 Compiling gst-plugins-bad on the device itself leads to the following error whilst its trying to load all the librarys:
