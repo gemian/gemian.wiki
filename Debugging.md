@@ -59,8 +59,11 @@ sudo systemctl restart display-manager
 ##### USB Tethering
 You can also connect over the USB cable:
 ```
+Old:
 ssh -Y gemini@10.15.19.82
 ssh -Y cosmo@10.15.19.82
+Bookworm onwards:
+ssh -Y gemian@10.15.19.82
 ```
 The "-Y" option allows X11 apps to tunnel to the local desktop over the ssh session. (Useful later.)
 
