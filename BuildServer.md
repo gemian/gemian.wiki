@@ -78,10 +78,13 @@ Packages need building in order of dependency.
 * mkbootimg
 * android-headers
 * pulseaudio - to allow external to pulseaudio module compilation
-
 * libhybris - depends (android-headers)
-* pulseaudio-modules-droid[-modern] - depends on (pulseaudio, android-headers, libhybris)
-* initramfs-tools-halium - depends on (yamui)
+* libglibutil
+* libgbinder - depends (libglibutil)
+* audiosystem-passthrough - depends (libglibutil, libgbinder)
+* pulseaudio-modules-droid-[modern|old] - depends (pulseaudio, android-headers, libhybris)
+* pulseaudio-modules-droid-hidl - depends (audiosystem-passthrough, pulseaudio-modules-droid-[modern|old])
+* initramfs-tools-halium - depends (yamui)
 * hybris-usb - to allow usb tethering
 * gemian-system - to add the keyboard id etc
 * lxc-android - to start an lxc containerised android to talk to the hardware
