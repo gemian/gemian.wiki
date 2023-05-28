@@ -96,6 +96,16 @@ https://www.oesf.org/forum/index.php?showtopic=35013 has some pictures from the 
 
 Can also be connected via the USB port with a modified cable.
 
+### Live kernel debugging
+
+Check that CONFIG_KALLSYMS is enabled, then enable the root user to see the pointers:
+```
+sudo sysctl -w kernel.perf_event_paranoid=1 
+sudo sysctl -w kernel.kptr_restrict=1 
+```
+
+Then you can see where the kernel has loaded all its symbols in /proc/kallsyms
+
 ## Halium / Android lxc container debugging
 You can use /system/bin/logcat to list logging from the android side.
 
