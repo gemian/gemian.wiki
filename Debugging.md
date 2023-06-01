@@ -92,8 +92,7 @@ sudo depmod -a
 ```
 
 ### Uart for debugging
-https://www.oesf.org/forum/index.php?topic=35286.0 or
-https://www.oesf.org/forum/index.php?topic=35013.0 has some pictures from the uart. Attention: 1.8V!
+https://www.oesf.org/forum/index.php?topic=35286.0 has some pictures from the uart. Attention: 1.8V!
 
 Can also be connected via the USB port with a modified cable.
 
